@@ -1,0 +1,14 @@
+{
+  "_comment": "MPC Sample Knob FX mapping (SDK 1.1, docs/knob-fx.md): 0-based parameter indexes, permanent like the parameter order. Knob 1 picks the rack chain (the factory patches), knob 2 unit 1's effect, knob 3 the output; with SHIFT, unit 1's first three parameters.",
+  "shortName": "Z-Rack",
+  "knobs": [
+    {"parameter": 2, "label": "Patch"},
+    {"parameter": 9, "label": "Unit 1"},
+    {"parameter": 0, "label": "Output"}
+  ],
+  "shiftKnobs": [
+    {"parameter": 20, "label": "U1 K1"},
+    {"parameter": 21, "label": "U1 K2"},
+    {"parameter": 22, "label": "U1 K3"}
+  ]
+}

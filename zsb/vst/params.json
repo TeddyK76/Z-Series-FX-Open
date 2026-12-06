@@ -1,0 +1,3213 @@
+{
+ "name": "Z-Stomp Boutique",
+ "params": [
+  {
+   "key": "master",
+   "name": "Out Level",
+   "min": 0,
+   "max": 150,
+   "default": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "pedal",
+   "name": "All FX",
+   "options": [
+    "BYPASS",
+    "ON"
+   ],
+   "default": 1
+  },
+  {
+   "key": "patch",
+   "name": "Patch",
+   "min": 0,
+   "max": 767,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "refresh_display": true,
+   "nudge_pct": 3
+  },
+  {
+   "key": "patch_prev",
+   "name": "Patch <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "patch",
+   "step_delta": -1
+  },
+  {
+   "key": "patch_next",
+   "name": "Patch >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "patch",
+   "step_delta": 1
+  },
+  {
+   "key": "save",
+   "name": "Save Chain",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "rescan",
+   "name": "Rescan Files",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "status",
+   "name": "Status",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "info_name",
+   "name": "Patch Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_sel",
+   "name": "FX1 Effect",
+   "min": 0,
+   "max": 454,
+   "default": 135,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 10
+  },
+  {
+   "key": "s1_on",
+   "name": "FX1 On",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 1
+  },
+  {
+   "key": "s1_fsw",
+   "name": "FX1 Bypass",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s1_led",
+   "name": "FX1 LED",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s1_page",
+   "name": "FX1 Page",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s1_cat",
+   "name": "FX1 Category",
+   "options": [
+    "THRU",
+    "DYNAMICS",
+    "FILTER",
+    "DRIVE",
+    "AMP",
+    "MODULATION",
+    "SFX",
+    "DELAY",
+    "REVERB",
+    "NAM",
+    "CAB",
+    "PACK",
+    "STUDIO",
+    "ARTIST"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s1_case",
+   "name": "FX1 Colour",
+   "options": [
+    "RED",
+    "ORANGE",
+    "AMBER",
+    "YELLOW",
+    "LIME",
+    "GREEN",
+    "TEAL",
+    "CYAN",
+    "BLUE",
+    "COBALT",
+    "INDIGO",
+    "PURPLE",
+    "MAGENTA",
+    "PINK",
+    "ROSE",
+    "BROWN",
+    "BLACK",
+    "GUNMETAL",
+    "WHITE",
+    "SILVER"
+   ],
+   "default": 1,
+   "refresh_display": true
+  },
+  {
+   "key": "s1_tg",
+   "name": "FX1 Title Group",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "default": 1,
+   "live": true
+  },
+  {
+   "key": "s1_tf",
+   "name": "FX1 Title Frame",
+   "min": 0,
+   "max": 90,
+   "default": 44,
+   "display": "int",
+   "live": true,
+   "legacy": true
+  },
+  {
+   "key": "s1_k1",
+   "name": "FX1 Knob 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_k2",
+   "name": "FX1 Knob 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_k3",
+   "name": "FX1 Knob 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p1",
+   "name": "FX1 Param 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p2",
+   "name": "FX1 Param 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p3",
+   "name": "FX1 Param 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p4",
+   "name": "FX1 Param 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p5",
+   "name": "FX1 Param 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p6",
+   "name": "FX1 Param 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p7",
+   "name": "FX1 Param 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p8",
+   "name": "FX1 Param 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p9",
+   "name": "FX1 Param 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_pn1",
+   "name": "FX1 Param Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn2",
+   "name": "FX1 Param Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn3",
+   "name": "FX1 Param Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn4",
+   "name": "FX1 Param Name 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn5",
+   "name": "FX1 Param Name 5",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn6",
+   "name": "FX1 Param Name 6",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn7",
+   "name": "FX1 Param Name 7",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn8",
+   "name": "FX1 Param Name 8",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn9",
+   "name": "FX1 Param Name 9",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_n1",
+   "name": "FX1 Screen Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_v1",
+   "name": "FX1 Screen Value 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_n2",
+   "name": "FX1 Screen Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_v2",
+   "name": "FX1 Screen Value 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_n3",
+   "name": "FX1 Screen Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_v3",
+   "name": "FX1 Screen Value 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_name",
+   "name": "FX1 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pg",
+   "name": "FX1 Page Text",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_info",
+   "name": "FX1 Info",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_tnum",
+   "name": "FX1 Type Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_num",
+   "name": "FX1 Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_ir",
+   "name": "FX1 IR",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_e1",
+   "name": "FX1 About 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_e2",
+   "name": "FX1 About 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_e3",
+   "name": "FX1 About 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_e4",
+   "name": "FX1 About 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_sel",
+   "name": "FX2 Effect",
+   "min": 0,
+   "max": 454,
+   "default": 204,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 10
+  },
+  {
+   "key": "s2_on",
+   "name": "FX2 On",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 1
+  },
+  {
+   "key": "s2_fsw",
+   "name": "FX2 Bypass",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s2_led",
+   "name": "FX2 LED",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s2_page",
+   "name": "FX2 Page",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s2_cat",
+   "name": "FX2 Category",
+   "options": [
+    "THRU",
+    "DYNAMICS",
+    "FILTER",
+    "DRIVE",
+    "AMP",
+    "MODULATION",
+    "SFX",
+    "DELAY",
+    "REVERB",
+    "NAM",
+    "CAB",
+    "PACK",
+    "STUDIO",
+    "ARTIST"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s2_case",
+   "name": "FX2 Colour",
+   "options": [
+    "RED",
+    "ORANGE",
+    "AMBER",
+    "YELLOW",
+    "LIME",
+    "GREEN",
+    "TEAL",
+    "CYAN",
+    "BLUE",
+    "COBALT",
+    "INDIGO",
+    "PURPLE",
+    "MAGENTA",
+    "PINK",
+    "ROSE",
+    "BROWN",
+    "BLACK",
+    "GUNMETAL",
+    "WHITE",
+    "SILVER"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "s2_tg",
+   "name": "FX2 Title Group",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "default": 2,
+   "live": true
+  },
+  {
+   "key": "s2_tf",
+   "name": "FX2 Title Frame",
+   "min": 0,
+   "max": 90,
+   "default": 22,
+   "display": "int",
+   "live": true,
+   "legacy": true
+  },
+  {
+   "key": "s2_k1",
+   "name": "FX2 Knob 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_k2",
+   "name": "FX2 Knob 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_k3",
+   "name": "FX2 Knob 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p1",
+   "name": "FX2 Param 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p2",
+   "name": "FX2 Param 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p3",
+   "name": "FX2 Param 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p4",
+   "name": "FX2 Param 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p5",
+   "name": "FX2 Param 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p6",
+   "name": "FX2 Param 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p7",
+   "name": "FX2 Param 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p8",
+   "name": "FX2 Param 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p9",
+   "name": "FX2 Param 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_pn1",
+   "name": "FX2 Param Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn2",
+   "name": "FX2 Param Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn3",
+   "name": "FX2 Param Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn4",
+   "name": "FX2 Param Name 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn5",
+   "name": "FX2 Param Name 5",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn6",
+   "name": "FX2 Param Name 6",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn7",
+   "name": "FX2 Param Name 7",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn8",
+   "name": "FX2 Param Name 8",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn9",
+   "name": "FX2 Param Name 9",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_n1",
+   "name": "FX2 Screen Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_v1",
+   "name": "FX2 Screen Value 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_n2",
+   "name": "FX2 Screen Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_v2",
+   "name": "FX2 Screen Value 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_n3",
+   "name": "FX2 Screen Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_v3",
+   "name": "FX2 Screen Value 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_name",
+   "name": "FX2 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pg",
+   "name": "FX2 Page Text",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_info",
+   "name": "FX2 Info",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_tnum",
+   "name": "FX2 Type Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_num",
+   "name": "FX2 Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_ir",
+   "name": "FX2 IR",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_e1",
+   "name": "FX2 About 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_e2",
+   "name": "FX2 About 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_e3",
+   "name": "FX2 About 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_e4",
+   "name": "FX2 About 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_sel",
+   "name": "FX3 Effect",
+   "min": 0,
+   "max": 454,
+   "default": 221,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 10
+  },
+  {
+   "key": "s3_on",
+   "name": "FX3 On",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 1
+  },
+  {
+   "key": "s3_fsw",
+   "name": "FX3 Bypass",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s3_led",
+   "name": "FX3 LED",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s3_page",
+   "name": "FX3 Page",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s3_cat",
+   "name": "FX3 Category",
+   "options": [
+    "THRU",
+    "DYNAMICS",
+    "FILTER",
+    "DRIVE",
+    "AMP",
+    "MODULATION",
+    "SFX",
+    "DELAY",
+    "REVERB",
+    "NAM",
+    "CAB",
+    "PACK",
+    "STUDIO",
+    "ARTIST"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s3_case",
+   "name": "FX3 Colour",
+   "options": [
+    "RED",
+    "ORANGE",
+    "AMBER",
+    "YELLOW",
+    "LIME",
+    "GREEN",
+    "TEAL",
+    "CYAN",
+    "BLUE",
+    "COBALT",
+    "INDIGO",
+    "PURPLE",
+    "MAGENTA",
+    "PINK",
+    "ROSE",
+    "BROWN",
+    "BLACK",
+    "GUNMETAL",
+    "WHITE",
+    "SILVER"
+   ],
+   "default": 8,
+   "refresh_display": true
+  },
+  {
+   "key": "s3_tg",
+   "name": "FX3 Title Group",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "default": 2,
+   "live": true
+  },
+  {
+   "key": "s3_tf",
+   "name": "FX3 Title Frame",
+   "min": 0,
+   "max": 90,
+   "default": 39,
+   "display": "int",
+   "live": true,
+   "legacy": true
+  },
+  {
+   "key": "s3_k1",
+   "name": "FX3 Knob 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_k2",
+   "name": "FX3 Knob 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_k3",
+   "name": "FX3 Knob 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p1",
+   "name": "FX3 Param 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p2",
+   "name": "FX3 Param 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p3",
+   "name": "FX3 Param 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p4",
+   "name": "FX3 Param 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p5",
+   "name": "FX3 Param 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p6",
+   "name": "FX3 Param 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p7",
+   "name": "FX3 Param 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p8",
+   "name": "FX3 Param 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p9",
+   "name": "FX3 Param 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_pn1",
+   "name": "FX3 Param Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn2",
+   "name": "FX3 Param Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn3",
+   "name": "FX3 Param Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn4",
+   "name": "FX3 Param Name 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn5",
+   "name": "FX3 Param Name 5",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn6",
+   "name": "FX3 Param Name 6",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn7",
+   "name": "FX3 Param Name 7",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn8",
+   "name": "FX3 Param Name 8",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn9",
+   "name": "FX3 Param Name 9",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_n1",
+   "name": "FX3 Screen Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_v1",
+   "name": "FX3 Screen Value 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_n2",
+   "name": "FX3 Screen Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_v2",
+   "name": "FX3 Screen Value 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_n3",
+   "name": "FX3 Screen Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_v3",
+   "name": "FX3 Screen Value 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_name",
+   "name": "FX3 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pg",
+   "name": "FX3 Page Text",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_info",
+   "name": "FX3 Info",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_tnum",
+   "name": "FX3 Type Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_num",
+   "name": "FX3 Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_ir",
+   "name": "FX3 IR",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_e1",
+   "name": "FX3 About 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_e2",
+   "name": "FX3 About 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_e3",
+   "name": "FX3 About 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_e4",
+   "name": "FX3 About 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_sel",
+   "name": "FX4 Effect",
+   "min": 0,
+   "max": 454,
+   "default": 8,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 10
+  },
+  {
+   "key": "s4_on",
+   "name": "FX4 On",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 1
+  },
+  {
+   "key": "s4_fsw",
+   "name": "FX4 Bypass",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s4_led",
+   "name": "FX4 LED",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s4_page",
+   "name": "FX4 Page",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s4_cat",
+   "name": "FX4 Category",
+   "options": [
+    "THRU",
+    "DYNAMICS",
+    "FILTER",
+    "DRIVE",
+    "AMP",
+    "MODULATION",
+    "SFX",
+    "DELAY",
+    "REVERB",
+    "NAM",
+    "CAB",
+    "PACK",
+    "STUDIO",
+    "ARTIST"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s4_case",
+   "name": "FX4 Colour",
+   "options": [
+    "RED",
+    "ORANGE",
+    "AMBER",
+    "YELLOW",
+    "LIME",
+    "GREEN",
+    "TEAL",
+    "CYAN",
+    "BLUE",
+    "COBALT",
+    "INDIGO",
+    "PURPLE",
+    "MAGENTA",
+    "PINK",
+    "ROSE",
+    "BROWN",
+    "BLACK",
+    "GUNMETAL",
+    "WHITE",
+    "SILVER"
+   ],
+   "default": 5,
+   "refresh_display": true
+  },
+  {
+   "key": "s4_tg",
+   "name": "FX4 Title Group",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s4_tf",
+   "name": "FX4 Title Frame",
+   "min": 0,
+   "max": 90,
+   "default": 8,
+   "display": "int",
+   "live": true,
+   "legacy": true
+  },
+  {
+   "key": "s4_k1",
+   "name": "FX4 Knob 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_k2",
+   "name": "FX4 Knob 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_k3",
+   "name": "FX4 Knob 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p1",
+   "name": "FX4 Param 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p2",
+   "name": "FX4 Param 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p3",
+   "name": "FX4 Param 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p4",
+   "name": "FX4 Param 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p5",
+   "name": "FX4 Param 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p6",
+   "name": "FX4 Param 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p7",
+   "name": "FX4 Param 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p8",
+   "name": "FX4 Param 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p9",
+   "name": "FX4 Param 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_pn1",
+   "name": "FX4 Param Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn2",
+   "name": "FX4 Param Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn3",
+   "name": "FX4 Param Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn4",
+   "name": "FX4 Param Name 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn5",
+   "name": "FX4 Param Name 5",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn6",
+   "name": "FX4 Param Name 6",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn7",
+   "name": "FX4 Param Name 7",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn8",
+   "name": "FX4 Param Name 8",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn9",
+   "name": "FX4 Param Name 9",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_n1",
+   "name": "FX4 Screen Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_v1",
+   "name": "FX4 Screen Value 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_n2",
+   "name": "FX4 Screen Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_v2",
+   "name": "FX4 Screen Value 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_n3",
+   "name": "FX4 Screen Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_v3",
+   "name": "FX4 Screen Value 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_name",
+   "name": "FX4 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pg",
+   "name": "FX4 Page Text",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_info",
+   "name": "FX4 Info",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_tnum",
+   "name": "FX4 Type Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_num",
+   "name": "FX4 Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_ir",
+   "name": "FX4 IR",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_e1",
+   "name": "FX4 About 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_e2",
+   "name": "FX4 About 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_e3",
+   "name": "FX4 About 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_e4",
+   "name": "FX4 About 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_sel",
+   "name": "FX5 Effect",
+   "min": 0,
+   "max": 454,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 10
+  },
+  {
+   "key": "s5_on",
+   "name": "FX5 On",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "s5_fsw",
+   "name": "FX5 Bypass",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s5_led",
+   "name": "FX5 LED",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s5_page",
+   "name": "FX5 Page",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s5_cat",
+   "name": "FX5 Category",
+   "options": [
+    "THRU",
+    "DYNAMICS",
+    "FILTER",
+    "DRIVE",
+    "AMP",
+    "MODULATION",
+    "SFX",
+    "DELAY",
+    "REVERB",
+    "NAM",
+    "CAB",
+    "PACK",
+    "STUDIO",
+    "ARTIST"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s5_case",
+   "name": "FX5 Colour",
+   "options": [
+    "RED",
+    "ORANGE",
+    "AMBER",
+    "YELLOW",
+    "LIME",
+    "GREEN",
+    "TEAL",
+    "CYAN",
+    "BLUE",
+    "COBALT",
+    "INDIGO",
+    "PURPLE",
+    "MAGENTA",
+    "PINK",
+    "ROSE",
+    "BROWN",
+    "BLACK",
+    "GUNMETAL",
+    "WHITE",
+    "SILVER"
+   ],
+   "default": 1,
+   "refresh_display": true
+  },
+  {
+   "key": "s5_tg",
+   "name": "FX5 Title Group",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s5_tf",
+   "name": "FX5 Title Frame",
+   "min": 0,
+   "max": 90,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "legacy": true
+  },
+  {
+   "key": "s5_k1",
+   "name": "FX5 Knob 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s5_k2",
+   "name": "FX5 Knob 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s5_k3",
+   "name": "FX5 Knob 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s5_p1",
+   "name": "FX5 Param 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s5_p2",
+   "name": "FX5 Param 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s5_p3",
+   "name": "FX5 Param 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s5_p4",
+   "name": "FX5 Param 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s5_p5",
+   "name": "FX5 Param 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s5_p6",
+   "name": "FX5 Param 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s5_p7",
+   "name": "FX5 Param 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s5_p8",
+   "name": "FX5 Param 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s5_p9",
+   "name": "FX5 Param 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s5_pn1",
+   "name": "FX5 Param Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_pn2",
+   "name": "FX5 Param Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_pn3",
+   "name": "FX5 Param Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_pn4",
+   "name": "FX5 Param Name 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_pn5",
+   "name": "FX5 Param Name 5",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_pn6",
+   "name": "FX5 Param Name 6",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_pn7",
+   "name": "FX5 Param Name 7",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_pn8",
+   "name": "FX5 Param Name 8",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_pn9",
+   "name": "FX5 Param Name 9",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_n1",
+   "name": "FX5 Screen Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_v1",
+   "name": "FX5 Screen Value 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_n2",
+   "name": "FX5 Screen Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_v2",
+   "name": "FX5 Screen Value 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_n3",
+   "name": "FX5 Screen Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_v3",
+   "name": "FX5 Screen Value 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_name",
+   "name": "FX5 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_pg",
+   "name": "FX5 Page Text",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_info",
+   "name": "FX5 Info",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_tnum",
+   "name": "FX5 Type Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_num",
+   "name": "FX5 Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_ir",
+   "name": "FX5 IR",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_e1",
+   "name": "FX5 About 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_e2",
+   "name": "FX5 About 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_e3",
+   "name": "FX5 About 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s5_e4",
+   "name": "FX5 About 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_sel",
+   "name": "FX6 Effect",
+   "min": 0,
+   "max": 454,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 10
+  },
+  {
+   "key": "s6_on",
+   "name": "FX6 On",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "s6_fsw",
+   "name": "FX6 Bypass",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s6_led",
+   "name": "FX6 LED",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s6_page",
+   "name": "FX6 Page",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s6_cat",
+   "name": "FX6 Category",
+   "options": [
+    "THRU",
+    "DYNAMICS",
+    "FILTER",
+    "DRIVE",
+    "AMP",
+    "MODULATION",
+    "SFX",
+    "DELAY",
+    "REVERB",
+    "NAM",
+    "CAB",
+    "PACK",
+    "STUDIO",
+    "ARTIST"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s6_case",
+   "name": "FX6 Colour",
+   "options": [
+    "RED",
+    "ORANGE",
+    "AMBER",
+    "YELLOW",
+    "LIME",
+    "GREEN",
+    "TEAL",
+    "CYAN",
+    "BLUE",
+    "COBALT",
+    "INDIGO",
+    "PURPLE",
+    "MAGENTA",
+    "PINK",
+    "ROSE",
+    "BROWN",
+    "BLACK",
+    "GUNMETAL",
+    "WHITE",
+    "SILVER"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "s6_tg",
+   "name": "FX6 Title Group",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s6_tf",
+   "name": "FX6 Title Frame",
+   "min": 0,
+   "max": 90,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "legacy": true
+  },
+  {
+   "key": "s6_k1",
+   "name": "FX6 Knob 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s6_k2",
+   "name": "FX6 Knob 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s6_k3",
+   "name": "FX6 Knob 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s6_p1",
+   "name": "FX6 Param 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s6_p2",
+   "name": "FX6 Param 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s6_p3",
+   "name": "FX6 Param 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s6_p4",
+   "name": "FX6 Param 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s6_p5",
+   "name": "FX6 Param 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s6_p6",
+   "name": "FX6 Param 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s6_p7",
+   "name": "FX6 Param 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s6_p8",
+   "name": "FX6 Param 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s6_p9",
+   "name": "FX6 Param 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s6_pn1",
+   "name": "FX6 Param Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_pn2",
+   "name": "FX6 Param Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_pn3",
+   "name": "FX6 Param Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_pn4",
+   "name": "FX6 Param Name 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_pn5",
+   "name": "FX6 Param Name 5",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_pn6",
+   "name": "FX6 Param Name 6",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_pn7",
+   "name": "FX6 Param Name 7",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_pn8",
+   "name": "FX6 Param Name 8",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_pn9",
+   "name": "FX6 Param Name 9",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_n1",
+   "name": "FX6 Screen Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_v1",
+   "name": "FX6 Screen Value 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_n2",
+   "name": "FX6 Screen Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_v2",
+   "name": "FX6 Screen Value 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_n3",
+   "name": "FX6 Screen Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_v3",
+   "name": "FX6 Screen Value 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_name",
+   "name": "FX6 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_pg",
+   "name": "FX6 Page Text",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_info",
+   "name": "FX6 Info",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_tnum",
+   "name": "FX6 Type Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_num",
+   "name": "FX6 Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_ir",
+   "name": "FX6 IR",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_e1",
+   "name": "FX6 About 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_e2",
+   "name": "FX6 About 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_e3",
+   "name": "FX6 About 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s6_e4",
+   "name": "FX6 About 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_sel",
+   "name": "FX7 Effect",
+   "min": 0,
+   "max": 454,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 10
+  },
+  {
+   "key": "s7_on",
+   "name": "FX7 On",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "s7_fsw",
+   "name": "FX7 Bypass",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s7_led",
+   "name": "FX7 LED",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s7_page",
+   "name": "FX7 Page",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s7_cat",
+   "name": "FX7 Category",
+   "options": [
+    "THRU",
+    "DYNAMICS",
+    "FILTER",
+    "DRIVE",
+    "AMP",
+    "MODULATION",
+    "SFX",
+    "DELAY",
+    "REVERB",
+    "NAM",
+    "CAB",
+    "PACK",
+    "STUDIO",
+    "ARTIST"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s7_case",
+   "name": "FX7 Colour",
+   "options": [
+    "RED",
+    "ORANGE",
+    "AMBER",
+    "YELLOW",
+    "LIME",
+    "GREEN",
+    "TEAL",
+    "CYAN",
+    "BLUE",
+    "COBALT",
+    "INDIGO",
+    "PURPLE",
+    "MAGENTA",
+    "PINK",
+    "ROSE",
+    "BROWN",
+    "BLACK",
+    "GUNMETAL",
+    "WHITE",
+    "SILVER"
+   ],
+   "default": 8,
+   "refresh_display": true
+  },
+  {
+   "key": "s7_tg",
+   "name": "FX7 Title Group",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s7_tf",
+   "name": "FX7 Title Frame",
+   "min": 0,
+   "max": 90,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "legacy": true
+  },
+  {
+   "key": "s7_k1",
+   "name": "FX7 Knob 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s7_k2",
+   "name": "FX7 Knob 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s7_k3",
+   "name": "FX7 Knob 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s7_p1",
+   "name": "FX7 Param 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s7_p2",
+   "name": "FX7 Param 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s7_p3",
+   "name": "FX7 Param 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s7_p4",
+   "name": "FX7 Param 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s7_p5",
+   "name": "FX7 Param 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s7_p6",
+   "name": "FX7 Param 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s7_p7",
+   "name": "FX7 Param 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s7_p8",
+   "name": "FX7 Param 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s7_p9",
+   "name": "FX7 Param 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s7_pn1",
+   "name": "FX7 Param Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_pn2",
+   "name": "FX7 Param Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_pn3",
+   "name": "FX7 Param Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_pn4",
+   "name": "FX7 Param Name 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_pn5",
+   "name": "FX7 Param Name 5",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_pn6",
+   "name": "FX7 Param Name 6",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_pn7",
+   "name": "FX7 Param Name 7",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_pn8",
+   "name": "FX7 Param Name 8",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_pn9",
+   "name": "FX7 Param Name 9",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_n1",
+   "name": "FX7 Screen Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_v1",
+   "name": "FX7 Screen Value 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_n2",
+   "name": "FX7 Screen Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_v2",
+   "name": "FX7 Screen Value 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_n3",
+   "name": "FX7 Screen Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_v3",
+   "name": "FX7 Screen Value 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_name",
+   "name": "FX7 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_pg",
+   "name": "FX7 Page Text",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_info",
+   "name": "FX7 Info",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_tnum",
+   "name": "FX7 Type Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_num",
+   "name": "FX7 Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_ir",
+   "name": "FX7 IR",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_e1",
+   "name": "FX7 About 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_e2",
+   "name": "FX7 About 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_e3",
+   "name": "FX7 About 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s7_e4",
+   "name": "FX7 About 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_sel",
+   "name": "FX8 Effect",
+   "min": 0,
+   "max": 454,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 10
+  },
+  {
+   "key": "s8_on",
+   "name": "FX8 On",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "s8_fsw",
+   "name": "FX8 Bypass",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s8_led",
+   "name": "FX8 LED",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s8_page",
+   "name": "FX8 Page",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s8_cat",
+   "name": "FX8 Category",
+   "options": [
+    "THRU",
+    "DYNAMICS",
+    "FILTER",
+    "DRIVE",
+    "AMP",
+    "MODULATION",
+    "SFX",
+    "DELAY",
+    "REVERB",
+    "NAM",
+    "CAB",
+    "PACK",
+    "STUDIO",
+    "ARTIST"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s8_case",
+   "name": "FX8 Colour",
+   "options": [
+    "RED",
+    "ORANGE",
+    "AMBER",
+    "YELLOW",
+    "LIME",
+    "GREEN",
+    "TEAL",
+    "CYAN",
+    "BLUE",
+    "COBALT",
+    "INDIGO",
+    "PURPLE",
+    "MAGENTA",
+    "PINK",
+    "ROSE",
+    "BROWN",
+    "BLACK",
+    "GUNMETAL",
+    "WHITE",
+    "SILVER"
+   ],
+   "default": 5,
+   "refresh_display": true
+  },
+  {
+   "key": "s8_tg",
+   "name": "FX8 Title Group",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s8_tf",
+   "name": "FX8 Title Frame",
+   "min": 0,
+   "max": 90,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "legacy": true
+  },
+  {
+   "key": "s8_k1",
+   "name": "FX8 Knob 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s8_k2",
+   "name": "FX8 Knob 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s8_k3",
+   "name": "FX8 Knob 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s8_p1",
+   "name": "FX8 Param 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s8_p2",
+   "name": "FX8 Param 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s8_p3",
+   "name": "FX8 Param 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s8_p4",
+   "name": "FX8 Param 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s8_p5",
+   "name": "FX8 Param 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s8_p6",
+   "name": "FX8 Param 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s8_p7",
+   "name": "FX8 Param 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s8_p8",
+   "name": "FX8 Param 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s8_p9",
+   "name": "FX8 Param 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s8_pn1",
+   "name": "FX8 Param Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_pn2",
+   "name": "FX8 Param Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_pn3",
+   "name": "FX8 Param Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_pn4",
+   "name": "FX8 Param Name 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_pn5",
+   "name": "FX8 Param Name 5",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_pn6",
+   "name": "FX8 Param Name 6",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_pn7",
+   "name": "FX8 Param Name 7",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_pn8",
+   "name": "FX8 Param Name 8",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_pn9",
+   "name": "FX8 Param Name 9",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_n1",
+   "name": "FX8 Screen Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_v1",
+   "name": "FX8 Screen Value 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_n2",
+   "name": "FX8 Screen Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_v2",
+   "name": "FX8 Screen Value 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_n3",
+   "name": "FX8 Screen Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_v3",
+   "name": "FX8 Screen Value 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_name",
+   "name": "FX8 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_pg",
+   "name": "FX8 Page Text",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_info",
+   "name": "FX8 Info",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_tnum",
+   "name": "FX8 Type Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_num",
+   "name": "FX8 Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_ir",
+   "name": "FX8 IR",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_e1",
+   "name": "FX8 About 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_e2",
+   "name": "FX8 About 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_e3",
+   "name": "FX8 About 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s8_e4",
+   "name": "FX8 About 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_prev",
+   "name": "FX1 Effect <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s1_sel",
+   "step_delta": -1
+  },
+  {
+   "key": "s1_next",
+   "name": "FX1 Effect >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s1_sel",
+   "step_delta": 1
+  },
+  {
+   "key": "s2_prev",
+   "name": "FX2 Effect <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s2_sel",
+   "step_delta": -1
+  },
+  {
+   "key": "s2_next",
+   "name": "FX2 Effect >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s2_sel",
+   "step_delta": 1
+  },
+  {
+   "key": "s3_prev",
+   "name": "FX3 Effect <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s3_sel",
+   "step_delta": -1
+  },
+  {
+   "key": "s3_next",
+   "name": "FX3 Effect >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s3_sel",
+   "step_delta": 1
+  },
+  {
+   "key": "s4_prev",
+   "name": "FX4 Effect <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s4_sel",
+   "step_delta": -1
+  },
+  {
+   "key": "s4_next",
+   "name": "FX4 Effect >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s4_sel",
+   "step_delta": 1
+  },
+  {
+   "key": "s5_prev",
+   "name": "FX5 Effect <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s5_sel",
+   "step_delta": -1
+  },
+  {
+   "key": "s5_next",
+   "name": "FX5 Effect >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s5_sel",
+   "step_delta": 1
+  },
+  {
+   "key": "s6_prev",
+   "name": "FX6 Effect <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s6_sel",
+   "step_delta": -1
+  },
+  {
+   "key": "s6_next",
+   "name": "FX6 Effect >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s6_sel",
+   "step_delta": 1
+  },
+  {
+   "key": "s7_prev",
+   "name": "FX7 Effect <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s7_sel",
+   "step_delta": -1
+  },
+  {
+   "key": "s7_next",
+   "name": "FX7 Effect >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s7_sel",
+   "step_delta": 1
+  },
+  {
+   "key": "s8_prev",
+   "name": "FX8 Effect <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s8_sel",
+   "step_delta": -1
+  },
+  {
+   "key": "s8_next",
+   "name": "FX8 Effect >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s8_sel",
+   "step_delta": 1
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "name": "Z-FX-Nano",
+ "params": [
+  {
+   "key": "s1_sel",
+   "name": "Effect",
+   "min": 0,
+   "max": 453,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 10
+  },
+  {
+   "key": "s1_p1",
+   "name": "Param 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p2",
+   "name": "Param 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p3",
+   "name": "Param 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p4",
+   "name": "Param 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p5",
+   "name": "Param 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p6",
+   "name": "Param 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p7",
+   "name": "Param 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p8",
+   "name": "Param 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p9",
+   "name": "Param 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "master",
+   "name": "Output",
+   "min": 0,
+   "max": 150,
+   "default": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "rescan",
+   "name": "Rescan Files",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "status",
+   "name": "Status",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_led",
+   "name": "LED",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s1_cat",
+   "name": "Category",
+   "options": [
+    "THRU",
+    "DYNAMICS",
+    "FILTER",
+    "DRIVE",
+    "AMP",
+    "MODULATION",
+    "SFX",
+    "DELAY",
+    "REVERB",
+    "NAM",
+    "CAB",
+    "PACK",
+    "STUDIO",
+    "ARTIST"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s1_tg",
+   "name": "Title Group",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s1_tf",
+   "name": "Title Frame",
+   "min": 0,
+   "max": 90,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "legacy": true
+  },
+  {
+   "key": "s1_info",
+   "name": "Info",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_tnum",
+   "name": "Type Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_num",
+   "name": "Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_ir",
+   "name": "IR",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_e1",
+   "name": "About 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_e2",
+   "name": "About 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_e3",
+   "name": "About 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_e4",
+   "name": "About 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_prev",
+   "name": "Effect <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s1_sel",
+   "step_delta": -1
+  },
+  {
+   "key": "s1_next",
+   "name": "Effect >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s1_sel",
+   "step_delta": 1
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+# Python packages the generators and the skin tools use (versions the 2026-11-28 builds used)
+Pillow==12.3.0
+numpy==2.5.3
+scipy==1.18.1
+fonttools
+playwright==1.63.0   # then: python3 -m playwright install chromium

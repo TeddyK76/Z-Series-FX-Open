@@ -1,0 +1,14 @@
+{
+  "_comment": "MPC Sample Knob FX mapping (SDK 1.1, docs/knob-fx.md): 0-based parameter indexes, permanent like the parameter order. Knob 1 picks the whole chain (the factory patches), knob 2 the first pedal, knob 3 the output; with SHIFT, the first pedal's three knobs.",
+  "shortName": "Z-Stomp BQ",
+  "knobs": [
+    {"parameter": 2, "label": "Patch"},
+    {"parameter": 9, "label": "FX1"},
+    {"parameter": 0, "label": "Output"}
+  ],
+  "shiftKnobs": [
+    {"parameter": 21, "label": "FX1 K1"},
+    {"parameter": 22, "label": "FX1 K2"},
+    {"parameter": 23, "label": "FX1 K3"}
+  ]
+}

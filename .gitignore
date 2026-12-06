@@ -1,0 +1,5 @@
+zsb/sdk/
+zsb/tests/zshell*
+zsb/vst/build/presettest*
+**/.live/
+**/hostlog*.txt

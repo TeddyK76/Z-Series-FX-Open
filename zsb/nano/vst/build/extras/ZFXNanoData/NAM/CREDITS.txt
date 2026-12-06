@@ -1,0 +1,59 @@
+NAM models shipped with Z-Stomp and Z-Rack (4.0)
+
+Each model is a 'Feather'-size Neural Amp Modeler network trained by Z-Stomp's tools/nam/namdistill.c to match a
+community capture from https://github.com/pelennor2170/NAM_models (made by members of the Neural Amp Modeler
+Facebook group, licensed GNU GPL v3; see COPYING). The models here are distributed under the same licence.
+Names are the amps' model names only; the makers' brands are not used. Add your own .nam files to this folder
+and press RESCAN.
+
+File | source capture | captured by | ESR of the Feather copy
+01 JCM900 ChA G6.nam | Tim R JCM90050WDualVerbCHAG6.nam | Tim R | 0.0066
+02 JCM900 ChA G10.nam | Tim R JCM90050WDualVerbchAG10.nam | Tim R | 0.0141
+03 JCM900 ChB G8.nam | Tim R JCM90050WDualVerbChBG8.nam | Tim R | 0.0215
+04 JCM900 ChB G12.nam | Tim R JCM90050WDualVerbChBG12.nam | Tim R | 0.0377
+05 JCM900 ChB G20.nam | Tim R JCM90050WDualVerbChBG20.nam | Tim R | 0.0350
+06 JCM2000 Clean.nam | Tim R JCM2000 Clean.nam | Tim R | 0.0099
+07 JCM2000 Crunch.nam | Tim R JCM2000 Crunch.nam | Tim R | 0.0184
+08 JCM2000 Crunch Boost.nam | Tim R JCM2000 Crunch 805'd.nam | Tim R | 0.0086
+09 JCM2000 Lead Boost.nam | Tim R JCM2000 L2 G8 805'd.nam | Tim R | 0.0153
+10 JVM Crunch Orange.nam | Phillipe P JVM-CR-OR-NoDrive-ESR0,017.nam | Phillipe P | 0.0144
+11 JVM OD1 Green.nam | Phillipe P JVM-OD1-GR-NoDrive-ESR0,015.nam | Phillipe P | 0.0102
+12 JVM OD2 Red.nam | Phillipe P JVM-OD2-RD-NoDrive-ESR0,003.nam | Phillipe P | 0.0143
+13 Twin Reverb Normal.nam | Tim R Fender TwinVerb Norm Bright.nam | Tim R | 0.0040
+14 Twin Reverb Vibrato.nam | Tim R Fender TwinVerb Vibrato Bright.nam | Tim R | 0.0029
+15 AC15 Top Boost.nam | Phillipe P VOXAC15-TopBoost.nam | Phillipe P | 0.0352
+16 AC15 Normal.nam | Phillipe P VOXAC15-JonAr1.nam | Phillipe P | 0.0173
+17 Mark IV Lead.nam | Roman A LT_MESA_MARKIV_1.nam | Roman A | 0.0181
+18 Mark 2x12 Combo.nam | Tudor N [Mesa 2x12] Input@HI_Dep@6_Gir@6.5_Pres@8.5_Bas@6.5_Mid@5_Tre@10_Mas@5_Gain@10_CHAR@mid_ERA@lft_EDG@mid_FEL@up ESR_0.0146_normalized-6dB.nam | Tudor N | 0.0635
+19 5150 Block Letter.nam | Helga B 5150 BlockLetter - NoBoost.nam | Helga B | 0.0395
+20 5150 BL Boosted.nam | Helga B 5150 BlockLetter - Boosted.nam | Helga B | 0.0606
+21 6505+ Red.nam | Helga B 6505+ Red ch - NoBoost.nam | Helga B | 0.0509
+22 6505+ Green.nam | Helga B 6505+ Green ch - NoBoost.nam | Helga B | 0.0169
+23 5150 III Crunch.nam | Tim R 5152 Crunch No Boost.nam | Tim R | 0.0181
+24 5150 III Lead.nam | Tim R 5152 Lead No Boost.nam | Tim R | 0.0372
+25 JSX Ultra.nam | Helga B JSX Ultra - No Boost.nam | Helga B | 0.0450
+26 JSX Crunch.nam | Helga B JSX-Crunch-NoBoost-0,004.nam | Helga B | 0.0307
+27 XXX KT77.nam | Helga B XXX-KT77-NoBoost.nam | Helga B | 0.0369
+28 XXX 6L6 Boost.nam | Helga B XXX-6L6-M77-ESR0015.nam | Helga B | 0.0662
+29 Savage 120.nam | Tom C Axe FX 2 Engl Savage.nam | Tom C | 0.1453
+30 E530 + DS-1.nam | Tom C Engl e530 preamp & 840 power amp with Boss DS1 Overdrive.nam | Tom C | 0.1203
+31 Rockerverb.nam | Tom C Axe FX 2 Orange Rockerverb.nam | Tom C | 0.0636
+32 JC Lead G4.nam | Tim R Jet City G4.nam | Tim R | 0.0063
+33 JC Lead G6.nam | Tim R Jet City G6.nam | Tim R | 0.0075
+34 JC Lead G9 Boost.nam | Tim R Jet City G9 Boosted.nam | Tim R | 0.0198
+35 Pro Mod Gear 1.nam | Tim R Splawn Pro Mod 1st Gear - G12.nam | Tim R | 0.0349
+36 Pro Mod Gear 2.nam | Tim R Splawn Pro Mod 2nd Gear - G12.nam | Tim R | 0.0548
+37 Pro Mod Gear 3.nam | Tim R Splawn Pro Mod 3rd Gear - G12.nam | Tim R | 0.0524
+38 Shirley Clean.nam | Sascha S DirtyShirleyMini_Clean_B1_M6_T7_MV10_G4.nam | Sascha S | 0.0359
+39 Shirley Crunch 6.nam | Sascha S DirtyShirleyMini_crunch_G6.nam | Sascha S | 0.0253
+40 Shirley Crunch 8.nam | Sascha S DirtyShirleyMini_crunch_G8.nam | Sascha S | 0.0169
+41 GH100S Crunch.nam | Phillipe P LaneyGH100S-Lo-CrunchGain-ESR0,024.nam | Phillipe P | 0.0103
+42 333 Crunch.nam | Phillipe P Bug333-Crunch-NoDrive-ESR0,002.nam | Phillipe P | 0.0163
+43 6262 Lead.nam | Phillipe P Bugera6262-Lead-NoDrive-ESR0,009.nam | Phillipe P | 0.0513
+44 Super 59 Clean.nam | Tim R Magnatone Super 59 Mkii Ch1 Norm.nam | Tim R | 0.0252
+45 Super 59 Pushed.nam | Tim R Magnatone Super 59 Mkii Pushed.nam | Tim R | 0.0275
+46 King Kong 60s.nam | George B Ceriatone King Kong Channel 1 60s mode.nam | George B | 0.0079
+47 King Kong 80s.nam | George B Ceriatone King Kong Channel 2 80s mode both br sw R.nam | George B | 0.0501
+48 MIG50.nam | Mikhail K Sovtek MIG50.nam | Mikhail K | 0.0136
+49 Meshuggah Sig.nam | Roman A YERASOV_MESHUGGAH.nam | Roman A | 0.0447
+50 Molecular 50.nam | Tudor N Ceriatone Molecular 50.nam | Tudor N | 0.0672

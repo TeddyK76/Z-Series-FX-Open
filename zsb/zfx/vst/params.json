@@ -1,0 +1,1533 @@
+{
+ "name": "Z-Rack",
+ "params": [
+  {
+   "key": "master",
+   "name": "Output",
+   "min": 0,
+   "max": 150,
+   "default": 100,
+   "dynamic_display": true
+  },
+  {
+   "key": "pedal",
+   "name": "All FX",
+   "options": [
+    "BYPASS",
+    "ON"
+   ],
+   "default": 1
+  },
+  {
+   "key": "patch",
+   "name": "Patch",
+   "min": 0,
+   "max": 767,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "refresh_display": true,
+   "nudge_pct": 3
+  },
+  {
+   "key": "patch_prev",
+   "name": "Patch <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "patch",
+   "step_delta": -1
+  },
+  {
+   "key": "patch_next",
+   "name": "Patch >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "patch",
+   "step_delta": 1
+  },
+  {
+   "key": "save",
+   "name": "Save Chain",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "rescan",
+   "name": "Rescan Files",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "status",
+   "name": "Status",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "info_name",
+   "name": "Patch Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_sel",
+   "name": "Unit 1 Effect",
+   "min": 0,
+   "max": 454,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 10
+  },
+  {
+   "key": "s1_on",
+   "name": "Unit 1 On",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 1
+  },
+  {
+   "key": "s1_fsw",
+   "name": "Unit 1 Bypass",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s1_led",
+   "name": "Unit 1 LED",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s1_page",
+   "name": "Unit 1 Page",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s1_cat",
+   "name": "Unit 1 Category",
+   "options": [
+    "THRU",
+    "DYNAMICS",
+    "FILTER",
+    "DRIVE",
+    "AMP",
+    "MODULATION",
+    "SFX",
+    "DELAY",
+    "REVERB",
+    "NAM",
+    "CAB",
+    "PACK",
+    "STUDIO",
+    "ARTIST"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s1_tg",
+   "name": "Unit 1 Title Group",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s1_tf",
+   "name": "Unit 1 Title Frame",
+   "min": 0,
+   "max": 90,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "legacy": true
+  },
+  {
+   "key": "s1_k1",
+   "name": "Unit 1 Knob 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_k2",
+   "name": "Unit 1 Knob 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_k3",
+   "name": "Unit 1 Knob 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p1",
+   "name": "Unit 1 Param 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p2",
+   "name": "Unit 1 Param 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p3",
+   "name": "Unit 1 Param 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p4",
+   "name": "Unit 1 Param 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p5",
+   "name": "Unit 1 Param 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p6",
+   "name": "Unit 1 Param 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p7",
+   "name": "Unit 1 Param 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p8",
+   "name": "Unit 1 Param 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_p9",
+   "name": "Unit 1 Param 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s1_pn1",
+   "name": "Unit 1 Knob 1 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn2",
+   "name": "Unit 1 Knob 2 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn3",
+   "name": "Unit 1 Knob 3 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn4",
+   "name": "Unit 1 Knob 4 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn5",
+   "name": "Unit 1 Knob 5 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn6",
+   "name": "Unit 1 Knob 6 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn7",
+   "name": "Unit 1 Knob 7 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn8",
+   "name": "Unit 1 Knob 8 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pn9",
+   "name": "Unit 1 Knob 9 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_n1",
+   "name": "Unit 1 Screen Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_v1",
+   "name": "Unit 1 Screen Value 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_n2",
+   "name": "Unit 1 Screen Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_v2",
+   "name": "Unit 1 Screen Value 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_n3",
+   "name": "Unit 1 Screen Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_v3",
+   "name": "Unit 1 Screen Value 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_name",
+   "name": "Unit 1 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_pg",
+   "name": "Unit 1 Page Text",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_info",
+   "name": "Unit 1 Info",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_tnum",
+   "name": "Unit 1 Type Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_num",
+   "name": "Unit 1 Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_ir",
+   "name": "Unit 1 IR",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_e1",
+   "name": "Unit 1 About 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_e2",
+   "name": "Unit 1 About 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_e3",
+   "name": "Unit 1 About 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_e4",
+   "name": "Unit 1 About 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_sel",
+   "name": "Unit 2 Effect",
+   "min": 0,
+   "max": 454,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 10
+  },
+  {
+   "key": "s2_on",
+   "name": "Unit 2 On",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 1
+  },
+  {
+   "key": "s2_fsw",
+   "name": "Unit 2 Bypass",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s2_led",
+   "name": "Unit 2 LED",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s2_page",
+   "name": "Unit 2 Page",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s2_cat",
+   "name": "Unit 2 Category",
+   "options": [
+    "THRU",
+    "DYNAMICS",
+    "FILTER",
+    "DRIVE",
+    "AMP",
+    "MODULATION",
+    "SFX",
+    "DELAY",
+    "REVERB",
+    "NAM",
+    "CAB",
+    "PACK",
+    "STUDIO",
+    "ARTIST"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s2_tg",
+   "name": "Unit 2 Title Group",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s2_tf",
+   "name": "Unit 2 Title Frame",
+   "min": 0,
+   "max": 90,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "legacy": true
+  },
+  {
+   "key": "s2_k1",
+   "name": "Unit 2 Knob 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_k2",
+   "name": "Unit 2 Knob 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_k3",
+   "name": "Unit 2 Knob 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p1",
+   "name": "Unit 2 Param 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p2",
+   "name": "Unit 2 Param 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p3",
+   "name": "Unit 2 Param 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p4",
+   "name": "Unit 2 Param 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p5",
+   "name": "Unit 2 Param 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p6",
+   "name": "Unit 2 Param 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p7",
+   "name": "Unit 2 Param 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p8",
+   "name": "Unit 2 Param 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_p9",
+   "name": "Unit 2 Param 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s2_pn1",
+   "name": "Unit 2 Knob 1 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn2",
+   "name": "Unit 2 Knob 2 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn3",
+   "name": "Unit 2 Knob 3 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn4",
+   "name": "Unit 2 Knob 4 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn5",
+   "name": "Unit 2 Knob 5 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn6",
+   "name": "Unit 2 Knob 6 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn7",
+   "name": "Unit 2 Knob 7 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn8",
+   "name": "Unit 2 Knob 8 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pn9",
+   "name": "Unit 2 Knob 9 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_n1",
+   "name": "Unit 2 Screen Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_v1",
+   "name": "Unit 2 Screen Value 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_n2",
+   "name": "Unit 2 Screen Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_v2",
+   "name": "Unit 2 Screen Value 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_n3",
+   "name": "Unit 2 Screen Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_v3",
+   "name": "Unit 2 Screen Value 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_name",
+   "name": "Unit 2 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_pg",
+   "name": "Unit 2 Page Text",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_info",
+   "name": "Unit 2 Info",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_tnum",
+   "name": "Unit 2 Type Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_num",
+   "name": "Unit 2 Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_ir",
+   "name": "Unit 2 IR",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_e1",
+   "name": "Unit 2 About 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_e2",
+   "name": "Unit 2 About 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_e3",
+   "name": "Unit 2 About 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s2_e4",
+   "name": "Unit 2 About 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_sel",
+   "name": "Unit 3 Effect",
+   "min": 0,
+   "max": 454,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 10
+  },
+  {
+   "key": "s3_on",
+   "name": "Unit 3 On",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 1
+  },
+  {
+   "key": "s3_fsw",
+   "name": "Unit 3 Bypass",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s3_led",
+   "name": "Unit 3 LED",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s3_page",
+   "name": "Unit 3 Page",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s3_cat",
+   "name": "Unit 3 Category",
+   "options": [
+    "THRU",
+    "DYNAMICS",
+    "FILTER",
+    "DRIVE",
+    "AMP",
+    "MODULATION",
+    "SFX",
+    "DELAY",
+    "REVERB",
+    "NAM",
+    "CAB",
+    "PACK",
+    "STUDIO",
+    "ARTIST"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s3_tg",
+   "name": "Unit 3 Title Group",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s3_tf",
+   "name": "Unit 3 Title Frame",
+   "min": 0,
+   "max": 90,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "legacy": true
+  },
+  {
+   "key": "s3_k1",
+   "name": "Unit 3 Knob 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_k2",
+   "name": "Unit 3 Knob 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_k3",
+   "name": "Unit 3 Knob 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p1",
+   "name": "Unit 3 Param 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p2",
+   "name": "Unit 3 Param 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p3",
+   "name": "Unit 3 Param 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p4",
+   "name": "Unit 3 Param 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p5",
+   "name": "Unit 3 Param 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p6",
+   "name": "Unit 3 Param 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p7",
+   "name": "Unit 3 Param 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p8",
+   "name": "Unit 3 Param 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_p9",
+   "name": "Unit 3 Param 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s3_pn1",
+   "name": "Unit 3 Knob 1 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn2",
+   "name": "Unit 3 Knob 2 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn3",
+   "name": "Unit 3 Knob 3 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn4",
+   "name": "Unit 3 Knob 4 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn5",
+   "name": "Unit 3 Knob 5 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn6",
+   "name": "Unit 3 Knob 6 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn7",
+   "name": "Unit 3 Knob 7 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn8",
+   "name": "Unit 3 Knob 8 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pn9",
+   "name": "Unit 3 Knob 9 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_n1",
+   "name": "Unit 3 Screen Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_v1",
+   "name": "Unit 3 Screen Value 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_n2",
+   "name": "Unit 3 Screen Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_v2",
+   "name": "Unit 3 Screen Value 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_n3",
+   "name": "Unit 3 Screen Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_v3",
+   "name": "Unit 3 Screen Value 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_name",
+   "name": "Unit 3 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_pg",
+   "name": "Unit 3 Page Text",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_info",
+   "name": "Unit 3 Info",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_tnum",
+   "name": "Unit 3 Type Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_num",
+   "name": "Unit 3 Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_ir",
+   "name": "Unit 3 IR",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_e1",
+   "name": "Unit 3 About 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_e2",
+   "name": "Unit 3 About 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_e3",
+   "name": "Unit 3 About 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s3_e4",
+   "name": "Unit 3 About 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_sel",
+   "name": "Unit 4 Effect",
+   "min": 0,
+   "max": 454,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 10
+  },
+  {
+   "key": "s4_on",
+   "name": "Unit 4 On",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 1
+  },
+  {
+   "key": "s4_fsw",
+   "name": "Unit 4 Bypass",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s4_led",
+   "name": "Unit 4 LED",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s4_page",
+   "name": "Unit 4 Page",
+   "min": 0,
+   "max": 1,
+   "momentary": true
+  },
+  {
+   "key": "s4_cat",
+   "name": "Unit 4 Category",
+   "options": [
+    "THRU",
+    "DYNAMICS",
+    "FILTER",
+    "DRIVE",
+    "AMP",
+    "MODULATION",
+    "SFX",
+    "DELAY",
+    "REVERB",
+    "NAM",
+    "CAB",
+    "PACK",
+    "STUDIO",
+    "ARTIST"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s4_tg",
+   "name": "Unit 4 Title Group",
+   "options": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "default": 0,
+   "live": true
+  },
+  {
+   "key": "s4_tf",
+   "name": "Unit 4 Title Frame",
+   "min": 0,
+   "max": 90,
+   "default": 0,
+   "display": "int",
+   "live": true,
+   "legacy": true
+  },
+  {
+   "key": "s4_k1",
+   "name": "Unit 4 Knob 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_k2",
+   "name": "Unit 4 Knob 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_k3",
+   "name": "Unit 4 Knob 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p1",
+   "name": "Unit 4 Param 1",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p2",
+   "name": "Unit 4 Param 2",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p3",
+   "name": "Unit 4 Param 3",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p4",
+   "name": "Unit 4 Param 4",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p5",
+   "name": "Unit 4 Param 5",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p6",
+   "name": "Unit 4 Param 6",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p7",
+   "name": "Unit 4 Param 7",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p8",
+   "name": "Unit 4 Param 8",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_p9",
+   "name": "Unit 4 Param 9",
+   "min": 0.0,
+   "max": 1.0,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "s4_pn1",
+   "name": "Unit 4 Knob 1 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn2",
+   "name": "Unit 4 Knob 2 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn3",
+   "name": "Unit 4 Knob 3 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn4",
+   "name": "Unit 4 Knob 4 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn5",
+   "name": "Unit 4 Knob 5 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn6",
+   "name": "Unit 4 Knob 6 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn7",
+   "name": "Unit 4 Knob 7 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn8",
+   "name": "Unit 4 Knob 8 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pn9",
+   "name": "Unit 4 Knob 9 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_n1",
+   "name": "Unit 4 Screen Name 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_v1",
+   "name": "Unit 4 Screen Value 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_n2",
+   "name": "Unit 4 Screen Name 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_v2",
+   "name": "Unit 4 Screen Value 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_n3",
+   "name": "Unit 4 Screen Name 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_v3",
+   "name": "Unit 4 Screen Value 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_name",
+   "name": "Unit 4 Name",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_pg",
+   "name": "Unit 4 Page Text",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_info",
+   "name": "Unit 4 Info",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_tnum",
+   "name": "Unit 4 Type Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_num",
+   "name": "Unit 4 Number",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_ir",
+   "name": "Unit 4 IR",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_e1",
+   "name": "Unit 4 About 1",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_e2",
+   "name": "Unit 4 About 2",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_e3",
+   "name": "Unit 4 About 3",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s4_e4",
+   "name": "Unit 4 About 4",
+   "type": "readout",
+   "display": "string"
+  },
+  {
+   "key": "s1_prev",
+   "name": "Unit 1 Effect <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s1_sel",
+   "step_delta": -1
+  },
+  {
+   "key": "s1_next",
+   "name": "Unit 1 Effect >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s1_sel",
+   "step_delta": 1
+  },
+  {
+   "key": "s2_prev",
+   "name": "Unit 2 Effect <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s2_sel",
+   "step_delta": -1
+  },
+  {
+   "key": "s2_next",
+   "name": "Unit 2 Effect >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s2_sel",
+   "step_delta": 1
+  },
+  {
+   "key": "s3_prev",
+   "name": "Unit 3 Effect <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s3_sel",
+   "step_delta": -1
+  },
+  {
+   "key": "s3_next",
+   "name": "Unit 3 Effect >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s3_sel",
+   "step_delta": 1
+  },
+  {
+   "key": "s4_prev",
+   "name": "Unit 4 Effect <",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s4_sel",
+   "step_delta": -1
+  },
+  {
+   "key": "s4_next",
+   "name": "Unit 4 Effect >",
+   "min": 0,
+   "max": 1,
+   "momentary": true,
+   "step_of": "s4_sel",
+   "step_delta": 1
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+Z-RACK - FACTORY PATCHES (324)
+
+Pick them with the MPC's PRESET menu. Save your own chains with the MPC's SAVE and LOAD.
+Patches with an IR load their own cab or space. Most are level-matched to about the same loudness.
+
+
+== GTR CLEAN (22)
+001  Glass Twin  Squeezebox > TwinClean > Cab IR 30 > Open Sky
+002  Chime Jang  Westcst 76 > Chime 30 > Cab IR 31 > Coil Tank
+003  Tweed Rhy   Laurel > Tweed Dlx > Cab IR 29 > PhantomRm
+004  Surf Tank   TwinVerb > Cab IR 30 > Iron Spool > Coil Tank
+005  Funk Snap   Juicer > Bloomfiltr > TwinClean > Cab IR 30
+006  Quack Up    Bloomfiltr > Chime 30 > Cab IR 31 > Coil Tank
+007  Vibe Clean  Narwhal > Tweed Dlx > Cab IR 29 > Open Sky
+008  Rotary Cln  Rotunda > TwinClean > Cab IR 30 > Open Sky
+009  Trem Swamp  Tweed Dlx > Cab IR 29 > Tinder > Iron Spool
+010  Harm Trem   Obelisk > TwinVerb > Cab IR 30 > Lightwire
+011  Chorus 80s  Squeezebox > Regent > TwinClean > Cab IR 30
+012  Sea Chorus  Undertide > Chime 30 > Cab IR 31 > Cumulus
+013  Julia Vib   Juniper > TwinClean > Cab IR 30 > Matron
+014  Blonde Vib  Peroxide > Tweed Dlx > Cab IR 29 > PhantomRm
+015  Jazz Box    Varimu > TwinClean > Cab IR 28 > IR Verb
+016  Country PK  Westcst 76 > Dairy Run > TwinClean > Cab IR 30
+017  Edge Glass  Daybreak > Chime 30 > Cab IR 31 > Bobcat
+018  Dumble Cln  Zenith > TwinClean > Cab IR 29 > Open Sky
+019  Parlor Amp  Squeezebox > Parlor > Ebbtide > Coil Tank
+020  EP Sparkle  PocketEcho > TwinClean > Cab IR 30 > Waving Cat
+021  Belle Pre   Belle Echo > Chime 30 > Cab IR 31 > Open Sky
+022  Oil Can     Tweed Dlx > Cab IR 29 > Oil Well > PhantomRm
+
+== GTR CRUNCH (33)
+023  Bonsai 808  Nine Pines > Plexi 100 > Cab IR 15 > Bobcat
+024  TS9 Lead    Nine Pines > Plexi 100 > Cab IR 15 > Matron
+025  OD-1 Push   Nine Pines > Chime 30 > Cab IR 32 > Open Sky
+026  Keeley TS   Nine Pines > Tweed Dlx > Cab IR 29 > Coil Tank
+027  Klon Plexi  Halfhorse > Plexi 100 > Cab IR 14 > Waving Cat
+028  Gold Lead   Halfhorse > Brit 900 > Cab IR 1 > Iron Spool
+029  KoT Stack   Monarch > Plexi 100 > Cab IR 15 > PhantomRm
+030  KoT Lead    Monarch > Plexi 100 > Cab IR 15 > Bobcat
+031  Timmy Ryth  Timbre > Chime 30 > Cab IR 31 > Open Sky
+032  Jan Ray     Saturn Ray > TwinClean > Cab IR 30 > Waving Cat
+033  Plexi Box   BrownStudy > TwinClean > Cab IR 29 > Coil Tank
+034  Angry Rock  Stack Fury > Cab IR 15 > Matron > PhantomRm
+035  Brown Snd   B-Engine > Cab IR 15 > Open Sky
+036  Hot Plexi   Little Lie > Cab IR 16 > Bobcat
+037  Moonshine   StillHouse > Tweed Dlx > Cab IR 28 > Coil Tank
+038  Superbolt   Thunderhd > Chime 30 > Cab IR 32 > Lightwire
+039  Honey Lead  CloverHony > Plexi 100 > Cab IR 15 > Bobcat
+040  OCD Rock    Fixation > Chime 30 > Cab IR 31 > PhantomRm
+041  Benson Pre  Bento > Cab IR 29 > Lightwire
+042  BB Preamp   Bluebird > TwinClean > Cab IR 30 > Open Sky
+043  Riverside   DeltaDrive > Chime 30 > Cab IR 31 > Iron Spool
+044  AT Plus     Timberline > Plexi 100 > Cab IR 15 > Open Sky
+045  Dbl Barrel  Twin Bore > Tweed Dlx > Cab IR 27 > Coil Tank
+046  Box Rock    Rock Crate > Cab IR 15 > PhantomRm
+047  424 Demo    Cassette 4 > TwinClean > Cab IR 30 > Reel 15
+048  Colourbox   Paintbox > Cab IR 14 > Open Sky
+049  Morning Gl  Daybreak > Tweed Dlx > Cab IR 29 > Iron Spool
+050  Plumes      Feathers > Chime 30 > Cab IR 32 > Waving Cat
+051  Protein     Amino > Plexi 100 > Cab IR 15 > Open Sky
+052  Space OD    Starbound > Chime 30 > Cab IR 31 > Mothlight
+053  Rumble Sea  Roadhouse > TwinClean > Cab IR 30
+054  Zendrive    Zenith > Tweed Dlx > Cab IR 29 > Bobcat
+055  Eras Ge     Epochs > Plexi 100 > Cab IR 15 > Coil Tank
+
+== GTR HEAVY (25)
+056  Precision   Bullseye > Solo 100 > Cab IR 5 > Console E
+057  Djent Snap  NoiseGate > Bullseye > Rectify > Cab IR 3
+058  Death Mtl   NoiseGate > Bullseye > Solo 100 > Cab IR 7
+059  33 Rectify  Thirty-3 > Rectify > Cab IR 5 > Console E
+060  G3 Aggro    NoiseGate > Third Gear > Cab IR 4 > PhantomRm
+061  G3 Crunch   Third Gear > Cab IR 6 > Open Sky
+062  Hard Drive  NoiseGate > Granite > Cab IR 6 > Console E
+063  Hard Lead   Granite > Cab IR 8 > Iron Spool > Open Sky
+064  Black Mtl   Hellgate > Kvlt SS > Cab IR 11 > Umbra Duo
+065  Death Grnd  NoiseGate > Hellgate > Solo 100 > Cab IR 4
+066  Crust Punk  Hellgate > Plexi 100 > Cab IR 15 > PhantomRm
+067  Doom Chug   Hellgate > Solid Sun > Cab IR 12 > Umbra Duo
+068  Sunn Life   Monolith > Solid Sun > Cab IR 24 > Umbra Duo
+069  Octv Screm  Monolith > Colossus > Cab IR 12 > PhantomRm
+070  Tight Sldg  NoiseGate > Monolith > Solid Sun > Cab IR 13
+071  Angry Lead  Stack Fury > Cab IR 15 > Bobcat > Open Sky
+072  Brown Lead  B-Engine > Cab IR 14 > Waving Cat > Cumulus
+073  Metal TS    NoiseGate > Nine Pines > Solo 100 > Cab IR 5
+074  Rat Turbo   Nine Lives > Plexi 100 > Cab IR 15 > PhantomRm
+075  Rat 78      Nine Lives > Chime 30 > Cab IR 32 > Coil Tank
+076  Rat White   NoiseGate > Nine Lives > Rectify > Cab IR 5
+077  Eras Si     Epochs > Rectify > Cab IR 5 > Open Sky
+078  Melee Wall  TempstWall > Plexi 100 > Cab IR 15
+079  Revv Lead   Third Gear > Cab IR 3 > Matron > Open Sky
+080  Thrash 85   NoiseGate > Nine Pines > Euro Lead > Cab IR 6
+
+== GTR FUZZ (25)
+081  Muff Tri    SixSisters > Chime 30 > Cab IR 31 > Coil Tank
+082  Ram Head    SixSisters > Plexi 100 > Cab IR 15 > Bobcat
+083  Russian     SixSisters > Plexi 100 > Cab IR 15 > Umbra Duo
+084  Civil War   SixSisters > Brit 900 > Cab IR 1 > PhantomRm
+085  Op-Amp 78   SixSisters > Solid Sun > Cab IR 12
+086  Hizumitas   Ashen Wall > Solid Sun > Cab IR 12 > Netherwing
+087  Ashen Sldg  Ashen Wall > Colossus > Cab IR 12 > PhantomRm
+088  Pharaoh     Sphinx > Solid Sun > Cab IR 24 > Umbra Duo
+089  Sun Face    Sunflower > Plexi 100 > Cab IR 15 > Matron
+090  Fuzz Fact   FuzzFoundr > Plexi 100 > Cab IR 15
+091  Gated Fuzz  RudeAwake > Chime 30 > Cab IR 32 > Iron Spool
+092  Lizard Oct  Gila Queen > Plexi 100 > Cab IR 14 > Bobcat
+093  Octahive    SwarmOct > Solid Sun > Cab IR 12 > PhantomRm
+094  Bender      Bentback > Plexi 100 > Cab IR 15 > Coil Tank
+095  Smiley      Grin > Tweed Dlx > Cab IR 28 > Waving Cat
+096  Hoof        Hoofbeat > Brit 900 > Cab IR 15 > Open Sky
+097  Gary PWM    Pulsar > Chime 30 > Cab IR 31 > Matron
+098  Kilt OD+FZ  Tartan > Plexi 100 > Cab IR 15 > PhantomRm
+099  Bellows     Hearth > Plexi 100 > Cab IR 14 > Open Sky
+100  Pickle Scp  Pickle Jar > Solid Sun > Cab IR 24
+101  Fuzz War    NoiseGate > Warfront > Colossus > Cab IR 13
+102  Fzzxkrrr    Two-Head > Chime 30 > Cab IR 31 > Coil Tank
+103  Stonk Box   Gobstopper > Plexi 100 > Cab IR 15 > PhantomRm
+104  Echo Dream  Sunflower > Chime 30 > Cab IR 32 > DaydrmEcho
+105  Doom Bloom  Sphinx > Solid Sun > Cab IR 12 > Slow Bloom
+
+== GTR SPACE (42)
+106  Shoegaze    Hearth > TwinClean > Cab IR 30 > Halation
+107  Soft Focus  TwinClean > Cab IR 30 > Undertide > Halation
+108  Cloudburst  TwinClean > Cab IR 28 > ManyMoons > Cumulus
+109  Dark Star   Chime 30 > Cab IR 31 > Mothlight > EventHrzn
+110  Afterneath  Juniper > TwinClean > Cab IR 30 > Netherwing
+111  Mercury 7   TwinClean > Cab IR 30 > Peroxide > QuikSilver
+112  SuperMoon   TwinClean > Cab IR 30 > Regent > Perigee
+113  Towers      TwinClean > Cab IR 30 > Twin Tide > AuroraFld
+114  Lum Grains  TwinClean > Cab IR 30 > GrainField > Lantern
+115  Slo Rise    Juniper > TwinClean > Cab IR 30 > Slow Bloom
+116  Slo Dream   Regent > TwinClean > Cab IR 30 > Slow Bloom
+117  Avalanche   Chime 30 > Cab IR 31 > Snowslide > Perigee
+118  Immerse     TwinClean > Cab IR 30 > Tidepool > Submerge
+119  Polymoon    TwinClean > Cab IR 30 > ManyMoons > Open Sky
+120  El Cap SOS  TwinClean > Cab IR 30 > Iron Spool > Cumulus
+121  Thermae     Chime 30 > Cab IR 31 > HotSpring > Open Sky
+122  Tensor      TwinClean > Cab IR 30 > Tensile > Open Sky
+123  Plus Hold   TwinClean > Cab IR 30 > PedalPoint > Cumulus
+124  Organizer   Pipeworks > TwinClean > Cab IR 30 > Open Sky
+125  Rainbow     TwinClean > Cab IR 30 > Prismatic > Netherwing
+126  Synthotron  Voltaic IV > TwinClean > Cab IR 30 > Matron
+127  Data Corr   Bitrot > TwinClean > Cab IR 30 > Open Sky
+128  Robot 8bit  Automaton > Chime 30 > Cab IR 31 > Waving Cat
+129  Count to 5  TwinClean > Cab IR 30 > Five Count > Cumulus
+130  Ring Mod    Halo Ring > Chime 30 > Cab IR 31 > Bobcat
+131  Larva       Chrysalis > TwinClean > Cab IR 30 > Coil Tank
+132  Orbiter     GravWell > Plexi 100 > Cab IR 15 > PhantomRm
+133  K-Field     TwinClean > Cab IR 30 > Shoreline > Perigee
+134  Seabee      Tidepool > Plexi 100 > Cab IR 15 > Open Sky
+135  Somersault  Chime 30 > Cab IR 31 > Cartwheel > PhantomRm
+136  Lo-Fi Jnk   Dusty Junk > TwinClean > Cab IR 30 > Open Sky
+137  Gen Loss    TwinClean > Cab IR 30 > TrackError > Halation
+138  Deco Tape   TwinClean > Cab IR 30 > Twin Reel > Open Sky
+139  Ghost Echo  Chime 30 > Cab IR 31 > Skipframe > Coil Tank
+140  Cynosium    TwinClean > Cab IR 30 > VelvetEcho > Open Sky
+141  Dark World  TwinClean > Cab IR 30 > Umbra Duo
+142  Light Pdl   TwinClean > Cab IR 30 > Lightwire
+143  Mod Rex     TwinClean > Cab IR 30 > Polymeter > Open Sky
+144  Float       Twin Tide > Plexi 100 > Cab IR 15 > Matron
+145  Ottobit     Nibble > Chime 30 > Cab IR 31 > Waving Cat
+146  Haunt Mids  MidHollow > Plexi 100 > Cab IR 15 > Bobcat
+147  Pollinator  TwinClean > Cab IR 30 > Mothlight > Cumulus
+
+== DRUMS (45)
+148  Kit Juice   Juicer > Console E > IR Verb
+149  Cali Smash  Westcst 76 > Console G
+150  Vari Room   Varimu > Tape 456 > IR Verb
+151  424 Kit     Cassette 4 > Glue 4K
+152  424 Smash   Cassette 4 > Squeezebox > IR Verb
+153  Color Kit   Paintbox > Glue 4K > Open Sky
+154  OCD Drums   Fixation > Glue 4K > IR Verb
+155  Crate Kit   Rock Crate > Bus 609
+156  Spring Snr  Pre 312 > Westcst 76 > Coil Tank
+157  Dub Snare   Squeezebox > Iron Spool > Coil Tank
+158  Chop Kit    Slicer > Glue 4K
+159  Stutter     Juicer > Skipframe
+160  Bitcrush    Nibble > Glue 4K
+161  Lo-Fi Kit   SP Twelve > Dusty Junk > Glue 4K
+162  VHS Drums   TrackError > Glue 4K
+163  Tape Warp   Varimu > Tensile > Opto 2A
+164  Sampler 5   Five Count > Bus 609
+165  Hollow Kit  MidHollow > Glue 4K
+166  Ring Kit    Halo Ring > Glue 4K > IR Verb
+167  Phase Hats  GravWell > Air Band
+168  Fuzz Break  Hearth > Bus 609
+169  Sputter Kt  RudeAwake > Glue 4K > IR Verb
+170  Indust Kit  Hellgate > Glue 4K > IR Verb
+171  Gated 80s   Squeezebox > IR Verb
+172  Plate Snr   Westcst 76 > Open Sky > Opto 2A
+173  Room Mics   Varimu > Tape 456 > Open Sky
+174  Boom Bap    SP Twelve > Cassette 4 > Juicer
+175  Dilla Kit   Sixty MPC > Dusty Junk > Squeezebox
+176  Trap Kit    Westcst 76 > Density > Air Band
+177  Jungle Brk  Sixty MPC > Juicer > Skipframe
+178  Phonk Kit   Nine Lives > RetroMatc > Glue 4K
+179  Dub Kit     Squeezebox > Matron > Coil Tank
+180  Shoegz Kit  Varimu > Halation
+181  Doom Kit    Varimu > Ashen Wall > IR Verb
+182  Kick Thump  Pre 312 > Juicer > Punch 550
+183  Snare Crk   Westcst 76 > Punch 550 > PhantomRm
+184  Hats Air    Squeezebox > Air Band
+185  Tom Boom    Varimu > Prog EQ1A > IR Verb
+186  808 Fuzz    Sunflower > Prog EQ1A > Glue 4K
+187  Robot Kit   Automaton > Glue 4K
+188  Ghost Kit   Dusty Junk > Skipframe > Opto 2A
+189  Echo Kit    Juicer > Waving Cat > IR Verb
+190  Garage Kit  Rock Crate > FET 76
+191  Trem Loop   Obelisk > Glue 4K
+192  Grain Kit   GrainField > Glue 4K
+
+== BASS (40)
+193  Alpha Omg   Westcst 76 > First+Last > Console E
+194  Alpha Mtl   First+Last > Cab IR 19 > Glue 4K
+195  B7K Grit    Squeezebox > Hydrabass > Console G
+196  B7K Metal   NoiseGate > Hydrabass > Glue 4K
+197  B7K Clean   Hydrabass > SVT
+198  Sunn Bass   Monolith > Cab IR 21 > Glue 4K
+199  Octa Bass   SwarmOct > Prog EQ1A
+200  Lizard Bs   Gila Queen > SVT
+201  Muff Bass   SixSisters > Prog EQ1A > Glue 4K
+202  Pickle Bs   Pickle Jar > Glue 4K
+203  Pharaoh Bs  Sphinx > SVT
+204  Rat Bass    Nine Lives > Console E > Glue 4K
+205  OCD Bass    Fixation > SVT
+206  Hard Bass   Granite > Prog EQ1A > Glue 4K
+207  River Bass  DeltaDrive > Glue 4K
+208  Brown Bass  B-Engine > Cab IR 17 > Glue 4K
+209  Mutron Bs   Juicer > Bloomfiltr > SVT
+210  Synth Sq    Bloomfiltr > Density
+211  Float Bass  Twin Tide > Glue 4K
+212  Dub Bass    Juicer > Prog EQ1A > Coil Tank
+213  Motown      Varimu > Tube 610 > Reel 15
+214  Chorus Bs   Westcst 76 > Regent > SVT
+215  Sea Bass    Squeezebox > Undertide
+216  Vibe Bass   Narwhal > SVT
+217  424 Bass    Cassette 4 > Glue 4K
+218  Console Bs  Paintbox > Varimu
+219  Benson Bs   Bento > Cab IR 17
+220  Robot Bass  Automaton > Glue 4K
+221  Data Bass   Bitrot > Prog EQ1A > Opto 2A
+222  Sub Synth   Voltaic IV > Glue 4K
+223  Fact Bass   FuzzFoundr > SVT
+224  Bender Bs   Bentback > Glue 4K
+225  War Bass    NoiseGate > Warfront > Glue 4K
+226  Ashen Bass  Ashen Wall > Cab IR 21
+227  Doom Bass   Monolith > SVT > Umbra Duo
+228  Jazz Bass   Varimu > Desk 73 > IR Verb
+229  Pick Bass   Westcst 76 > Console E
+230  Slap Bass   Squeezebox > Prog EQ1A
+231  Fretless    Varimu > Juniper > IR Verb
+232  Trem Bass   Ebbtide > SVT
+
+== SAMPLES (46)
+233  Junky Loop  Dusty Junk > Glue 4K
+234  GenLossLp   TrackError > Opto 2A
+235  VHS Melt    TrackError > Open Sky > Opto 2A
+236  Tape Bend   Tensile > Glue 4K
+237  Count Loop  Five Count > Opto 2A
+238  Ghost Lyr   Five Count > Halation
+239  Skip Chop   Skipframe > Opto 2A
+240  Grain Cld   GrainField > Cumulus > Opto 2A
+241  Oct Grains  GrainField > Opto 2A
+242  Crush Seq   Nibble > Opto 2A
+243  Cart Loop   Cartwheel > SP Twelve
+244  Deco Loop   Twin Reel
+245  EP Boost    PocketEcho > Glue 4K
+246  Soft Chops  Sixty MPC > Halation
+247  Lum Loop    Lantern > Opto 2A
+248  Slo Dark    Slow Bloom > Opto 2A
+249  Moth Loop   Mothlight > Opto 2A
+250  Rex Chop    Polymeter
+251  Slice Loop  Slicer > Glue 4K
+252  Harm Chop   Obelisk
+253  Robot Lyr   Automaton
+254  Rainbow Ld  Prismatic > Opto 2A
+255  Hollow Smp  MidHollow > Glue 4K
+256  Float Loop  Twin Tide > Opto 2A
+257  Funk Wah    Bloomfiltr > Opto 2A
+258  Ring Loop   Halo Ring
+259  Warble      Juniper > Opto 2A
+260  Seasick     Peroxide
+261  Under Sea   Undertide > Opto 2A
+262  SP Dust     SP Twelve > Dusty Junk > Glue 4K
+263  MPC Warm    Sixty MPC > Cassette 4 > Varimu
+264  S950 Soul   S9 Smplr > Twin Reel > Squeezebox
+265  Mirage Pad  Mirage 8 > Regent > Cumulus
+266  Vinyl Soul  RetroMatc > Varimu
+267  Cassette    Porta 4 > Paintbox
+268  Radio Loop  RetroMatc > Iron Spool
+269  Dub Chop    Matron > Coil Tank > Opto 2A
+270  Bloom Pad   PedalPoint > Perigee > Opto 2A
+271  Drone Bed   PedalPoint > EventHrzn > Opto 2A
+272  Organ Loop  Pipeworks > Rotunda > Opto 2A
+273  Data Loop   Bitrot > Opto 2A
+274  Fuzz Chop   Gobstopper > Glue 4K
+275  Space Ech   Snowslide > Opto 2A
+276  Shimmr Smp  Submerge > Opto 2A
+277  Glitch Bed  Five Count > Skipframe > Opto 2A
+278  Afterglow   Netherwing > Opto 2A
+
+== VOCALS (30)
+279  Pop Vox     Pure 737 > De-Esser > Open Sky
+280  Slap Vox    Pre 1272 > Westcst 76 > Iron Spool
+281  Dbl Track   Opto 2A > De-Esser > Twin Reel
+282  Echo Vox    Opto 2A > Belle Echo > Open Sky
+283  Dub Vox     FET 76 > Matron > Coil Tank
+284  Dream Vox   Opto 2A > Undertide > Halation
+285  Shimmer Vx  De-Esser > QuikSilver
+286  Cloud Vox   Opto 2A > Cumulus
+287  Robot Vox   Automaton > FET 76
+288  Ring Vox    Halo Ring > Open Sky
+289  Radio Vox   RetroMatc > Westcst 76
+290  Grit Vox    Cassette 4 > FET 76
+291  Fuzz Vox    Hearth > Console E
+292  Scream Vox  Fixation > FET 76 > PhantomRm
+293  Black Vox   Hellgate > Console E > Umbra Duo
+294  Lo-Fi Vox   Opto 2A > TrackError
+295  Phase Vox   GravWell > Open Sky > Opto 2A
+296  Trem Vox    Ebbtide > Coil Tank
+297  Harmony     Prismatic > Open Sky > Opto 2A
+298  Grain Vox   GrainField > Cumulus > Opto 2A
+299  Stutter Vx  FET 76 > Skipframe
+300  Hollow Vox  MidHollow > Opto 2A
+301  Rotary Vox  Rotunda > Open Sky > Opto 2A
+302  Phone Vox   MidHollow > RetroMatc
+303  Ghost Vox   Five Count > Netherwing > Opto 2A
+304  Choir Vox   Regent > Open Sky
+305  Swell Vox   Snowslide > Opto 2A
+306  Tape Vox    Varimu > Twin Reel
+307  Space Vox   De-Esser > ManyMoons > Perigee
+308  Rap Vox     Pre 1272 > Westcst 76 > Console E
+
+== RECORDING (16)
+309  Trk Guitar  Westcst 76 > Paintbox > Console E
+310  Trk Crunch  Halfhorse > Plexi 100 > Cab IR 15 > Opto 2A
+311  Trk Heavy   NoiseGate > Thirty-3 > Rectify > Cab IR 5
+312  Trk Bass    Westcst 76 > Hydrabass > Desk 73
+313  Trk Vocal   Pre 1272 > Westcst 76 > De-Esser
+314  Trk Drums   Paintbox > Varimu > Console E
+315  Trk Keys    Squeezebox > Tube 610
+316  Trk Synth   Cassette 4 > Glue 4K
+317  Re-Amp      Laurel > Plexi 100 > Cab IR 15 > IR Verb
+318  Drum Bus    Juicer > Glue 4K
+319  Vox Bus     Varimu > Air Band
+320  Tape Bus    Cassette 4 > Reel 30 > Glue 4K
+321  Mix Bus     Varimu > Glue 4K > M/S Width
+322  Master      Glue 4K > Air Band > FET 76
+323  Podcast     Pre 312 > Westcst 76 > De-Esser
+324  Room Track  Varimu > Open Sky > Tape 456

@@ -1,0 +1,141 @@
+"""modules.py -- Z-XY Pad's modules: the Z-Stomp effects picked for playing from a pad, plus six built for it
+(native: BEAT RPT, TAPE STOP, GRAIN SHFT, TR GATE, DJ FILTER, ISOLATOR).
+
+Each module turns its knobs from two macros. MACRO 1 follows the pad's X axis and MACRO 2 its Y axis (a slot's SWAP
+crosses them); X=0 / Y=0 is the bottom-left square. A macro entry is (knob, value at 0, value at 1), in the knob's own
+units (as on the EFFECTS page); every knob a macro does not move sits at its base value (the module's default, or
+'base' here). Time knobs above 4000 / 2000 are tempo divisions (4000+i or 2000+i: 0 1/32, 3 1/16, 6 1/8, 9 1/4,
+11 1/4., 12 1/2)."""
+
+def M(key, name, cat, src, x, y, xn, yn, desc, base=None, cab=False, trim=0):
+    """trim: dB on the module's output, so modules sit near the same level"""
+    return dict(key=key, name=name, cat=cat, src=src, x=x, y=y, xname=xn, yname=yn, desc=desc, base=base or {}, cab=cab, trim=trim)
+
+MODULES = [
+ # ---------------------------------------------------------------- FILTER
+ M("lpf", "LPF 24", "FILTER", "Ladder 24", [("Cutoff", 6, 88)], [("Reso", 0, 70), ("Drive", 5, 40)], "CUTOFF", "RESO",
+   "Four-pole low-pass. X opens it, Y adds resonance and drive.", {"Type": 0, "Out": 80}),
+ M("hpf", "HPF 24", "FILTER", "Ladder 24", [("Cutoff", 0, 80)], [("Reso", 0, 65)], "CUTOFF", "RESO",
+   "High-pass: X thins the sound out from the bottom, Y makes the edge whistle.", {"Type": 3, "Out": 70}),
+ M("bpf", "BAND PASS", "FILTER", "SEM State", [("Cutoff", 10, 95)], [("Reso", 10, 92)], "CENTER", "RESO",
+   "A state-variable band-pass: X sweeps the band, Y narrows it.", {"Type": 2, "Out": 130}),
+ M("ota", "OTA LP", "FILTER", "Korg 35", [("Cutoff", 8, 100)], [("Reso", 0, 95), ("Drive", 0, 70)], "CUTOFF", "SCREAM",
+   "A Sallen-Key style low-pass that screams when pushed: Y adds resonance and grit.", {"Type": 0}),
+ M("acid", "ACID", "FILTER", "Diode 303", [("Cutoff", 5, 82)], [("Reso", 15, 65), ("Env", 20, 40)], "CUTOFF", "SQUELCH",
+   "Diode ladder low-pass with envelope: Y raises the squelch.", {"Type": 0, "Out": 40}, trim=-7),
+ M("vowel", "VOWEL", "FILTER", "Formant", [("Cutoff", 0, 100)], [("Reso", 10, 95)], "VOWEL", "FOCUS",
+   "A formant filter that talks: X moves through the vowels, Y sharpens them.", {"Out": 150}, trim=6),
+ M("comb", "COMB", "FILTER", "CombZone", [("Cutoff", 0, 100)], [("Reso", 0, 95)], "PITCH", "RING",
+   "A comb filter: X tunes the metallic tone, Y makes it ring.", {"Out": 70}),
+ M("djf", "DJ FILTER", "FILTER", ("native", 4), [("Freq", 6, 94)], [("Reso", 0, 75)], "LP | HP", "RESO",
+   "One-knob DJ filter: left of centre is low-pass, right is high-pass; open in the middle."),
+ M("iso", "ISOLATOR", "FILTER", ("native", 5), [("Low", 100, 0), ("High", 0, 100)], [("Mid", 100, 0)], "LOW > HIGH", "MID KILL",
+   "A three-band DJ isolator: X trades lows for highs, Y kills the mids."),
+ M("sweep", "SWEEP", "FILTER", "Sweep", [("Rate", 40, 115)], [("Depth", 10, 100), ("Reso", 20, 85)], "RATE", "DEPTH",
+   "A tempo-locked filter sweep: X sets the speed, Y how far it swings.", {"Tempo": 0}, trim=9),
+ M("stepf", "STEP FLT", "FILTER", "Step Filt", [("LFO", 20, 100)], [("Depth", 0, 100), ("Reso", 30, 90)], "RATE", "DEPTH",
+   "Stepped random filter: X sets the step speed, Y the size of the steps."),
+ # ---------------------------------------------------------------- DELAY
+ M("dly", "DELAY", "DELAY", "Delay", [("Time", 4000, 4012)], [("F.B", 5, 92), ("Mix", 30, 60)], "TIME", "REPEATS",
+   "A clean tempo delay: X picks the beat (1/32 to 1/2), Y the repeats.", {"Mix": 45, "Tail": 1}),
+ M("pp", "PING PONG", "DELAY", "Delay", [("Time", 4003, 4011)], [("F.B", 10, 90)], "TIME", "REPEATS",
+   "Repeats bounce left and right, in beats.", {"P-P": 1, "Mix": 50, "Tail": 1}),
+ M("tape", "TAPE ECHO", "DELAY", "TapeEcho", [("Time", 2003, 2012)], [("F.B", 20, 100), ("HiDMP", 3, 8)], "TIME", "REPEATS",
+   "Warm tape repeats: Y runs it up to self-oscillation.", {"Mix": 45, "Tail": 1}),
+ M("rdly", "REV DELAY", "DELAY", "ReverseDL", [("Time", 200, 1500)], [("F.B", 0, 85)], "TIME", "REPEATS",
+   "Backwards repeats: X sets the length of each reversed piece.", {"Bal": 60, "Tail": 1}),
+ M("pdly", "PITCH DLY", "DELAY", "PitchDly", [("Pitch", 0, 30)], [("F.B", 10, 92)], "PITCH", "REPEATS",
+   "Each repeat climbs (or falls) in pitch: X sets the interval.", {"Mix": 55, "Time": 330, "Tail": 1}),
+ M("fdly", "FILTER DLY", "DELAY", "FilterDly", [("Time", 2003, 2012)], [("Depth", 10, 100), ("F.B", 20, 80)], "TIME", "SWEEP",
+   "A delay whose repeats run through a swept filter.", {"Mix": 60, "Tail": 1}),
+ M("mangle", "MANGLE", "DELAY", "Mangle", [("Crush", 0, 100), ("Pitch", 0, 70)], [("Feedbk", 15, 95)], "MANGLE", "REPEATS",
+   "A broken delay: X crushes and detunes the repeats, Y feeds them back.", {"Mix": 55}, trim=-3),
+ M("spiral", "SPIRAL", "DELAY", "Spiral", [("Div", 0, 100)], [("Feedbk", 20, 95), ("Rise", 30, 90)], "DIVISION", "SPIRAL",
+   "Repeats that rise into a spiral: X the division, Y how far they climb.", {"Tempo": 0}),
+ M("hydra", "HYDRA", "DELAY", "Hydra", [("Div", 0, 100)], [("Fast", 20, 100), ("Slow", 20, 90)], "DIVISION", "HEADS",
+   "A many-headed tempo delay: Y brings in more heads.", {"Tempo": 0}),
+ M("drift", "DRIFT DLY", "DELAY", "DriftDly", [("Time", 120, 1200)], [("Depth", 10, 100), ("F.B", 30, 85)], "TIME", "DRIFT",
+   "A wobbling, seasick delay.", {"Tail": 1}),
+ # ---------------------------------------------------------------- REPEAT
+ M("brpt", "BEAT RPT", "REPEAT", ("native", 0), [("Length", 0, 8)], [("Decay", 0, 70), ("Gate", 100, 35)], "LENGTH", "DECAY",
+   "Catches a slice of the beat when you touch the pad and repeats it: X from 1/2 to 1/64, Y fades and chops the repeats."),
+ M("rollp", "PITCH RPT", "REPEAT", ("native", 0), [("Length", 1, 8)], [("Pitch", 0, 100)], "LENGTH", "PITCH DN",
+   "Beat repeat whose repeats fall in pitch: Y sets how fast they drop.", {"Tone": 80}),
+ M("stop", "TAPE STOP", "REPEAT", ("native", 1), [("Time", 100, 5)], [("Depth", 40, 100)], "SPEED", "DEPTH",
+   "Slows the record to a stop while you hold it: X sets how fast (left slow, right fast), Y how far down."),
+ M("grain", "GRAIN SHFT", "REPEAT", ("native", 2), [("Size", 5, 90)], [("Pitch", 12, 24), ("Spread", 0, 60)], "GRAIN", "PITCH",
+   "Grabs short grains and loops them: X sets the grain size, Y shifts them up and scatters the pitch."),
+ M("gate", "TR GATE", "REPEAT", ("native", 3), [("Rate", 0, 5)], [("Depth", 30, 100), ("Shape", 80, 10)], "RATE", "DEPTH",
+   "A tempo trance gate: X picks the rate (1/4 to 1/32), Y makes it harder."),
+ M("scrub", "SCRUB", "REPEAT", "Scrub", [("Pos", 40, 450)], [("Grain", 30, 112)], "POSITION", "GRAIN",
+   "Scrubs back through the last bars like a hand on the record.", {"Mix": 100, "Tempo": 0}),
+ M("shatter", "SHATTER", "REPEAT", "Shatter", [("Chance", 0, 100)], [("Mix", 30, 100)], "CHANCE", "MIX",
+   "Random glitches and splinters: X how often, Y how loud."),
+ M("dissolve", "DISSOLVE", "REPEAT", "Dissolve", [("Chance", 0, 100)], [("Smear", 0, 100), ("Glitch", 0, 90)], "CHANCE", "SMEAR",
+   "Glitches that smear into a haze."),
+ M("taffy", "TAFFY", "REPEAT", "Taffy", [("Speed", 0, 100)], [("Depth", 10, 100), ("Chance", 10, 90)], "SPEED", "STRETCH",
+   "Stretches pieces of the sound like taffy.", {"Mix": 70}),
+ M("slicer", "SLICER", "REPEAT", "Slicer", [("PTTRN", 0, 19)], [("Speed", 10, 70)], "PATTERN", "SPEED",
+   "A rhythmic chopper: X picks the pattern, Y the speed."),
+ # ---------------------------------------------------------------- SPACE
+ M("hall", "HALL", "SPACE", "Hall", [("Decay", 3, 29)], [("Mix", 20, 100)], "SIZE", "MIX", "A big hall: X the decay, Y how much.", {"Tail": 1}),
+ M("plate", "PLATE", "SPACE", "Plate", [("Decay", 15, 100)], [("Mix", 20, 100), ("Color", 30, 80)], "DECAY", "MIX",
+   "A bright studio plate.", {"Tail": 1}),
+ M("shim", "SHIMMER", "SPACE", "ShimmerRv", [("DECAY", 40, 100)], [("MIX", 20, 100)], "DECAY", "MIX", "Octave-up shimmer reverb.", {"Tail": 1}),
+ M("freeze", "FREEZE", "SPACE", "Stasis", [("Length", 5, 100), ("Blur", 10, 90)], [("Mix", 20, 100)], "LENGTH", "MIX",
+   "Holds the sound in a frozen cloud: X how long a moment, Y how much."),
+ M("rverb", "REV VERB", "SPACE", "ReverseRv", [("Decay", 20, 100)], [("Level", 60, 100)], "DECAY", "LEVEL", "A reverse reverb that swells into each sound.", {"Tail": 1, "Dry": 1}),
+ M("hole", "SPACE HOLE", "SPACE", "SpaceHole", [("Size", 10, 100), ("Decay", 30, 160)], [("F.B", 10, 85), ("Mix", 25, 80)], "SIZE", "FEEDBACK",
+   "A modulated space echo-verb that can run away.", {}),
+ M("gverb", "GATE VERB", "SPACE", "GateRev", [("Decay", 10, 100)], [("Level", 20, 100)], "LENGTH", "LEVEL", "An eighties gated reverb.", {"Tail": 1}),
+ M("galaxy", "GALACTIC", "SPACE", "Galactic", [("Bigness", 20, 100)], [("Replace", 10, 100), ("Mix", 30, 80)], "SIZE", "REPLACE",
+   "Huge, detuned space: Y swaps your sound for the cloud."),
+ # ---------------------------------------------------------------- MOD
+ M("flng", "FLANGER", "MOD", "Flanger", [("Rate", 0, 60)], [("Depth", 20, 100), ("Reso", 0, 20)], "RATE", "DEPTH", "A jet flanger.", {"Mix": 70}),
+ M("phas", "PHASER", "MOD", "Phaser", [("Rate", 2, 60)], [("Color", 0, 3)], "RATE", "COLOR", "A swirling phaser: Y steps through four colours."),
+ M("trem", "TREMOLO", "MOD", "Tremolo", [("Rate", 5, 70)], [("Depth", 10, 85)], "RATE", "DEPTH", "A choppy tremolo."),
+ M("pan", "AUTO PAN", "MOD", "AutoPan", [("Rate", 5, 70)], [("Width", 10, 100)], "RATE", "WIDTH", "Sweeps the sound left and right."),
+ M("ring", "RING MOD", "MOD", "RingMod", [("Freq", 0, 49)], [("Bal", 10, 100)], "FREQ", "MIX", "Metallic ring modulation."),
+ M("klang", "KLANG", "MOD", "Klang", [("Freq", 0, 100)], [("Sweep", 0, 100), ("Mix", 30, 90)], "FREQ", "SWEEP", "A ring modulator with a swept carrier."),
+ M("vib", "VIBRATO", "MOD", "Vibrato", [("Rate", 5, 70)], [("Depth", 10, 100)], "RATE", "DEPTH", "Pitch vibrato."),
+ M("chor", "CHORUS", "MOD", "Chorus", [("Rate", 3, 45)], [("Depth", 10, 100), ("Mix", 30, 70)], "RATE", "DEPTH", "A wide chorus."),
+ M("swirl", "SWIRL", "MOD", "ChromaMov", [("Rate", 0, 100)], [("Amount", 10, 100)], "RATE", "AMOUNT", "A deep, drifting modulation."),
+ # ---------------------------------------------------------------- PITCH
+ M("pitch", "PITCH", "PITCH", "PitchSHFT", [("Shift", 0, 25)], [("Bal", 20, 100)], "PITCH", "MIX", "Pitch shift: X from an octave down to an octave up.", {"Fine": 25}),
+ M("oct", "OCTAVE", "PITCH", "Octave", [("Oct1", 0, 100)], [("Oct2", 0, 100)], "OCT DN", "2 OCT DN", "Octaves below: X one, Y two."),
+ M("detune", "DETUNE", "PITCH", "Detune", [("Cent", 0, 50)], [("Mix", 20, 90)], "CENTS", "MIX", "Thick detuned doubling."),
+ M("dshift", "DUAL SHIFT", "PITCH", "DualShft", [("Ptch1", 33, 66), ("Ptch2", 33, 0)], [("Mix", 20, 90), ("Depth", 0, 60)], "SPREAD", "MIX",
+   "Two pitch-shifted delays that spread apart up and down.", {"Tempo": 0}),
+ # ---------------------------------------------------------------- LO-FI
+ M("deci", "DECIMATOR", "LO-FI", "BitCrush", [("SMPL", 0, 50)], [("Bit", 12, 1)], "RATE", "BITS", "Sample rate and bit crushing.", {"Bal": 100}),
+ M("sp12", "SP-12", "LO-FI", "Sampler12", [("SMPL", 0, 40)], [("Bit", 12, 4)], "RATE", "BITS", "The grit of a 12-bit sampler."),
+ M("radio", "AM RADIO", "LO-FI", "AM Radio", [("SMPL", 0, 40)], [("Tone", 10, 2)], "RATE", "BAND", "A tinny, small radio.", trim=10),
+ M("cass", "CASSETTE", "LO-FI", "Cassette", [("Wow", 0, 100)], [("Hiss", 0, 90), ("Tone", 70, 15)], "WOW", "WEAR", "A chewed-up cassette."),
+ M("vinyl", "VINYL", "LO-FI", "VinylDust", [("Wow", 0, 100)], [("Hiss", 0, 100)], "WOW", "DUST", "Warped vinyl and crackle."),
+ M("rewire", "REWIRE", "LO-FI", "Rewire", [("Route", 0, 100)], [("Bits", 0, 100), ("Drive", 0, 70)], "ROUTE", "DAMAGE", "Circuit-bent digital damage.", trim=-4),
+ # ---------------------------------------------------------------- DRIVE
+ M("fold", "WAVEFOLD", "DRIVE", "WaveFold", [("Drive", 15, 100)], [("Symm", 50, 100)], "FOLD", "SYMMETRY", "A wavefolder: X folds harder, Y skews it.", {"Level": 70}, trim=-2),
+ M("tsat", "TAPE SAT", "DRIVE", "TapeSat", [("Gain", 10, 90)], [("Tone", 20, 90)], "DRIVE", "TONE", "Tape saturation.", {"Level": 70}),
+ M("fuzz", "FUZZ", "DRIVE", "GreatMuff", [("Gain", 10, 100)], [("Tone", 10, 90)], "FUZZ", "TONE", "A big pedal fuzz.", {"Level": 70}, trim=-2),
+ M("scream", "SCREAMER", "DRIVE", "T Scream", [("Gain", 0, 100)], [("Tone", 20, 90)], "DRIVE", "TONE", "A mid-forward overdrive."),
+ M("bitdrv", "BIT DRIVE", "DRIVE", "PixelDrv", [("Gain", 15, 100)], [("Bits", 5, 0), ("Rate", 0, 80)], "DRIVE", "CRUSH", "Distortion into a bit crusher."),
+ M("octfz", "OCTA FUZZ", "DRIVE", "HyperFuzz", [("Fuzz", 20, 100)], [("Octave", 0, 100)], "FUZZ", "OCTAVE", "Fuzz with an octave up.", trim=-6),
+ M("plexi", "PLEXI", "DRIVE", "Plexi 100", [("Gain", 10, 100)], [("Treb", 6, 16), ("Pres", 6, 16)], "GAIN", "BRIGHT",
+   "A plexi amp and speaker: X the gain, Y the bite.", {"Master": 60}, cab=True, trim=8),
+ M("recto", "RECTO", "DRIVE", "Rectify", [("Gain", 20, 100)], [("Mid", 14, 3)], "GAIN", "SCOOP", "A high-gain amp: Y scoops the mids.", {"Master": 55}, cab=True, trim=6),
+ M("twin", "TWIN", "DRIVE", "TwinClean", [("Gain", 10, 100)], [("Treb", 6, 16)], "GAIN", "BRIGHT", "A clean amp pushed into breakup.", {"Master": 70}, cab=True, trim=4),
+]
+
+# the six built here: their knobs (name, max, default, unit)
+NATIVE = [
+ dict(name="BEAT RPT", knobs=[("Length", 8, 3, "div"), ("Decay", 100, 0, "pct"), ("Pitch", 100, 0, "pct"), ("Tone", 100, 100, "pct"),
+                              ("Gate", 100, 100, "pct"), ("Mix", 100, 100, "pct")]),
+ dict(name="TAPE STOP", knobs=[("Time", 100, 40, "pct"), ("Depth", 100, 100, "pct"), ("Curve", 100, 50, "pct"), ("Tone", 100, 60, "pct"), ("Mix", 100, 100, "pct")]),
+ dict(name="GRAIN SHFT", knobs=[("Size", 100, 30, "pct"), ("Pitch", 24, 12, "semi"), ("Spread", 100, 0, "pct"), ("Density", 100, 50, "pct"),
+                                ("Reverse", 100, 0, "pct"), ("Mix", 100, 100, "pct")]),
+ dict(name="TR GATE", knobs=[("Rate", 5, 1, "gdiv"), ("Depth", 100, 90, "pct"), ("Shape", 100, 30, "pct"), ("Pattern", 4, 0, "gpat"),
+                             ("Swing", 100, 0, "pct"), ("Mix", 100, 100, "pct")]),
+ dict(name="DJ FILTER", knobs=[("Freq", 100, 50, "djf"), ("Reso", 100, 20, "pct"), ("Drive", 100, 10, "pct"), ("Slope", 1, 1, "slope")]),
+ dict(name="ISOLATOR", knobs=[("Low", 100, 100, "pct"), ("Mid", 100, 100, "pct"), ("High", 100, 100, "pct"), ("LoXover", 100, 30, "hz"), ("HiXover", 100, 60, "hz")]),
+]
+CATS = ["FILTER", "DELAY", "REPEAT", "SPACE", "MOD", "PITCH", "LO-FI", "DRIVE"]

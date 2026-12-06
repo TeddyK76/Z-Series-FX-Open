@@ -1,0 +1,1936 @@
+[
+ {
+  "key": "VA",
+  "name": "VIRTUAL ANALOG",
+  "title": "VIRTUAL ANALOG",
+  "info": [
+   "Two PolyBLEP oscillators that morph from",
+   "saw through square to thin pulse, unison,",
+   "sub and noise, hard sync and a pitch blip,",
+   "into a 4-pole ladder or a 12 dB state-",
+   "variable filter. Written for Z-Synth.",
+   "TONE: SHAPE  DETUNE  OSC 2  GLIDE",
+   "Mono carts glide when notes overlap.",
+   "8 voices (6 with unison)."
+  ],
+  "carts": [
+   {
+    "name": "Rubber Bass",
+    "type": "BASS",
+    "desc": "Saw and a square an octave down through a round ladder. The classic mono bass that bounces."
+   },
+   {
+    "name": "Low Thump",
+    "type": "BASS",
+    "desc": "Square body, short filter snap, no tail. Sits under a kick and stays out of the way."
+   },
+   {
+    "name": "Night Drive",
+    "type": "BASS",
+    "desc": "Pulse and saw a hair apart: a driving eighth-note bass for synthwave."
+   },
+   {
+    "name": "Sub Pressure",
+    "type": "BASS",
+    "desc": "Almost a sine: a filtered triangle and sub for deep, clean low end."
+   },
+   {
+    "name": "Wobble Unit",
+    "type": "BASS",
+    "desc": "A resonant ladder swept by the LFO. Rate sets the wobble; Depth how wide it opens."
+   },
+   {
+    "name": "Reese Cable",
+    "type": "BASS",
+    "desc": "Two saw stacks beating against each other, dark and wide. Drum and bass weight."
+   },
+   {
+    "name": "Pluck Bass",
+    "type": "BASS",
+    "desc": "A fast filter pluck with a touch of drive. Funky and tight under chords."
+   },
+   {
+    "name": "Growl",
+    "type": "BASS",
+    "desc": "Resonance and drive with an envelope that snarls on every note."
+   },
+   {
+    "name": "Hot Wire",
+    "type": "LEAD",
+    "desc": "A bright saw lead with glide and delayed shimmer. Plays well up high."
+   },
+   {
+    "name": "Sync Scream",
+    "type": "LEAD",
+    "desc": "Hard-synced oscillator swept by a pitch blip: the screaming sync lead."
+   },
+   {
+    "name": "Square Whistle",
+    "type": "LEAD",
+    "desc": "Thin pulse with slow vibrato. A whistling melody voice."
+   },
+   {
+    "name": "Twin Saw Lead",
+    "type": "LEAD",
+    "desc": "Two saws a few cents apart in unison. Thick and singing."
+   },
+   {
+    "name": "Soft Flute Lead",
+    "type": "LEAD",
+    "desc": "Triangle with breath noise and vibrato: a gentle, airy lead."
+   },
+   {
+    "name": "Solo Brass",
+    "type": "LEAD",
+    "desc": "A saw with a swelling filter attack, like a brass player leaning in."
+   },
+   {
+    "name": "Portamento Pipe",
+    "type": "LEAD",
+    "desc": "Square lead that slides on every note. Long glide, simple tone."
+   },
+   {
+    "name": "Stab Lead",
+    "type": "LEAD",
+    "desc": "Punchy poly stabs: short decay, bright attack, room to breathe."
+   },
+   {
+    "name": "Warm Pad",
+    "type": "PAD",
+    "desc": "Detuned saws, slow attack, a soft ladder. Fills a room without crowding it."
+   },
+   {
+    "name": "Glass Strings",
+    "type": "STRINGS",
+    "desc": "A string machine: saws, chorus, a bright SVF. Big and shiny."
+   },
+   {
+    "name": "Dark Choir Pad",
+    "type": "PAD",
+    "desc": "Band-passed pulses that sound like distant voices."
+   },
+   {
+    "name": "PWM Dream",
+    "type": "PAD",
+    "desc": "Pulse width moving slowly under a soft filter: the classic PWM pad."
+   },
+   {
+    "name": "Night Sky",
+    "type": "PAD",
+    "desc": "A slow bloom into a huge reverb. Hold chords and let it ring."
+   },
+   {
+    "name": "Sweep Pad",
+    "type": "PAD",
+    "desc": "The filter opens over four seconds on every chord. Movement without a sequencer."
+   },
+   {
+    "name": "Noise Wash",
+    "type": "TEXTURE",
+    "desc": "Mostly filtered noise with a ghost of pitch. Ocean, wind, risers."
+   },
+   {
+    "name": "Poly Brass",
+    "type": "BRASS",
+    "desc": "Stacked saws with a brassy filter swell for chords and stabs."
+   },
+   {
+    "name": "Analog Stab",
+    "type": "KEYS",
+    "desc": "A short, bright chord hit. House and garage."
+   },
+   {
+    "name": "House Chords",
+    "type": "KEYS",
+    "desc": "Organ-ish square chords with a quick pluck and chorus."
+   },
+   {
+    "name": "Soft Poly",
+    "type": "KEYS",
+    "desc": "A mellow poly: triangle-ish tone, gentle attack, warm release."
+   },
+   {
+    "name": "Saw Choir",
+    "type": "PAD",
+    "desc": "Unison saws through a notch: a hollow, singing chord."
+   },
+   {
+    "name": "Bell Pluck",
+    "type": "BELL",
+    "desc": "Synced pulses through a bright filter. A glassy, ringing pluck."
+   },
+   {
+    "name": "Marimba Pluck",
+    "type": "PLUCK",
+    "desc": "A soft, woody pluck: triangle and a quick filter."
+   },
+   {
+    "name": "Harp Pluck",
+    "type": "PLUCK",
+    "desc": "Saw pluck with a long tail. Arpeggios and broken chords."
+   },
+   {
+    "name": "Clav Pulse",
+    "type": "KEYS",
+    "desc": "Thin pulse through a resonant band-pass: a funky clavinet-style bite."
+   },
+   {
+    "name": "Arcade Pluck",
+    "type": "PLUCK",
+    "desc": "Square pluck with a pitch blip: bright, short, game-like."
+   },
+   {
+    "name": "Laser Zap",
+    "type": "FX",
+    "desc": "A pitch blip that falls three octaves. Pew."
+   },
+   {
+    "name": "Sync Sweep",
+    "type": "FX",
+    "desc": "Sync with the LFO on the shape: a moving, metallic drone."
+   },
+   {
+    "name": "Wind Noise",
+    "type": "FX",
+    "desc": "Noise through a slowly wandering band-pass. Weather and atmosphere."
+   },
+   {
+    "name": "Acid Saw Bass",
+    "type": "BASS",
+    "desc": "A resonant saw bass with a snappy envelope. Squelch without the 303."
+   },
+   {
+    "name": "Tape Bass",
+    "type": "BASS",
+    "desc": "Soft, slightly detuned and warm, like a bass off worn tape."
+   },
+   {
+    "name": "Fifth Bass",
+    "type": "BASS",
+    "desc": "Oscillator 2 a fifth up: a hollow, powerful bass for riffs."
+   },
+   {
+    "name": "Trance Lead",
+    "type": "LEAD",
+    "desc": "Three-voice saw unison with delay: the big-room lead."
+   },
+   {
+    "name": "Mellow Lead",
+    "type": "LEAD",
+    "desc": "A filtered square with gentle vibrato. Smooth solos."
+   },
+   {
+    "name": "Octave Lead",
+    "type": "LEAD",
+    "desc": "Saw with a pulse an octave above, driven. Cuts through anything."
+   },
+   {
+    "name": "Ribbon Lead",
+    "type": "LEAD",
+    "desc": "Very long glide and a sine-like tone, theremin style."
+   },
+   {
+    "name": "Deep Space Pad",
+    "type": "PAD",
+    "desc": "A dark, slow pad an octave down with a wide notch moving through it."
+   },
+   {
+    "name": "High Strings",
+    "type": "STRINGS",
+    "desc": "Bright saw strings an octave up for top lines."
+   },
+   {
+    "name": "Hollow Pad",
+    "type": "PAD",
+    "desc": "Square waves through a high-pass: thin, glassy and cold."
+   },
+   {
+    "name": "Organ Tone",
+    "type": "ORGAN",
+    "desc": "Two squares an octave apart with a fast gate: a combo organ."
+   },
+   {
+    "name": "Electric Keys",
+    "type": "KEYS",
+    "desc": "Triangle with a bell-like sync overtone that fades. A soft e-piano."
+   },
+   {
+    "name": "Sync Pluck",
+    "type": "PLUCK",
+    "desc": "A synced pluck whose tone snaps down with the pitch blip."
+   },
+   {
+    "name": "Riser",
+    "type": "FX",
+    "desc": "Hold a key: noise and tone climb for four seconds."
+   },
+   {
+    "name": "Siren",
+    "type": "FX",
+    "desc": "A square with a slow pitch wobble and a long dub echo."
+   }
+  ]
+ },
+ {
+  "key": "CHIP",
+  "name": "CHIP TUNES",
+  "title": "CHIP TUNES",
+  "info": [
+   "The sound chips of 8-bit consoles and home",
+   "computers, rebuilt: four-duty pulses, the",
+   "4-bit stepped triangle, LFSR noise, 4-bit",
+   "wave-RAM tables, SID-style saw and combined",
+   "waves, 16-step volume and 60 Hz macros.",
+   "TONE: DUTY  ARP  SWEEP  CRUSH",
+   "ARP plays the cart's chord on one key.",
+   "Written for Z-Synth. 6 voices."
+  ],
+  "carts": [
+   {
+    "name": "Hero Pulse",
+    "type": "LEAD",
+    "desc": "A 25% pulse with delayed vibrato: the overworld melody voice."
+   },
+   {
+    "name": "Thin Pulse",
+    "type": "LEAD",
+    "desc": "The 12.5% duty: nasal, cutting, unmistakably 8-bit."
+   },
+   {
+    "name": "Square Lead",
+    "type": "LEAD",
+    "desc": "Plain 50% square. Round and loud."
+   },
+   {
+    "name": "Duty Sweep Lead",
+    "type": "LEAD",
+    "desc": "Every note starts thin and opens to square over three frames."
+   },
+   {
+    "name": "Echo Lead",
+    "type": "LEAD",
+    "desc": "A second pulse channel a few cents off, plus the classic echo."
+   },
+   {
+    "name": "Crunch Lead",
+    "type": "LEAD",
+    "desc": "Square through a bit crusher and a low sample rate. Gritty."
+   },
+   {
+    "name": "Flute Wave",
+    "type": "LEAD",
+    "desc": "A sine table in 4-bit wave RAM with gentle vibrato: a chip flute."
+   },
+   {
+    "name": "SID Lead",
+    "type": "LEAD",
+    "desc": "Saw plus a detuned pulse, through a resonant 12 dB filter. Home-computer solo."
+   },
+   {
+    "name": "Tri Bass",
+    "type": "BASS",
+    "desc": "The 4-bit stepped triangle: the bass channel of every console score."
+   },
+   {
+    "name": "Pulse Bass",
+    "type": "BASS",
+    "desc": "A short 50% pulse bass with a quick decay."
+   },
+   {
+    "name": "Wave Bass",
+    "type": "BASS",
+    "desc": "A bass table in wave RAM: round with a buzzy edge."
+   },
+   {
+    "name": "SID Bass",
+    "type": "BASS",
+    "desc": "Saw through a resonant filter with a fast envelope. Squelchy 8-bit bass."
+   },
+   {
+    "name": "Octave Bass",
+    "type": "BASS",
+    "desc": "The bass jumps an octave every frame: the driving chip bass trick."
+   },
+   {
+    "name": "Major Arp",
+    "type": "ARP",
+    "desc": "Hold one key, hear a major chord as a 30 Hz arpeggio."
+   },
+   {
+    "name": "Minor Arp",
+    "type": "ARP",
+    "desc": "A minor chord arpeggio, fast and fizzy."
+   },
+   {
+    "name": "Seventh Arp",
+    "type": "ARP",
+    "desc": "Major seventh, four notes cycling: lush for a chip."
+   },
+   {
+    "name": "Minor 7 Arp",
+    "type": "ARP",
+    "desc": "Minor seventh cycling at 20 Hz. Moody."
+   },
+   {
+    "name": "Power Arp",
+    "type": "ARP",
+    "desc": "Root and fifth trilling: instant chip power chord."
+   },
+   {
+    "name": "Sus Arp",
+    "type": "ARP",
+    "desc": "Root, fourth and fifth: open and bright."
+   },
+   {
+    "name": "Octave Climb",
+    "type": "ARP",
+    "desc": "Root, octave and two octaves, round and round."
+   },
+   {
+    "name": "Noise Snare",
+    "type": "DRUM",
+    "desc": "Long-loop noise with a short decay: the chip snare."
+   },
+   {
+    "name": "Noise Hat",
+    "type": "DRUM",
+    "desc": "Short-loop metallic noise, very short: closed hat."
+   },
+   {
+    "name": "Chip Kick",
+    "type": "DRUM",
+    "desc": "A triangle dropping two octaves in a blink."
+   },
+   {
+    "name": "Laser Shot",
+    "type": "FX",
+    "desc": "A pulse that falls fast: shots and zaps."
+   },
+   {
+    "name": "Coin Get",
+    "type": "FX",
+    "desc": "Two quick notes up and a ring-out. Play it high."
+   },
+   {
+    "name": "Power Up",
+    "type": "FX",
+    "desc": "A rising arpeggio with an upward sweep."
+   },
+   {
+    "name": "Jump",
+    "type": "FX",
+    "desc": "A short pulse swooping up. Boing."
+   },
+   {
+    "name": "Explosion",
+    "type": "FX",
+    "desc": "Noise falling into a crushed rumble."
+   },
+   {
+    "name": "Wave Organ",
+    "type": "ORGAN",
+    "desc": "An organ table in wave RAM: hold chords."
+   },
+   {
+    "name": "Hollow Wave",
+    "type": "PAD",
+    "desc": "A hollow table with slow attack and vibrato."
+   },
+   {
+    "name": "Dungeon Pad",
+    "type": "PAD",
+    "desc": "Wave RAM plus a second channel a fifth up, lost in reverb."
+   },
+   {
+    "name": "Title Screen",
+    "type": "LEAD",
+    "desc": "A pulse with an octave sparkle on top: the start-screen fanfare."
+   },
+   {
+    "name": "Bell Wave",
+    "type": "BELL",
+    "desc": "An FM-bell table that rings and fades."
+   },
+   {
+    "name": "Combined Wave",
+    "type": "LEAD",
+    "desc": "The pulse-and-saw AND wave: hollow, raspy, very SID."
+   },
+   {
+    "name": "SID Tri Pad",
+    "type": "PAD",
+    "desc": "Fine-grained triangles with chorus and a slow swell."
+   },
+   {
+    "name": "Boss Fight",
+    "type": "LEAD",
+    "desc": "Driven square with fast vibrato and an octave under it. Final level."
+   },
+   {
+    "name": "Wide Pulse",
+    "type": "LEAD",
+    "desc": "The 75% duty: the same tone as 25% but it sits differently against it."
+   },
+   {
+    "name": "Cycle Lead",
+    "type": "LEAD",
+    "desc": "The duty keeps cycling through all four widths: a phasing chip lead."
+   },
+   {
+    "name": "Octave Lead",
+    "type": "LEAD",
+    "desc": "Two pulse channels an octave apart, played as one."
+   },
+   {
+    "name": "Saw Wave Lead",
+    "type": "LEAD",
+    "desc": "A sawtooth in wave RAM: buzzier than any pulse."
+   },
+   {
+    "name": "Quarter Wave",
+    "type": "LEAD",
+    "desc": "A lopsided 25% wave table with a soft edge. Reedy."
+   },
+   {
+    "name": "Fifth Lead",
+    "type": "LEAD",
+    "desc": "A second channel a fifth up: medieval, heroic."
+   },
+   {
+    "name": "Sine Bass",
+    "type": "BASS",
+    "desc": "A sine in wave RAM: the cleanest low end a chip can make."
+   },
+   {
+    "name": "Gritty Bass",
+    "type": "BASS",
+    "desc": "A crushed square bass. Dirty."
+   },
+   {
+    "name": "Trill Arp",
+    "type": "ARP",
+    "desc": "A fast two-octave trill for sparkling runs."
+   },
+   {
+    "name": "Slow Arp",
+    "type": "ARP",
+    "desc": "A major chord at 10 notes a second: you hear every note."
+   },
+   {
+    "name": "Chord Organ",
+    "type": "ORGAN",
+    "desc": "Organ wave with a slow major arpeggio: a wheezing chip chord."
+   },
+   {
+    "name": "Tom Drum",
+    "type": "DRUM",
+    "desc": "A triangle with a short downward sweep: toms across the keys."
+   },
+   {
+    "name": "Crash",
+    "type": "DRUM",
+    "desc": "Metallic short-loop noise with a long fade: the chip cymbal."
+   },
+   {
+    "name": "Game Over",
+    "type": "FX",
+    "desc": "A minor arpeggio sliding down as it fades."
+   }
+  ]
+ },
+ {
+  "key": "ACID",
+  "name": "ACID",
+  "title": "ACID",
+  "info": [
+   "Robin Schmidt's Open303 (MIT): a model of",
+   "the TB-303 bassline voice -- saw/square",
+   "blend, its filter, accent and slide -- plus",
+   "a Z-Synth drive stage and tone filter.",
+   "Accent: velocity 100+. Slide: overlap notes.",
+   "TONE: WAVE  ACCENT  SLIDE  DECAY",
+   "ATTACK is the filter's; the rest the amp's.",
+   "Monophonic, like the original."
+  ],
+  "carts": [
+   {
+    "name": "Classic Squelch",
+    "type": "ACID",
+    "desc": "Saw, high resonance, envelope up: the sound that started it all."
+   },
+   {
+    "name": "Square Acid",
+    "type": "ACID",
+    "desc": "The square wave version: hollow and rubbery."
+   },
+   {
+    "name": "Deep Acid",
+    "type": "BASS",
+    "desc": "Low cutoff, gentle envelope and a sub underneath. Bass first, acid second."
+   },
+   {
+    "name": "Screamer",
+    "type": "ACID",
+    "desc": "Resonance near the edge into fuzz. Loud."
+   },
+   {
+    "name": "Acid Fuzz",
+    "type": "ACID",
+    "desc": "Asymmetric fuzz after the filter: thick and buzzing."
+   },
+   {
+    "name": "Folded Acid",
+    "type": "ACID",
+    "desc": "A wave folder after the filter makes every peak sing."
+   },
+   {
+    "name": "Rubber Acid",
+    "type": "BASS",
+    "desc": "Short decay, little resonance: a bouncy, plucked line."
+   },
+   {
+    "name": "Liquid Acid",
+    "type": "ACID",
+    "desc": "Long slides, delay and reverb. Melts."
+   },
+   {
+    "name": "Hard Clip Acid",
+    "type": "ACID",
+    "desc": "A hard clipper squares off the squelch. Aggressive and bright."
+   },
+   {
+    "name": "Morning Acid",
+    "type": "ACID",
+    "desc": "A 4-pole low-pass instead of the 303's: smooth, warm, mellow."
+   },
+   {
+    "name": "Warehouse",
+    "type": "ACID",
+    "desc": "Driven, with a dotted-eighth echo bouncing off concrete."
+   },
+   {
+    "name": "Acid Rain",
+    "type": "ACID",
+    "desc": "Long decay into a big hall. Every note blooms."
+   },
+   {
+    "name": "Wobble Acid",
+    "type": "ACID",
+    "desc": "The LFO sweeps the cutoff under the envelope."
+   },
+   {
+    "name": "Bubble",
+    "type": "ACID",
+    "desc": "High resonance, small envelope, short decay: bubbling."
+   },
+   {
+    "name": "Chirp",
+    "type": "ACID",
+    "desc": "Very short decay with a big envelope: each note chirps."
+   },
+   {
+    "name": "Sub Acid",
+    "type": "BASS",
+    "desc": "A strong sub octave under a dark line. For big systems."
+   },
+   {
+    "name": "Octave Acid",
+    "type": "ACID",
+    "desc": "The whole line an octave up: a squealing top line."
+   },
+   {
+    "name": "Low Acid",
+    "type": "BASS",
+    "desc": "An octave down. Growling sub-acid."
+   },
+   {
+    "name": "Acid Lead",
+    "type": "LEAD",
+    "desc": "Square, an octave up, driven, with delay: play melodies with it."
+   },
+   {
+    "name": "Tape Acid",
+    "type": "ACID",
+    "desc": "Soft saturation and a tape-dark top end."
+   },
+   {
+    "name": "Bright Acid",
+    "type": "ACID",
+    "desc": "A high-passed, crisp line that cuts through a mix."
+   },
+   {
+    "name": "Thin Acid",
+    "type": "ACID",
+    "desc": "All squelch, no bass: high-passed hard for layering."
+   },
+   {
+    "name": "Acid Bandpass",
+    "type": "ACID",
+    "desc": "A band-pass filter: vocal, nasal, honky."
+   },
+   {
+    "name": "Four Pole Acid",
+    "type": "ACID",
+    "desc": "24 dB low-pass: rounder resonance, deeper cut."
+   },
+   {
+    "name": "Gentle Acid",
+    "type": "ACID",
+    "desc": "A 6 dB filter: the envelope moves the brightness, not a peak."
+   },
+   {
+    "name": "Accent Hammer",
+    "type": "ACID",
+    "desc": "Full accent with a snappy accent decay. Play hard to hit hard."
+   },
+   {
+    "name": "Slow Slide",
+    "type": "ACID",
+    "desc": "Very long slides: overlapping notes glide like a theremin."
+   },
+   {
+    "name": "Acid Perc",
+    "type": "DRUM",
+    "desc": "A short amp decay: plucked, percussive acid hits."
+   },
+   {
+    "name": "Acid Drone",
+    "type": "TEXTURE",
+    "desc": "Amp held open and a slow LFO on the filter: a squelching drone."
+   },
+   {
+    "name": "Half Square",
+    "type": "ACID",
+    "desc": "Saw and square half and half: between the two classics."
+   },
+   {
+    "name": "Psy Acid",
+    "type": "ACID",
+    "desc": "Tight decay, screaming resonance and a sixteenth-dotted echo."
+   },
+   {
+    "name": "Dub Acid",
+    "type": "ACID",
+    "desc": "Dark and spacious: quarter-dotted delay with a long tail."
+   },
+   {
+    "name": "Gritty Acid",
+    "type": "ACID",
+    "desc": "Wave folding into a dark tone filter: grimy and thick."
+   },
+   {
+    "name": "Acid Whistle",
+    "type": "LEAD",
+    "desc": "Self-oscillating resonance with the amp held: whistles that follow the notes."
+   },
+   {
+    "name": "Midnight Acid",
+    "type": "ACID",
+    "desc": "Dark cutoff, long decay and chorus. Late-night patience."
+   },
+   {
+    "name": "Acid Stab",
+    "type": "KEYS",
+    "desc": "Short amp, high resonance, chorus and reverb: a squelchy stab."
+   },
+   {
+    "name": "Soft Clip Acid",
+    "type": "ACID",
+    "desc": "Gentle saturation: louder and rounder, the squelch intact."
+   },
+   {
+    "name": "Three Pole Acid",
+    "type": "ACID",
+    "desc": "An 18 dB low-pass: between the 303 and a ladder."
+   },
+   {
+    "name": "Two Pole Acid",
+    "type": "ACID",
+    "desc": "A 12 dB filter: brighter, buzzier, less squelch."
+   },
+   {
+    "name": "Fast Acid",
+    "type": "ACID",
+    "desc": "Very short slide and decay for 150 BPM lines."
+   },
+   {
+    "name": "Long Tail Acid",
+    "type": "ACID",
+    "desc": "The filter takes three seconds to close. Slow lines only."
+   },
+   {
+    "name": "Closed Acid",
+    "type": "BASS",
+    "desc": "Filter nearly shut, no envelope: a dark throb you open by hand."
+   },
+   {
+    "name": "Open Acid",
+    "type": "ACID",
+    "desc": "Filter wide open: raw oscillator with a resonant edge."
+   },
+   {
+    "name": "Square Sub Acid",
+    "type": "BASS",
+    "desc": "Square wave with the sub under it: the fattest line here."
+   },
+   {
+    "name": "Tremolo Acid",
+    "type": "ACID",
+    "desc": "The LFO chops the volume in time with the squelch."
+   },
+   {
+    "name": "Random Acid",
+    "type": "ACID",
+    "desc": "A sample-and-hold LFO throws the cutoff somewhere new each step."
+   },
+   {
+    "name": "PWM Acid",
+    "type": "ACID",
+    "desc": "The LFO sweeps between saw and square as the line plays."
+   },
+   {
+    "name": "Chorus Acid",
+    "type": "ACID",
+    "desc": "Wide chorus on a classic line: thick and swimming."
+   },
+   {
+    "name": "Cavern Acid",
+    "type": "ACID",
+    "desc": "A huge reverb with the delay feeding it. Far away."
+   },
+   {
+    "name": "Detuned Acid",
+    "type": "ACID",
+    "desc": "Tuned 30 cents flat: layer it with another line for a beating pair."
+   }
+  ]
+ },
+ {
+  "key": "FM",
+  "name": "FM",
+  "title": "FM SYNTHESIS",
+  "info": [
+   "Six-operator FM from Raph Levien's MSFA",
+   "(Apache-2.0), the DX7-compatible core that",
+   "Dexed grew from. Every FM cart is a voice",
+   "written for Z-Synth in the DX7 format.",
+   "TONE: BRIGHT  FEEDBACK  MOD DECAY  DETUNE",
+   "BRIGHT and MOD DECAY shift the modulators;",
+   "the AMP column shifts the carriers. Centre =",
+   "as written. 8 voices."
+  ],
+  "carts": [
+   {
+    "name": "Tine Piano",
+    "type": "KEYS",
+    "desc": "A struck tine and its bell overtone: the classic FM electric piano."
+   },
+   {
+    "name": "Bright Tine",
+    "type": "KEYS",
+    "desc": "More bark and bell: the tine piano played hard, for ballads and pop."
+   },
+   {
+    "name": "Soft Tine",
+    "type": "KEYS",
+    "desc": "Mellow and round, a whisper of the bell. Late-night chords."
+   },
+   {
+    "name": "Glass Piano",
+    "type": "KEYS",
+    "desc": "An FM piano with a glassy upper partial. Clear, digital, eighties."
+   },
+   {
+    "name": "Solid Bass",
+    "type": "BASS",
+    "desc": "A punchy FM bass: a hard attack that settles into a round tone."
+   },
+   {
+    "name": "Slap FM Bass",
+    "type": "BASS",
+    "desc": "A fast feedback snap on the attack: slapped and popping."
+   },
+   {
+    "name": "Rubber FM Bass",
+    "type": "BASS",
+    "desc": "Soft, bouncy and sub-heavy: the mod envelope gives each note a 'bwow'."
+   },
+   {
+    "name": "Wood Bass",
+    "type": "BASS",
+    "desc": "Plucked and woody, with a short thump of finger noise."
+   },
+   {
+    "name": "Tubular Bell",
+    "type": "BELL",
+    "desc": "An inharmonic mod ratio and a long ring: church tower bells."
+   },
+   {
+    "name": "Glass Bell",
+    "type": "BELL",
+    "desc": "Pure, cold and glassy, with a high shimmer."
+   },
+   {
+    "name": "Space Bell",
+    "type": "BELL",
+    "desc": "Bells that swell out of nowhere and hang in the air."
+   },
+   {
+    "name": "Marimba FM",
+    "type": "PERC",
+    "desc": "A short wooden bar: a fast mod blip on a quickly fading carrier."
+   },
+   {
+    "name": "Vibes FM",
+    "type": "PERC",
+    "desc": "A vibraphone-style bar with a long ring. Tremolo on the LFO."
+   },
+   {
+    "name": "Kalimba FM",
+    "type": "PERC",
+    "desc": "A thumb piano: a plucked tine with a quick metallic overtone."
+   },
+   {
+    "name": "Celesta FM",
+    "type": "BELL",
+    "desc": "Tiny bells for the high octaves. Delicate."
+   },
+   {
+    "name": "Steel Drum FM",
+    "type": "PERC",
+    "desc": "Island steel pan: bright, ringing, a little bent."
+   },
+   {
+    "name": "Clav FM",
+    "type": "KEYS",
+    "desc": "A clavinet-style bite: buzzy attack, quick damp. Funk comping."
+   },
+   {
+    "name": "Harpsichord FM",
+    "type": "KEYS",
+    "desc": "Plucked, bright and baroque, with a second rank an octave up."
+   },
+   {
+    "name": "Koto FM",
+    "type": "PLUCK",
+    "desc": "A plucked silk string with a hard attack and a bending decay."
+   },
+   {
+    "name": "Pluck Guitar FM",
+    "type": "PLUCK",
+    "desc": "A nylon-ish pluck: soft attack partials fading to a round tone."
+   },
+   {
+    "name": "Drawbar Organ",
+    "type": "ORGAN",
+    "desc": "All six operators as drawbars: sub, unison, octave, twelfth..."
+   },
+   {
+    "name": "Perc Organ",
+    "type": "ORGAN",
+    "desc": "Drawbars with a percussive third-harmonic click on every key."
+   },
+   {
+    "name": "Reed Organ",
+    "type": "ORGAN",
+    "desc": "A breathy harmonium: one stacked reed with a slow swell."
+   },
+   {
+    "name": "FM Flute",
+    "type": "LEAD",
+    "desc": "Slow-blown, a little breath from the feedback, gentle vibrato."
+   },
+   {
+    "name": "FM Strings",
+    "type": "STRINGS",
+    "desc": "Two detuned stacks with a slow bow. Lush ensemble pad."
+   },
+   {
+    "name": "Vox Pad",
+    "type": "CHOIR",
+    "desc": "A vowel-like formant from a high modulator: soft 'ooh' voices."
+   },
+   {
+    "name": "Pad Wash",
+    "type": "PAD",
+    "desc": "Slow everything: a soft digital wash for long chords."
+   },
+   {
+    "name": "Digital Pad",
+    "type": "PAD",
+    "desc": "Inharmonic ratios and slow modulators: a metallic, evolving pad."
+   },
+   {
+    "name": "Brass Section",
+    "type": "BRASS",
+    "desc": "Modulators that swell after the attack: a punchy horn section."
+   },
+   {
+    "name": "Horn Pad",
+    "type": "BRASS",
+    "desc": "Soft French-horn-like swells for slow chords."
+   },
+   {
+    "name": "Square Lead FM",
+    "type": "LEAD",
+    "desc": "Feedback all the way up on a single stack: a hollow, buzzy lead."
+   },
+   {
+    "name": "Sync Lead FM",
+    "type": "LEAD",
+    "desc": "A bright, tearing lead from a high-index stack."
+   },
+   {
+    "name": "Harmonica FM",
+    "type": "LEAD",
+    "desc": "Reedy and nasal with a bluesy wobble."
+   },
+   {
+    "name": "Metallic Hit",
+    "type": "FX",
+    "desc": "A clang of inharmonic partials, for hits and accents."
+   },
+   {
+    "name": "Gong",
+    "type": "FX",
+    "desc": "A deep, shimmering gong that rings for seconds."
+   },
+   {
+    "name": "Sitar FM",
+    "type": "PLUCK",
+    "desc": "A buzzing, sympathetic pluck with a bend on the attack."
+   },
+   {
+    "name": "Noise Hit",
+    "type": "DRUM",
+    "desc": "Feedback driven into noise: a snare-like FM burst."
+   },
+   {
+    "name": "Wurli FM",
+    "type": "KEYS",
+    "desc": "A reed electric piano: nasal bark when you dig in."
+   },
+   {
+    "name": "Toy Piano",
+    "type": "KEYS",
+    "desc": "Tiny struck rods, bright and a little out of tune."
+   },
+   {
+    "name": "Synth Bass FM",
+    "type": "BASS",
+    "desc": "Hollow and round with a wide sweet spot: the pop synth bass."
+   },
+   {
+    "name": "Sub Sine Bass",
+    "type": "BASS",
+    "desc": "A sine an octave down with a click of attack. Pure weight."
+   },
+   {
+    "name": "Ice Bells",
+    "type": "BELL",
+    "desc": "High, thin, crystalline bells with a slow shimmer."
+   },
+   {
+    "name": "Chime Pad",
+    "type": "PAD",
+    "desc": "A bell attack that melts into a held pad."
+   },
+   {
+    "name": "Sweep Pad FM",
+    "type": "PAD",
+    "desc": "Modulators that take four seconds to open: the pad blooms."
+   },
+   {
+    "name": "Jazz Organ",
+    "type": "ORGAN",
+    "desc": "Three low drawbars only: mellow chords for comping."
+   },
+   {
+    "name": "Rock Organ",
+    "type": "ORGAN",
+    "desc": "Feedback grit on full drawbars: an overdriven tonewheel roar."
+   },
+   {
+    "name": "Clarinet FM",
+    "type": "LEAD",
+    "desc": "Odd harmonics from a 1:2 stack: hollow and woody."
+   },
+   {
+    "name": "Trumpet FM",
+    "type": "BRASS",
+    "desc": "One bright stack with a brassy spit on the attack."
+   },
+   {
+    "name": "Bass Lead FM",
+    "type": "LEAD",
+    "desc": "A fat, buzzy mono lead that doubles as a bass."
+   },
+   {
+    "name": "Log Drum",
+    "type": "PERC",
+    "desc": "A hollow wooden thud with pitch: garage and amapiano bass hits."
+   },
+   {
+    "name": "Cowbell FM",
+    "type": "DRUM",
+    "desc": "Two clanging inharmonic carriers, short. More of it."
+   }
+  ]
+ },
+ {
+  "key": "ROM",
+  "name": "ROMPLER",
+  "title": "ROMPLER",
+  "info": [
+   "Multisampled instruments in two layers.",
+   "Orchestra and keys from VSCO 2 Community",
+   "Edition (CC0); pianos, guitars, choirs,",
+   "mallets and pads rendered for Z-Synth.",
+   "TONE: LAYER  START  OCTAVE  WIDTH",
+   "WIDTH spreads layer A left and B right.",
+   "Samples: ZSynthData/ROM. 10 voices.",
+   "The ROM loads in the background at start."
+  ],
+  "carts": [
+   {
+    "name": "Upright Piano",
+    "type": "KEYS",
+    "desc": "A real upright piano, sampled every few keys. Honest and woody."
+   },
+   {
+    "name": "Piano and Strings",
+    "type": "KEYS",
+    "desc": "Piano with a violin section underneath that swells in."
+   },
+   {
+    "name": "Piano Pad",
+    "type": "KEYS",
+    "desc": "Piano strike with a soft additive pad holding the chord."
+   },
+   {
+    "name": "Tine Keys",
+    "type": "KEYS",
+    "desc": "A rendered tine electric piano with chorus."
+   },
+   {
+    "name": "Reed Keys",
+    "type": "KEYS",
+    "desc": "A rendered reed electric piano with a slow tremolo."
+   },
+   {
+    "name": "Pipe Organ",
+    "type": "ORGAN",
+    "desc": "A church pipe organ, full stops."
+   },
+   {
+    "name": "Cathedral Organ",
+    "type": "ORGAN",
+    "desc": "The pipe organ with an octave rank on top in a huge space."
+   },
+   {
+    "name": "String Section",
+    "type": "STRINGS",
+    "desc": "Violins with cellos an octave under: the whole section."
+   },
+   {
+    "name": "Violas",
+    "type": "STRINGS",
+    "desc": "The viola section: warmer and darker than violins."
+   },
+   {
+    "name": "Cellos",
+    "type": "STRINGS",
+    "desc": "The cello section, rich and singing."
+   },
+   {
+    "name": "Tremolo Strings",
+    "type": "STRINGS",
+    "desc": "Cellos bowing tremolo: tension for film cues."
+   },
+   {
+    "name": "Solo Violin",
+    "type": "STRINGS",
+    "desc": "One violin with vibrato. Expressive leads."
+   },
+   {
+    "name": "Pizzicato",
+    "type": "STRINGS",
+    "desc": "Plucked violins, short and bouncy."
+   },
+   {
+    "name": "Concert Harp",
+    "type": "PLUCK",
+    "desc": "A concert harp across the range. Glissandos and arpeggios."
+   },
+   {
+    "name": "Upright Bass",
+    "type": "BASS",
+    "desc": "Plucked double bass for jazz lines."
+   },
+   {
+    "name": "French Horns",
+    "type": "BRASS",
+    "desc": "Warm, noble horns for long notes."
+   },
+   {
+    "name": "Trumpet",
+    "type": "BRASS",
+    "desc": "A bright open trumpet."
+   },
+   {
+    "name": "Muted Trumpet",
+    "type": "BRASS",
+    "desc": "Straight-muted trumpet: thin and focused."
+   },
+   {
+    "name": "Trombone",
+    "type": "BRASS",
+    "desc": "A tenor trombone, round and broad."
+   },
+   {
+    "name": "Tuba",
+    "type": "BRASS",
+    "desc": "The low brass foundation."
+   },
+   {
+    "name": "Brass Section",
+    "type": "BRASS",
+    "desc": "Trumpets with trombones an octave down, played together."
+   },
+   {
+    "name": "Flute",
+    "type": "LEAD",
+    "desc": "A concert flute with vibrato."
+   },
+   {
+    "name": "Oboe",
+    "type": "LEAD",
+    "desc": "Reedy, plaintive oboe."
+   },
+   {
+    "name": "Clarinet",
+    "type": "LEAD",
+    "desc": "A woody clarinet, smooth in every register."
+   },
+   {
+    "name": "Bassoon",
+    "type": "BASS",
+    "desc": "The bassoon: comic or mournful, your call."
+   },
+   {
+    "name": "Woodwinds",
+    "type": "STRINGS",
+    "desc": "Flute over clarinet: a soft woodwind blend."
+   },
+   {
+    "name": "Glockenspiel",
+    "type": "BELL",
+    "desc": "Steel bars, bright and ringing."
+   },
+   {
+    "name": "Marimba",
+    "type": "PERC",
+    "desc": "Rosewood bars with deep resonators."
+   },
+   {
+    "name": "Xylophone",
+    "type": "PERC",
+    "desc": "Hard, dry and bright."
+   },
+   {
+    "name": "Vibraphone",
+    "type": "PERC",
+    "desc": "A rendered vibraphone with the motor's tremolo on the LFO."
+   },
+   {
+    "name": "Kalimba",
+    "type": "PERC",
+    "desc": "A rendered thumb piano: plucked metal tines."
+   },
+   {
+    "name": "Music Box",
+    "type": "BELL",
+    "desc": "A tiny comb of tuned steel teeth."
+   },
+   {
+    "name": "Steel Drum",
+    "type": "PERC",
+    "desc": "A rendered steel pan."
+   },
+   {
+    "name": "Nylon Guitar",
+    "type": "PLUCK",
+    "desc": "A plucked nylon string with a little body."
+   },
+   {
+    "name": "Steel Guitar",
+    "type": "PLUCK",
+    "desc": "Bright steel strings for strummed chords."
+   },
+   {
+    "name": "Clean Guitar",
+    "type": "PLUCK",
+    "desc": "A clean electric with a long sustain and chorus."
+   },
+   {
+    "name": "Finger Bass",
+    "type": "BASS",
+    "desc": "A plucked electric bass, round and solid."
+   },
+   {
+    "name": "Choir Aah",
+    "type": "CHOIR",
+    "desc": "A rendered choir singing 'aah'."
+   },
+   {
+    "name": "Choir Ooh",
+    "type": "CHOIR",
+    "desc": "Soft 'ooh' voices."
+   },
+   {
+    "name": "Analog Strings",
+    "type": "STRINGS",
+    "desc": "A rendered string machine: seven saws and chorus."
+   },
+   {
+    "name": "Air Pad",
+    "type": "PAD",
+    "desc": "Slowly beating additive partials."
+   },
+   {
+    "name": "Glass Pad",
+    "type": "PAD",
+    "desc": "Odd harmonics only: hollow and glassy."
+   },
+   {
+    "name": "Breath Pad",
+    "type": "TEXTURE",
+    "desc": "Pitched breath through resonant filters."
+   },
+   {
+    "name": "Digital Wave",
+    "type": "KEYS",
+    "desc": "A fixed digital wave with a filter envelope. Eighties hybrid keys."
+   },
+   {
+    "name": "Octave Piano",
+    "type": "KEYS",
+    "desc": "The upright doubled an octave up: bright honky-tonk sparkle."
+   },
+   {
+    "name": "Piano Choir",
+    "type": "KEYS",
+    "desc": "Piano with a soft choir behind every chord."
+   },
+   {
+    "name": "Tine and Pad",
+    "type": "KEYS",
+    "desc": "Tine piano over a glass pad: the ballad sound."
+   },
+   {
+    "name": "Full Orchestra",
+    "type": "STRINGS",
+    "desc": "Strings with horns an octave down: the tutti chord."
+   },
+   {
+    "name": "Low Strings",
+    "type": "STRINGS",
+    "desc": "Cellos doubled an octave down. Dark and heavy."
+   },
+   {
+    "name": "Octave Strings",
+    "type": "STRINGS",
+    "desc": "Violins in octaves for soaring lines."
+   },
+   {
+    "name": "Slow Strings",
+    "type": "STRINGS",
+    "desc": "Violins and violas with a one-second swell."
+   },
+   {
+    "name": "Pizz and Harp",
+    "type": "PLUCK",
+    "desc": "Pizzicato strings with a harp ringing after them."
+   },
+   {
+    "name": "Low Brass",
+    "type": "BRASS",
+    "desc": "Trombones over tuba an octave down: weight for the finale."
+   },
+   {
+    "name": "Horn and Strings",
+    "type": "BRASS",
+    "desc": "French horns with cellos: the warm film-score bed."
+   },
+   {
+    "name": "Flute and Harp",
+    "type": "PLUCK",
+    "desc": "A harp pluck with a flute holding the note."
+   },
+   {
+    "name": "Bell Mallets",
+    "type": "BELL",
+    "desc": "Glockenspiel over vibraphone, an octave apart."
+   },
+   {
+    "name": "Wood Mallets",
+    "type": "PERC",
+    "desc": "Marimba with a xylophone edge on the attack."
+   },
+   {
+    "name": "Twelve String",
+    "type": "PLUCK",
+    "desc": "Steel guitar doubled an octave up and detuned."
+   }
+  ]
+ },
+ {
+  "key": "GRAIN",
+  "name": "GRANULAR",
+  "title": "GRANULAR",
+  "info": [
+   "Every note is a cloud of up to 16 grains",
+   "cut from a sample in the ROM, pitched to",
+   "the key: windowed, scattered, scanned,",
+   "reversed, thrown up an octave or a fifth,",
+   "spread across the stereo field.",
+   "TONE: POSITION  SIZE  DENSITY  SPRAY",
+   "LFO>Ton: the LFO sweeps POSITION.",
+   "Written for Z-Synth. 6 voices."
+  ],
+  "carts": [
+   {
+    "name": "String Clouds",
+    "type": "TEXTURE",
+    "desc": "Violin grains drifting over each other. A soft, living pad."
+   },
+   {
+    "name": "Choir Mist",
+    "type": "CHOIR",
+    "desc": "Long overlapping grains of the choir: a breathing vocal haze."
+   },
+   {
+    "name": "Shimmer",
+    "type": "TEXTURE",
+    "desc": "A third of the grains jump an octave up: bright, heavenly shimmer."
+   },
+   {
+    "name": "Frozen Piano",
+    "type": "KEYS",
+    "desc": "The piano's sustain stretched into a frozen chord."
+   },
+   {
+    "name": "Glass Particles",
+    "type": "TEXTURE",
+    "desc": "Tiny, sharp grains of glockenspiel scattered everywhere."
+   },
+   {
+    "name": "Harp Glitter",
+    "type": "PLUCK",
+    "desc": "Harp grains raining down: a sparkling plucked cloud."
+   },
+   {
+    "name": "Reverse Swells",
+    "type": "TEXTURE",
+    "desc": "Most grains play backwards: everything breathes in."
+   },
+   {
+    "name": "Breath Texture",
+    "type": "TEXTURE",
+    "desc": "Pitched breath grains, airy and close."
+   },
+   {
+    "name": "Tuba Drone",
+    "type": "TEXTURE",
+    "desc": "Low brass stretched into a bed of rumble."
+   },
+   {
+    "name": "Brass Cloud",
+    "type": "BRASS",
+    "desc": "Horn grains layered into a warm, moving section."
+   },
+   {
+    "name": "Flute Mist",
+    "type": "TEXTURE",
+    "desc": "Flute grains with a fifth above: airy and modal."
+   },
+   {
+    "name": "Bell Rain",
+    "type": "BELL",
+    "desc": "Tubular grains falling slowly through reverb."
+   },
+   {
+    "name": "Marimba Rain",
+    "type": "PERC",
+    "desc": "Short wooden grains pattering like rain."
+   },
+   {
+    "name": "Music Box Dust",
+    "type": "BELL",
+    "desc": "A music box ground into twinkling dust."
+   },
+   {
+    "name": "Organ Cloud",
+    "type": "ORGAN",
+    "desc": "Organ pipes smeared into a slow cloud."
+   },
+   {
+    "name": "Pizz Scatter",
+    "type": "PLUCK",
+    "desc": "Pizzicato grains scattered in time."
+   },
+   {
+    "name": "Guitar Haze",
+    "type": "TEXTURE",
+    "desc": "Clean guitar grains blurred into a hazy chord."
+   },
+   {
+    "name": "Kalimba Drops",
+    "type": "PERC",
+    "desc": "Single tine grains dripping into reverb."
+   },
+   {
+    "name": "Vox Shards",
+    "type": "CHOIR",
+    "desc": "Short choir grains: stuttering, glitchy voices."
+   },
+   {
+    "name": "Digital Grit",
+    "type": "TEXTURE",
+    "desc": "Tiny grains of a digital wave: a buzzing swarm."
+   },
+   {
+    "name": "Steel Swarm",
+    "type": "TEXTURE",
+    "desc": "Steel guitar grains swarming with pitch jitter."
+   },
+   {
+    "name": "Cello Fog",
+    "type": "STRINGS",
+    "desc": "Cellos dissolved into slow fog."
+   },
+   {
+    "name": "Horn Mist",
+    "type": "BRASS",
+    "desc": "Horn grains reversed and forward, soft as a memory."
+   },
+   {
+    "name": "Oboe Ghost",
+    "type": "TEXTURE",
+    "desc": "A ghostly oboe with octave-down shadows."
+   },
+   {
+    "name": "Clarinet Cloud",
+    "type": "TEXTURE",
+    "desc": "Clarinet grains with slow scanning."
+   },
+   {
+    "name": "Tremolo Storm",
+    "type": "STRINGS",
+    "desc": "Tremolo cello grains, dense and agitated."
+   },
+   {
+    "name": "Piano Smear",
+    "type": "KEYS",
+    "desc": "Piano grains smeared with octave throws."
+   },
+   {
+    "name": "Air Swarm",
+    "type": "PAD",
+    "desc": "Pad grains in a dense, shifting swarm."
+   },
+   {
+    "name": "Glass Stars",
+    "type": "PAD",
+    "desc": "Glass pad grains, sparse and high."
+   },
+   {
+    "name": "Bass Grains",
+    "type": "BASS",
+    "desc": "Finger bass grains: a grainy, purring low end."
+   },
+   {
+    "name": "Octave Drone",
+    "type": "TEXTURE",
+    "desc": "Half the grains an octave down: a dark, heavy drone."
+   },
+   {
+    "name": "Fifth Cloud",
+    "type": "TEXTURE",
+    "desc": "Grains a fifth and an octave up: an open, modal chord on one key."
+   },
+   {
+    "name": "Scanning Organ",
+    "type": "ORGAN",
+    "desc": "The position sweeps through the organ note continuously."
+   },
+   {
+    "name": "Scanning Choir",
+    "type": "CHOIR",
+    "desc": "A choir scanned slowly, start to end, forever."
+   },
+   {
+    "name": "Stutter Keys",
+    "type": "KEYS",
+    "desc": "Big, sparse grains of the tine piano: a stuttering echo."
+   },
+   {
+    "name": "Two Worlds",
+    "type": "TEXTURE",
+    "desc": "Grains from strings and choir together."
+   },
+   {
+    "name": "Violin Stream",
+    "type": "STRINGS",
+    "desc": "A dense, even stream of solo violin grains: nearly a bowed note."
+   },
+   {
+    "name": "Trumpet Sparks",
+    "type": "BRASS",
+    "desc": "Short trumpet grains firing like sparks."
+   },
+   {
+    "name": "Bassoon Rumble",
+    "type": "TEXTURE",
+    "desc": "Bassoon grains an octave down: a reedy rumble."
+   },
+   {
+    "name": "Trombone Fog",
+    "type": "BRASS",
+    "desc": "Slow trombone grains, half reversed."
+   },
+   {
+    "name": "Xylo Hail",
+    "type": "PERC",
+    "desc": "Hard xylophone grains like hail on a roof."
+   },
+   {
+    "name": "Vibes Halo",
+    "type": "BELL",
+    "desc": "Vibraphone grains with fifths and octaves: a ringing halo."
+   },
+   {
+    "name": "Steel Drum Dream",
+    "type": "PERC",
+    "desc": "Steel pan grains drifting backwards and forwards."
+   },
+   {
+    "name": "Reed Piano Ice",
+    "type": "KEYS",
+    "desc": "Reed piano frozen at its brightest moment."
+   },
+   {
+    "name": "Nylon Rain",
+    "type": "PLUCK",
+    "desc": "Nylon guitar grains falling one by one."
+   },
+   {
+    "name": "Viola Shimmer",
+    "type": "STRINGS",
+    "desc": "Violas below, their octave shimmering above."
+   },
+   {
+    "name": "Ooh Clouds",
+    "type": "CHOIR",
+    "desc": "Soft choir grains in a slow, wide cloud."
+   },
+   {
+    "name": "Muted Whispers",
+    "type": "TEXTURE",
+    "desc": "Muted trumpet grains, tiny and jittery: metallic whispers."
+   },
+   {
+    "name": "Bass Cloud",
+    "type": "BASS",
+    "desc": "Upright bass grains stretched into a sustained low note."
+   },
+   {
+    "name": "Reverse Piano",
+    "type": "KEYS",
+    "desc": "Every piano grain plays backwards: swells instead of strikes."
+   },
+   {
+    "name": "Wood and Glass",
+    "type": "TEXTURE",
+    "desc": "Marimba and glockenspiel grains mixed in one cloud."
+   }
+  ]
+ },
+ {
+  "key": "HYB",
+  "name": "HYBRID",
+  "title": "HYBRID",
+  "info": [
+   "Emilie Gillet's Plaits macro-oscillator",
+   "(MIT): 21 models from analog and phase",
+   "distortion to speech, chords, strings,",
+   "modal bars and drums, through its low-",
+   "pass gate, plus a layer: sub, saws, a ROM",
+   "sample or noise. TONE: HARMONICS  TIMBRE",
+   "MORPH  LAYER. What the first three do",
+   "changes with each model. 6 voices."
+  ],
+  "carts": [
+   {
+    "name": "VCF Bass",
+    "type": "BASS",
+    "desc": "Plaits' analog pair through its own resonant filter, with a sub underneath."
+   },
+   {
+    "name": "VCF Lead",
+    "type": "LEAD",
+    "desc": "A filtered analog lead with an envelope on the cutoff."
+   },
+   {
+    "name": "Phase Keys",
+    "type": "KEYS",
+    "desc": "Phase distortion: a bright, glassy keyboard attack that mellows."
+   },
+   {
+    "name": "Phase Pad",
+    "type": "PAD",
+    "desc": "Slowly shifting phase-distorted tones under chorus."
+   },
+   {
+    "name": "Terrain Pad",
+    "type": "PAD",
+    "desc": "Wave terrain synthesis: a path across a 2D landscape of waves."
+   },
+   {
+    "name": "Terrain Lead",
+    "type": "LEAD",
+    "desc": "A gritty, morphing lead on the wave terrain."
+   },
+   {
+    "name": "String Machine",
+    "type": "STRINGS",
+    "desc": "Plaits' string ensemble model with chorus: a vintage string synth."
+   },
+   {
+    "name": "Ensemble Pad",
+    "type": "PAD",
+    "desc": "String machine layered with a soft additive pad from the ROM."
+   },
+   {
+    "name": "Chip Hybrid",
+    "type": "LEAD",
+    "desc": "Plaits' chiptune model with its arpeggio and envelope."
+   },
+   {
+    "name": "Dual VA",
+    "type": "KEYS",
+    "desc": "Two variable-shape oscillators, detuned and synced by the knobs."
+   },
+   {
+    "name": "Waveshaper Lead",
+    "type": "LEAD",
+    "desc": "A triangle bent by waveshapers and a folder: buzzy, vocal."
+   },
+   {
+    "name": "Folded Bass",
+    "type": "BASS",
+    "desc": "Wave folding with the envelope: an aggressive bass."
+   },
+   {
+    "name": "Two-Op Keys",
+    "type": "KEYS",
+    "desc": "Two-operator FM with the envelope on the index: a bright e-piano."
+   },
+   {
+    "name": "FM Growl",
+    "type": "BASS",
+    "desc": "FM with feedback swept by the envelope: growling bass."
+   },
+   {
+    "name": "Formant Vox",
+    "type": "CHOIR",
+    "desc": "Formant grains that sound like a singing voice."
+   },
+   {
+    "name": "Grain Formants",
+    "type": "TEXTURE",
+    "desc": "Windowed sine grains: hollow, metallic formants."
+   },
+   {
+    "name": "Additive Organ",
+    "type": "ORGAN",
+    "desc": "Additive synthesis tuned to drawbar-like harmonics."
+   },
+   {
+    "name": "Additive Bell",
+    "type": "BELL",
+    "desc": "Additive partials with a decaying top: bell-like and clear."
+   },
+   {
+    "name": "Wavetable Sweep",
+    "type": "PAD",
+    "desc": "A wavetable scanned by the LFO: classic digital movement."
+   },
+   {
+    "name": "Wavetable Bass",
+    "type": "BASS",
+    "desc": "A digital bass wave with a sub layer."
+   },
+   {
+    "name": "Chord Machine",
+    "type": "KEYS",
+    "desc": "One key plays a whole chord. HARMONICS picks the chord."
+   },
+   {
+    "name": "Chord Pad",
+    "type": "PAD",
+    "desc": "Slow chord pad: one finger, full harmony."
+   },
+   {
+    "name": "Speaking Synth",
+    "type": "VOICE",
+    "desc": "Plaits' speech model: robotic syllables. MORPH picks the word."
+   },
+   {
+    "name": "Robot Vox",
+    "type": "VOICE",
+    "desc": "Formant vowels for a talking lead."
+   },
+   {
+    "name": "Swarm Pad",
+    "type": "PAD",
+    "desc": "Eight swarming oscillators: a wide, buzzing cloud."
+   },
+   {
+    "name": "Saw Swarm",
+    "type": "LEAD",
+    "desc": "A dense saw swarm for big leads and stabs."
+   },
+   {
+    "name": "Filtered Noise",
+    "type": "TEXTURE",
+    "desc": "Clocked noise through a resonant filter: winds and whistles."
+   },
+   {
+    "name": "Particle Rain",
+    "type": "TEXTURE",
+    "desc": "Dust particles through resonators: crackling rain."
+   },
+   {
+    "name": "Plucked String",
+    "type": "PLUCK",
+    "desc": "Plaits' string model: an inharmonic Karplus-Strong pluck."
+   },
+   {
+    "name": "Metal Strings",
+    "type": "PLUCK",
+    "desc": "Brighter, more inharmonic strings: a hammered dulcimer feel."
+   },
+   {
+    "name": "Modal Bell",
+    "type": "BELL",
+    "desc": "A modal resonator struck hard: bells and gongs."
+   },
+   {
+    "name": "Struck Bar",
+    "type": "PERC",
+    "desc": "A wooden-to-metal bar: MORPH picks the material."
+   },
+   {
+    "name": "Hybrid Kick",
+    "type": "DRUM",
+    "desc": "Plaits' kick: punch, tone and decay on the knobs."
+   },
+   {
+    "name": "Hybrid Snare",
+    "type": "DRUM",
+    "desc": "Plaits' snare: tune, snappy and decay."
+   },
+   {
+    "name": "Hybrid Hats",
+    "type": "DRUM",
+    "desc": "Plaits' metallic hi-hat: MORPH opens it."
+   },
+   {
+    "name": "Hybrid Piano",
+    "type": "KEYS",
+    "desc": "A modal resonator layered over the sampled upright piano."
+   },
+   {
+    "name": "Ghost Choir",
+    "type": "CHOIR",
+    "desc": "Formant vowels blended with the rendered choir."
+   },
+   {
+    "name": "Hybrid Strings",
+    "type": "STRINGS",
+    "desc": "A swarm over the sampled violin section."
+   },
+   {
+    "name": "Phase Bass",
+    "type": "BASS",
+    "desc": "Phase distortion with a hard attack: a digital slap bass."
+   },
+   {
+    "name": "Terrain Bass",
+    "type": "BASS",
+    "desc": "A growling wave-terrain bass with a sub."
+   },
+   {
+    "name": "Solina Brass",
+    "type": "BRASS",
+    "desc": "The string machine pushed toward its brassy end, with a filter swell."
+   },
+   {
+    "name": "Pulse Hybrid Lead",
+    "type": "LEAD",
+    "desc": "The dual VA model with a narrow pulse and the envelope sweeping its width."
+   },
+   {
+    "name": "FM Bell Keys",
+    "type": "BELL",
+    "desc": "Two-operator FM at a bell ratio with a long ring."
+   },
+   {
+    "name": "Harmonic Pad",
+    "type": "PAD",
+    "desc": "Additive harmonics the LFO slowly re-voices."
+   },
+   {
+    "name": "Wavetable Keys",
+    "type": "KEYS",
+    "desc": "A plucked wavetable whose position the envelope sweeps."
+   },
+   {
+    "name": "Chord Stab",
+    "type": "KEYS",
+    "desc": "A short chord hit with echo: one-finger house stabs."
+   },
+   {
+    "name": "Wind Chimes",
+    "type": "BELL",
+    "desc": "Particles ringing tuned resonators: chimes in a breeze."
+   },
+   {
+    "name": "Bowed String",
+    "type": "STRINGS",
+    "desc": "The string model excited continuously: a rough, bowed tone."
+   },
+   {
+    "name": "Sitar String",
+    "type": "PLUCK",
+    "desc": "A very inharmonic string with a buzzing bridge."
+   },
+   {
+    "name": "Glass Bowl",
+    "type": "BELL",
+    "desc": "A modal resonator rubbed, not struck: a singing bowl."
+   },
+   {
+    "name": "Noise Sweep",
+    "type": "FX",
+    "desc": "Resonant noise the envelope sweeps downward on each key."
+   },
+   {
+    "name": "Hybrid Harp",
+    "type": "PLUCK",
+    "desc": "The string model layered over the sampled harp."
+   }
+  ]
+ }
+]

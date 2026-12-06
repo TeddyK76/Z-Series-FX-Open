@@ -1,0 +1,14 @@
+{
+  "_comment": "MPC Sample Knob FX mapping (SDK 1.1, docs/knob-fx.md): 0-based parameter indexes, permanent like the parameter order. Knob 1 picks the effect, knob 2 its first knob, knob 3 the output; with SHIFT, its knobs 2 to 4.",
+  "shortName": "Z-FX-Nano",
+  "knobs": [
+    {"parameter": 0, "label": "Effect"},
+    {"parameter": 1, "label": "Knob 1"},
+    {"parameter": 10, "label": "Output"}
+  ],
+  "shiftKnobs": [
+    {"parameter": 2, "label": "Knob 2"},
+    {"parameter": 3, "label": "Knob 3"},
+    {"parameter": 4, "label": "Knob 4"}
+  ]
+}

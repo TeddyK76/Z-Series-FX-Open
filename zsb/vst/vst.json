@@ -1,0 +1,66 @@
+{
+  "name": "Z-Stomp Boutique",
+  "vendor": "RB",
+  "uid": "ZSbq",
+  "version": 1100,
+  "so": "z_stomp_boutique.so",
+  "params": "params.json",
+  "layout": "layout.conf",
+  "art": "html",
+  "effect": true,
+  "programs": {
+    "param": "patch"
+  },
+  "cc": false,
+  "tile": "art/tile.png",
+  "defines": {
+    "HAS_DISPLAY_REV": 1,
+    "HAS_LFO_BPM": 1,
+    "PARAM_TEXT_MAX": 48,
+    "MODULE_SUBDIR": "\"ZStompData\"",
+    "RESTART_GUARD": "\"_sel,_on,_case,patch\"",
+    "ZS_NO_FILES": 1,
+    "ZS_NO_ALLFX": 1,
+    "REFRESH_SETTLE": 17640,
+    "REFRESH_ON_READ": 1
+  },
+  "build": {
+    "root": "..",
+    "sources": [
+      "src/engine.c",
+      "src/fx.c",
+      "src/ir.c",
+      "src/json.c",
+      "src/patch.c",
+      "src/u_chroma.c",
+      "src/u_terra.c",
+      "src/ext/chroma.c",
+      "src/ext/terra.c",
+      "src/nam.c",
+      "src/boutique/zb.c",
+      "src/boutique/p_space.c",
+      "src/boutique/p_drive.c",
+      "src/boutique/p_jhs.c",
+      "src/boutique/p_dirt.c",
+      "src/boutique/p_mod.c",
+      "src/boutique/p_time.c",
+      "src/boutique/p_odd.c"
+    ],
+    "cflags": [
+      "-Isrc",
+      "-O3",
+      "-ffast-math",
+      "-DZB_LIB",
+      "-DZS_NO_FILES"
+    ],
+    "cflags_arm": [
+      "-march=armv7-a",
+      "-mtune=cortex-a17",
+      "-mfpu=neon-vfpv4",
+      "-mfloat-abi=hard"
+    ],
+    "libs": [
+      "-lm"
+    ]
+  }
+}

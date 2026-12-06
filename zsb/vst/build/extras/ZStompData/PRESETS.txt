@@ -1,0 +1,644 @@
+Z-STOMP - FACTORY PATCHES (601)
+
+Pick them with the MPC's PRESET menu, or the patch arrows at the top of the PEDALS page. Save your own chains with the MPC's SAVE and LOAD.
+Patches with an IR load their own cab or space. Most are level-matched to about the same loudness.
+
+
+== METAL GTR (64)
+001  Modern Hi   T Scream > Solo 100 > Cab IR 5 > NoiseGate
+002  Recto Chug  NoiseGate > 808 Drive > Rectify > Cab IR 5
+003  EuroThrash  NoiseGate > Super OD > Euro Lead > Cab IR 6
+004  Djent Tite  CorpseGT > T Scream > REVO-1 > Cab IR 3
+005  Djent Lead  NoiseGate > 808 Drive > REVO-1 > Delay
+006  Thrash 86   NoiseGate > Dist 1 > Brit 800 > Cab IR 1
+007  Bay Area    NoiseGate > T Scream > BritSilvr > Cab IR 15
+008  Groove Mtl  NoiseGate > Dist+ > ALIEN > Cab IR 11
+009  Scoop 90s   NoiseGate > MetalWRLD > BGN DRIVE > Cab IR 4
+010  Death Tone  CorpseGT > T Scream > Kvlt SS > Cab IR 7
+011  OSDM Saw    NoiseGate > Chainsaw > Brit 900 > Cab IR 14
+012  Swede Saw   NoiseGate > Chainsaw > BritSilvr > Cab IR 16
+013  Black Mtl   CorpseGT > Frostbite > Blizzard > Cab IR 8
+014  Kvlt Fuzz   NecroFuzz > Kvlt SS > Cab IR 15 > BlackHall
+015  Frost Hall  NoiseGate > Frostbite > Blizzard > WinterVrb
+016  Doom Sun    Noir Sunn > Solid Sun > Cab IR 12 > Plate
+017  Sludge      WallMuff > Colossus > Cab IR 12
+018  Stoner      GreatMuff > Citrus120 > Cab IR 11
+019  Fuzz Doom   Tundra > Verdant > Cab IR 13 > Cave
+020  Drone Lord  Noir Sunn > Colossus > Cab IR 23 > Cathedral
+021  Funeral     Beheader > Solid Sun > Cab IR 12 > BlackHall
+022  Beheaded    NoiseGate > Beheader > Solid Sun > Cab IR 14
+023  Solid Lead  NoiseGate > Solid Sun > AnalogDly > Hall
+024  Metalcore   NoiseGate > T Scream > Rectify > Cab IR 15
+025  Breakdown   CorpseGT > 808 Drive > Rectify > Cab IR 14
+026  Hardcore    NoiseGate > Dist+ > TANGERINE > Cab IR 10
+027  Beatdown    NoiseGate > T Scream > BGN DRIVE > Cab IR 6
+028  Nu Metal    NoiseGate > Rectify > Cab IR 5 > Room
+029  Drop C      NoiseGate > 808 Drive > Solo 100 > Cab IR 4
+030  Drop A Low  NoiseGate > T Scream > REVO-1 > Cab IR 15
+031  8 String    CorpseGT > T Scream > Euro Lead > Cab IR 5
+032  Prog Metal  NoiseGate > 808 Drive > CalLead > Cab IR 2
+033  Prog Lead   NoiseGate > CalLead > ModDelay2 > Hall
+034  Shred Lead  NoiseGate > T Scream > Solo 100 > Delay
+035  Neoclass    NoiseGate > Super OD > Brit 2000 > Hall
+036  80s Metal   NoiseGate > Dist+ > Brit 800 > Plate
+037  Hair Metal  NoiseGate > BritSilvr > StereoCho > Delay
+038  NWOBHM      Brit Box > Plexi 100 > Cab IR 15 > Room
+039  Trve Lead   NoiseGate > Frostbite > Blizzard > TapeEcho
+040  Melodeath   NoiseGate > T Scream > Euro Lead > Cab IR 7
+041  Slam        CorpseGT > 808 Drive > Kvlt SS > Cab IR 7
+042  Grindcore   NoiseGate > Chainsaw > BGN DRIVE > Cab IR 6
+043  Crust       Rodent > MS CRUNCH > Cab IR 14
+044  D-Beat      Chainsaw > Brit 900 > Cab IR 1
+045  Post Metal  GreatMuff > Citrus120 > Cab IR 9 > SkyHall
+046  Blackgaze   Frostbite > Blizzard > HazeCho > ShimmerRv
+047  Atmo Black  NoiseGate > Frostbite > Kvlt SS > Cathedral
+048  Industrial  NoiseGate > Dist+ > Rectify > BitCrush
+049  Thall       CorpseGT > T Scream > REVO-1 > Cab IR 10
+050  Tech Death  CorpseGT > 808 Drive > Kvlt SS > Cab IR 11
+051  Speed Mtl   NoiseGate > Dist 1 > Brit 900 > Cab IR 1
+052  Mtl Rhythm  NoiseGate > 808 Drive > BGN DRIVE > Cab IR 3
+053  Mtl Lead    NoiseGate > 808 Drive > BGN DRIVE > Delay
+054  Mtl Solo    NoiseGate > Euro Lead > AnalogDly > Hall
+055  Doom Lead   Noir Sunn > Verdant > TapeEcho > Plate
+056  Oct Doom    Octave > WallMuff > Colossus > Cab IR 22
+057  Fuzz Metal  NoiseGate > OctoFuzz > TANGERINE > Cab IR 11
+058  Wah Metal   NoiseGate > PedalCry > Solo 100 > Delay
+059  Whammy Up   NoiseGate > PitchSHFT > Rectify > Cab IR 5
+060  Harmony 3   NoiseGate > HPS > Solo 100 > Delay
+061  Glitch Mtl  NoiseGate > Rectify > Slicer > Shatter
+062  Mtl Clean   Comp > TwinClean > StereoCho > Hall
+063  Mtl Intro   Comp > FD COMBO > Delay > ShimmerRv
+064  Wall Gaze   WallMuff > Flanger > TapeEcho > SkyHall
+
+== METAL BASS (20)
+065  Mtl Bass    NoiseGate > BassDrive > Ba GEQ > Cab IR 21
+066  Djent Bass  NoiseGate > Ba Metal > Ba GEQ > Cab IR 26
+067  Doom Bass   Bass Muff > SVT > Bottom B
+068  Sludge Bs   BaFzSmile > Flip Top
+069  Death Bass  NoiseGate > Ba Dist 1 > Ba GEQ > Cab IR 21
+070  Grind Bass  Ba Dist 1 > SVT
+071  Clank Bass  Comp > Ba Boost > Ba GEQ > G-Krueger
+072  Prog Bass   Comp > BassDrive > Mark B
+073  Fridge 810  NoiseGate > Bass BB > SVT > Cab IR 25
+074  Sub Doom    Ba Octave > Bass Muff > Cab IR 20
+075  Black Bass  NoiseGate > Ba Metal > Mark B > BlackHall
+076  Nu Bass     NoiseGate > Ba Dist 1 > Ba GEQ > Heaven
+077  Core Bass   NoiseGate > BassDrive > St Bs GEQ > Cab IR 21
+078  ThrashBass  Bass OD > Flip Top
+079  StonerBass  Bass Muff > SuperB > Bottom B
+080  Drone Bass  Bass Muff > SVT > Cave
+081  Bass Grit   Comp > Ba Squeak > SVT
+082  Mtl B DI    NoiseGate > Comp > D.I Plus > Ba GEQ
+083  Fuzz Bass   BaFzSmile > acoustic
+084  7 Str Bass  NoiseGate > Ba Metal > Ba GEQ > Cab IR 26
+
+== AMBIENT GTR (45)
+085  Hall Pad    Comp > StereoCho > Hall
+086  Shimmer     Delay > ShimmerRv
+087  Swell Pad   SlowATTCK > ModReverb > SlwAtkDly
+088  Cloud Lake  SlowATTCK > ModDelay2 > CloudPlt
+089  Glacier     SlowATTCK > HazeCho > Nebula
+090  Aurora      BloomDly > GlowShim
+091  Halo        Comp > DriftDly > DreamHall
+092  Undertow    SlowATTCK > Octave > UnderShim
+093  Freeze      Stasis > Plate
+094  Freeze Pad  Stasis > HazeCho > SkyHall
+095  Reverse     ReverseDL > Hall
+096  Rev Dream   RevDream > ShimmerRv
+097  Rev Swell   SlowATTCK > ReverseDL > Plate
+098  Particles   ModDelay2 > ParticleR
+099  Space Hole  SpaceHole
+100  Galaxy      Galactic > DriftDly
+101  Sub Drone   Arrakis > Galactic
+102  Drone Wash  SlowATTCK > Microlm > Cathedral
+103  Microcosm   Microlm > CloudPlt
+104  Spiral Up   Spiral > SkyHall
+105  Gyre Pad    Gyre > Nebula
+106  Ice Shards  ICE Delay > Snowfall
+107  Snowfall    Comp > Delay > Snowfall
+108  Tape Ghost  GenLoss > TapeEcho > ModReverb
+109  Tape Choir  WarbleBox > Choral > Hall
+110  Dusk Swell  SlowATTCK > TremDelay > CloudPlt
+111  Bloom       Comp > BloomDly > Plate
+112  Ambient OD  MorningDw > DriftDly > ShimmerRv
+113  Post Rock   Z Dream > Delay > SkyHall
+114  Crescendo   GreatMuff > TapeEcho > Cathedral
+115  Shoegaze    WallMuff > HazeCho > ModDelay2 > ModReverb
+116  Slowdive    BentTone > Flanger > Nebula
+117  Dream Pop   Comp > Julie Cho > Delay > SkyHall
+118  Lullaby     Vibrato > CassEcho > Plate
+119  Hymn        SlowATTCK > Choral > Church
+120  Cathedral   Comp > Cathedral
+121  Endless     SlowATTCK > Delay > Cathedral
+122  Fifth Up    PitchSHFT > Hall
+123  Oct Pad     SlowATTCK > PitchSHFT > GlowShim
+124  Trem Verb   TremoloRv
+125  Swirl       TheVibe > SwirlVerb
+126  Ebb         Breather > FogVerb
+127  Fog         SlowATTCK > FogVerb
+128  Night Sky   StereoDly > SkyHall
+129  Ambient 4   Comp > HazeCho > ModDelay2 > ShimmerRv
+
+== AMBIENT BS (15)
+130  Bass Swell  SlowATTCK > Ba Chorus > Hall
+131  Bass Pad    SlowATTCK > Ba Ensmbl > CloudPlt
+132  Bass Drone  Ba Octave > SlowATTCK > Cathedral
+133  Bass Shim   Comp > Ba Chorus > UnderShim
+134  Bass Space  Comp > ModDelay2 > SkyHall
+135  Bass Cloud  SlowATTCK > Ba Detune > Nebula
+136  Bass Freez  Stasis > Bottom B
+137  Bass Rev    ReverseDL > Hall
+138  Bass Haze   BaFlanger > FogVerb
+139  Bass Tape   Comp > TapeEcho > Plate
+140  Bass Gaze   Bass Muff > Ba Chorus > ModReverb
+141  Bass Whale  Ba Pitch > BlackHall
+142  Bass Glow   SlowATTCK > Ba Octave > GlowShim
+143  Bass Ocean  Comp > Breather > Cave
+144  Bass Bloom  Comp > BloomDly > Plate
+
+== GUITAR RIG (64)
+145  Clean Amp   Comp > FD COMBO > Cab IR 29 > Spring
+146  Twin Clean  Comp > TwinClean > Cab IR 30 > Spring
+147  TwinVerb    TwinVerb > Spring63
+148  Deluxe Cln  DELUXE-R > Cab IR 28 > Spring
+149  Edge Break  DELUXE-R > Cab IR 28 > Room
+150  Tweed Brk   Tweed Dlx > Cab IR 29 > Room
+151  Tweed Bass  Tweed 410 > Cab IR 27 > Spring
+152  Tiny Tweed  TinyTweed > Cab IR 28 > Room
+153  Brown 6G    Brown 6G > Cab IR 29 > Tremolo > Spring
+154  Chime 30    Chime 30 > Cab IR 32 > ModDelay2 > Room
+155  Chime Hot   Chime Hot > Cab IR 31 > Room
+156  BritJangle  Comp > ChimeNorm > Cab IR 32 > Spring
+157  Match Cln   MATCH 30 > Cab IR 9 > Plate
+158  Plexi IR    NoiseGate > Plexi 100 > Cab IR 15 > Room
+159  Plexi Jump  T Scream > MS 1959 > Cab IR 14 > Room
+160  JTM45       BritJTM > Cab IR 16 > Room
+161  Brit Stack  T Scream > HW STACK > Cab IR 1 > Delay
+162  800 Crunch  Brit 800 > Cab IR 1 > Room
+163  900 Rock    NoiseGate > Brit 900 > Cab IR 1
+164  Brit 18W    Brit 18W > Cab IR 15 > Room
+165  Silver Jub  NoiseGate > BritSilvr > Cab IR 14 > Plate
+166  Major Mod   BritMajor > Cab IR 16 > Room
+167  Orange Rk   Citrus120 > Cab IR 10 > Room
+168  Tangerine   NoiseGate > TANGERINE > Cab IR 11
+169  Verdant     Verdant > Cab IR 9 > Room
+170  Classic Rk  Booster > Plexi 100 > Cab IR 15 > Plate
+171  Hard Rock   NoiseGate > T Scream > Brit 800 > Cab IR 1
+172  Blues Lead  OverDrive > US BLUES > AnalogDly > Room
+173  Blues Brk   BritBlues > Small Blu > Cab IR 29 > Spring
+174  TS Blues    T Scream > DELUXE-R > Cab IR 29 > Spring
+175  Klon Edge   GoldHorse > DELUXE-R > Cab IR 28 > Room
+176  Dumble Ish  Comp > TW ROCK > Cab IR 28 > Plate
+177  Cal Rhythm  NoiseGate > CalRhythm > Cab IR 2 > Room
+178  Cal Lead    NoiseGate > CalLead > Cab IR 2 > Delay
+179  Solo Crnch  SoloCrnch > Cab IR 4 > Room
+180  BG Crunch   BG CRUNCH > Cab IR 9 > Room
+181  Car Drive   CAR DRIVE > Cab IR 9 > Room
+182  Tone City   TONE CITY > Cab IR 9 > Room
+183  Funk Wah    Comp > AutoWah > TwinClean > Cab IR 30
+184  Funk Rhy    Comp > FD COMBO > Cab IR 28 > Room
+185  Country     Comp > TwinClean > Cab IR 30 > SlapBackD
+186  Chicken Pk  Comp > Z Clean > DELUXE-R > SlapBackD
+187  Jazz Box    Comp > FD COMBO > Room
+188  Indie Jang  Comp > VX COMBO > Tremolo > Spring
+189  Surf        FD VIBRO > Spring63 > Tremolo
+190  Garage      FuzzSmile > VX JMI > Cab IR 32
+191  Grunge      Rodent > MS CRUNCH > Cab IR 15 > Room
+192  Alt Rock    Dist+ > Brit 900 > Cab IR 9
+193  Punk        Brit 800 > Cab IR 1 > Room
+194  Pop Punk    NoiseGate > T Scream > Rectify > Cab IR 2
+195  Fuzz Rock   FuzzSmile > Plexi 100 > Cab IR 14 > Room
+196  Oct Fuzz    Octave > FuzzSmile
+197  Big Muff    GreatMuff > FD COMBO > Cab IR 28 > Room
+198  Acoustic    Comp > Aco.Sim > GraphicEQ > Room
+199  12 String   Comp > Aco.Sim > Detune > Room
+200  Rotary      Rt Closet > Room
+201  Vibe Trem   TheVibe > Tremolo > Spring
+202  80s Chorus  CE-Cho5 > Delay > Hall
+203  80s Lead    NoiseGate > Brit 800 > StereoCho > Delay
+204  U2 Dotted   Comp > Chime 30 > Delay > Hall
+205  Gilmour     Comp > Rodent > Delay > Hall
+206  Slide       Comp > RoyalTone > Small Blu > Plate
+207  Lead Boost  Booster > Plexi 100 > AnalogDly
+208  Bedroom     Comp > GoldHorse > FD COMBO > Cab IR 33
+
+== BASS RIG (25)
+209  Bass Rig    Comp > SuperB > Cab IR 21
+210  Bass DI     Comp > D.I Plus > Ba GEQ
+211  SVT Rock    Comp > SVT > Bottom B
+212  Flip Top    Comp > Flip Top > Room
+213  Motown      OptComp > Flip Top
+214  Jazz Bass   Comp > Heaven > Room
+215  Slap        Comp > Ba GEQ > G-Krueger
+216  Funk Bass   Comp > BaAutoWah > Mark B
+217  Reggae Dub  Comp > Ba GEQ > SVT
+218  Pick Rock   Comp > Bass OD > SVT
+219  Grit Bass   Comp > Bass BB > Mark B
+220  Fuzz Bs 2   Ba Squeak > acoustic
+221  Synth Bass  Comp > Ba Synth > Ba GEQ
+222  Octa Bass   Comp > Ba Octave > SVT
+223  Fretless    Comp > Defret > Ba Chorus > Room
+224  Chorus Bs   Comp > Ba Chorus > Heaven
+225  Flange Bs   Comp > BaFlanger > SVT
+226  Envelope    Comp > Ba Cry > acoustic
+227  Upright     Comp > AC Bs Pre > Room
+228  Sub Bass    Comp > Ba Octave > Cab IR 20
+229  Bass 2x10   Comp > Bass Pre > Cab IR 19
+230  Bass 1x15   Comp > Bass Pre > Cab IR 18
+231  Sunn Bass   Comp > Monotone > Cab IR 22
+232  Split Bass  Splitter > Ba Dist 1 > SVT
+233  Bass Clean  StudioCmp > St Bs GEQ > Bottom B
+
+== STUDIO (41)
+234  Clean DI    Comp > GraphicEQ > Room
+235  Gtr Track   StudioCmp > St Gt GEQ
+236  Rhythm DI   NoiseGate > StudioCmp > ParaEQ
+237  Re-Amp 1    NoiseGate > Plexi 100 > Cab IR 15
+238  Re-Amp 2    NoiseGate > Solo 100 > Cab IR 5
+239  Re-Amp 3    DELUXE-R > Cab IR 29
+240  Cab Only    Cab IR 1
+241  Cab V30     Cab IR 4
+242  Cab Green   Cab IR 16
+243  Cab Open    Cab IR 29
+244  Cab Bass    Cab IR 21
+245  Gate Only   NoiseGate
+246  Comp Only   StudioCmp
+247  Limiter     Limiter
+248  Bus Glue    160 Comp > Limiter
+249  Mix Bus     DualComp > SyncEQ > Limiter
+250  Master      StudioCmp > Exciter > Limiter
+251  Tape Sat    TapeSat
+252  Tape Bus    Oxide > Limiter
+253  Warmth      TapeSat > ParaEQ
+254  Exciter     Exciter
+255  Hi Pass     SyncEQ
+256  Lo Pass     SyncEQ
+257  Tilt Brite  ParaEQ
+258  Tilt Dark   ParaEQ
+259  Mid Scoop   GraphicEQ
+260  Mid Push    GraphicEQ
+261  Room Mic    EarlyRef
+262  Small Room  Room
+263  Big Room    Room
+264  Studio Hll  HD Hall
+265  Studio Plt  Plate
+266  Chamber     Chamber
+267  Slapback    SlapBackD > Spring
+268  1/4 Delay   Delay
+269  8th Delay   Delay
+270  Dotted 8th  Delay > Room
+271  Ping Pong   Delay
+272  Widener     StereoDly
+273  Doubler     Detune
+274  Empty       (empty: dry)
+
+== VOCAL (22)
+275  Vox Clean   StudioCmp > ParaEQ > Plate
+276  Vox Pop     160 Comp > Exciter > Plate > Delay
+277  Vox Rock    RackComp > Exciter > Room
+278  Vox Rap     160 Comp > ParaEQ > Room
+279  Vox Ballad  OptComp > HD Hall > Delay
+280  Vox Slap    RackComp > SlapBackD > Room
+281  Vox Double  StudioCmp > Detune > Plate
+282  Vox Radio   BitCrush > SyncEQ > Limiter
+283  Telephone   SyncEQ > BitCrush
+284  Megaphone   Dist 1 > SyncEQ
+285  Vox Lo-Fi   Cassette > SyncEQ
+286  Robot       RingMod > BitCrush
+287  Vocoderish  SynTlk > Room
+288  Harmonizer  HPS > Plate
+289  Oct Below   MonoPitch > Room
+290  Vox Throw   StudioCmp > Delay > Hall
+291  Vox Huge    RackComp > StereoDly > Cathedral
+292  Vox Dream   OptComp > HazeCho > ShimmerRv
+293  Vox Gate    NoiseGate > StudioCmp
+294  Podcast     NoiseGate > RackComp > ParaEQ > Limiter
+295  Voiceover   NoiseGate > 160 Comp > Exciter > Limiter
+296  Choir Pad   SlowATTCK > Choral > Church
+
+== DRUMS (20)
+297  Drum Bus    160 Comp > Exciter
+298  Drum Smash  SquashCmp > TapeSat
+299  Drum Room   RackComp > TiledRoom
+300  Gated Snr   GateRev
+301  80s Drums   160 Comp > GateRev > Exciter
+302  Kick Punch  RackComp > Ba GEQ
+303  Snare Crak  RackComp > GraphicEQ > Plate
+304  Hats Air    SyncEQ > Exciter
+305  Lo-Fi Beat  Sampler12 > SyncEQ > SquashCmp
+306  Dusty Loop  VinylDust > Sampler12 > SyncEQ
+307  Boom Bap    SquashCmp > Sampler12 > VinylDust
+308  Breakbeat   160 Comp > TapeSat > Room
+309  Trap Drums  Limiter > Ba GEQ > Exciter
+310  Dub Drums   SquashCmp > TapeEcho > Spring
+311  Drum Crush  BitCrush > SquashCmp
+312  Drum Tape   Oxide > 160 Comp
+313  Big Toms    RackComp > Arena
+314  Perc Space  Delay > Ambience
+315  Slicer Bt   Slicer > Room
+316  Stutter     Shatter
+
+== KEYS SYNTH (22)
+317  Rhodes      Tremolo > Chorus > Plate
+318  Wurli       TapeSat > Tremolo > Room
+319  Organ Ride  Z-Organ > Rt Closet > Room
+320  Leslie      Rt Closet > Room
+321  Piano Hall  StudioCmp > HD Hall
+322  Pad Widen   Ensemble > Hall
+323  Synth Lead  NoiseGate > StdSyn > ModDelay2
+324  Synth Pad   SlowATTCK > HazeCho > Nebula
+325  Juno Cho    CE-Cho5 > Plate
+326  Analog Brs  TapeSat > Ensemble > Hall
+327  Octa Synth  Octave > MonoSynth > ModDelay2
+328  Wavefolder  WaveFold > Sweep > Delay
+329  Seq Filter  SeqFLTR > Delay > Hall
+330  Acid Sweep  Sweep > Dist 1 > Delay
+331  SampleChop  Sampler12 > SyncEQ
+332  SP-1200ish  Sampler12 > TapeSat
+333  Bell Verb   Vibrato > GlowShim
+334  String Ens  SlowATTCK > SilkyCho > Hall
+335  Keys Lo-Fi  WarbleBox > SyncEQ > LofiPlate
+336  Synth Grit  TapeCrush > Phaser > Room
+337  Pluck Echo  CarbonDly > Plate
+338  Arp Space   Delay > SkyHall
+
+== LO-FI (22)
+339  LoFi Radio  BitCrush > Exciter > LO-FI Dly
+340  Vinyl Dust  VinylDust > SyncEQ
+341  Old Record  VinylDust > AM Radio > LOFI Rev
+342  Cassette    Cassette
+343  Walkman     Cassette > SquashCmp
+344  Dictaphone  Dictaphon > SyncEQ > Comp
+345  Gen Loss    GenLoss
+346  Warble      WarbleBox
+347  Seasick     WarbleBox > Vibrato > Plate
+348  AM Radio    AM Radio > SyncEQ
+349  Tape Echo   TapeEcho > Cassette
+350  Dub Echo    DriveEcho > Spring
+351  Dust Delay  DustDelay > VinylDust
+352  Lofi Plate  Sampler12 > LofiPlate
+353  Chillhop    SquashCmp > VinylDust > SyncEQ > LOFI Rev
+354  Bit Crush   BitCrush
+355  8-Bit       BitCrush > Exciter
+356  Codec Rot   S.GN_L > Room
+357  VHS         WarbleBox > ModReverb > SyncEQ
+358  Tape Haunt  GenLoss > Oxide > ModReverb
+359  Broken Amp  Dustbox > SyncEQ > Comp
+360  Lo-Fi Gtr   Cassette > Chime 15 > CassEcho
+
+== MOD DELAY (30)
+361  Jet Flange  Flanger
+362  Thru-Zero   BF FLG 2 > Room
+363  Script 90   ScriptPha > Room
+364  Phase 90s   Phaser > Z Clean
+365  Duo Phase   DuoPhase > Plate
+366  Uni-Vibe    TheVibe > FuzzSmile
+367  Chorus 1    Chorus > Room
+368  Tri Chorus  CoronaTri > Plate
+369  Dim Chorus  ANA234Cho > Room
+370  Vibrato     Vibrato
+371  Harm Trem   HarmTrem > Spring
+372  Square Trm  Tremolo
+373  Duo Trem    DuoTrem > Room
+374  Auto Pan    AutoPan
+375  Ring Mod    RingMod > Room
+376  Analog Dly  AnalogDly
+377  Memory Man  MemoryMan > Chorus
+378  AnalogDub   AnalogDly > Plate
+379  TapeSpace   TapeEcho > Spring
+380  Space Echo  TapeEcho3 > Spring63
+381  Multi Tap   MultiTapD
+382  Hydra Taps  Hydra > Plate
+383  Filter Dly  FilterDly
+384  Pitch Dly   PitchDly
+385  Dual Shift  DualShft > Hall
+386  Trem Delay  TremDelay > Room
+387  Phase Dly   PhaseDly > Room
+388  Ducker      DynaDelay > DynaRev
+389  Grid Dly    GridDly > Room
+390  Swell Echo  SlowATTCK > Delay
+
+== SFX (26)
+391  Glitchy     Shatter > Dissolve > Plate
+392  Glitch Bag  Taffy > Scrub > ParticleR > Comp
+393  Ring Wreck  RingMod > BitCrush > Delay
+394  Taffy Pull  Taffy > Hall
+395  Scrubber    Scrub > Room
+396  Rewire      Rewire > Delay
+397  Mangle      Mangle
+398  Bomber      Bomber
+399  Skull Boom  Skull > Cave > Limiter
+400  Howl        Howl > Plate
+401  Comb Res    CombFLTR > Room
+402  Klang       Klang > Room
+403  Corrupt     Corrupt > Delay
+404  4 Voice     4VoiceSyn > Hall
+405  Z-Syn       Z-Syn > Delay
+406  V-Syn       V-Syn > Room
+407  Talk Box    SynTlk > Room
+408  Looper      Loop > Room
+409  Loop Amb    Loop > DriftDly > CloudPlt
+410  Eu Gate     EuGate > Room
+411  Step Fltr   Step > Delay
+412  Random Flt  RndmFLTR > Room
+413  Wah Pedal   PedalWah > OverDrive
+414  Env Filter  Z Tron > Z Clean
+415  Mangled Sp  MangledSp > Comp
+416  Dissolve    Dissolve > SkyHall
+
+== ARTISTS (90)
+417  King Buzz   King Buzz
+418  Kin Sludge  King Buzz > Room
+419  Lysol       Lysol
+420  Lyso Drone  Lysol > TapeEcho > Hall
+421  Pike Fire   Pike Fire
+422  PikeF Lead  T Scream > Pike Fire > AnalogDly
+423  Dopesmoke   Dopesmoke
+424  Dopes Haze  Dopesmoke > ChromaMov > Plate
+425  HolyMount   HolyMount
+426  HolyM Lead  RangeBst > HolyMount > TapeEcho
+427  HullGrind   HullGrind
+428  HullG Lead  HullGrind > Delay
+429  SevenMick   SevenMick
+430  Seven Lead  T Scream > SevenMick > Delay
+431  Root Four   Root Four
+432  RootF Lead  808 Drive > Root Four > Delay > Hall
+433  Page Drop   Page Drop
+434  PageD Stab  Page Drop > Room
+435  Betty       Betty
+436  Betty Jazz  Betty > ChromaMov > Spring
+437  Max Roots   Max Roots
+438  MaxR Tribe  Max Roots
+439  NapalmEra   NapalmEra
+440  Napal Scum  NapalmEra
+441  Kin Maine   Kin Maine
+442  KinMa Wall  Kin Maine > ModDelay2 > HD Hall
+443  Purple Hz   Purple Hz
+444  Purpl Vibe  Purple Hz > Spring
+445  VoodooOct   VoodooOct
+446  Voodoo Wah  PedalWah > VoodooOct > AnalogDly
+447  Flesh God   Flesh God
+448  Fl Machine  Flesh God > Shriek 4 > Delay
+449  JesuHeart   JesuHeart
+450  Jesu Bloom  JesuHeart > BloomDly > IR Verb
+451  Cause Rot   Cause Rot
+452  Cause Lead  Cause Rot > AnalogDly
+453  Frost Ugh   Frost Ugh
+454  FrostU Ugh  Frost Ugh > Room
+455  Monothst    Monothst
+456  Monot Doom  Monothst > Cathedral
+457  Symbolic    Symbolic
+458  Symbo Lead  T Scream > Symbolic > Delay > Hall
+459  ScrmGore    ScrmGore
+460  ScrmGo Raw  ScrmGore > Room
+461  Heartwrk    Heartwrk
+462  Heart Lead  RangeBst > Heartwrk > Delay
+463  Dystopian   Dystopian
+464  Dys Misery  Dystopian > TapeEcho
+465  Sunbather   Sunbather
+466  Sunba Trem  ChromaMov > Sunbather > Delay > IR Verb
+467  DreamHvn    DreamHvn
+468  Drea Shimr  DreamHvn > ModDelay2 > ShimmerRv
+469  Drone O))   Drone O))
+470  Dron Abyss  Drone O)) > IR Verb
+471  BlackOne    BlackOne
+472  Black Void  BlackOne > IR Verb
+473  AJ Silver   AJ Silver
+474  AJSil Lead  AJ Silver > PitchSHFT > Delay
+475  Lateral     Lateral
+476  Late Phase  Lateral > Delay
+477  Undert Rig  Undertow
+478  Unde Sober  Undertow > Room
+479  Bleach Mk   Bleach Mk
+480  Ble Grunge  Bleach Mk > Room
+481  Nevermnd    Nevermnd
+482  Neve Clean  Nevermnd > Nevermnd > Chorus
+483  In Utero    In Utero
+484  In Scentls  In Utero > Chorus
+485  MTV Clean   MTV Clean
+486  MTVCl Lake  MTV Clean > Room
+487  Glide Wal   Glide Wal
+488  G Loveless  Glide Wal > ReverseDL > HD Hall
+489  OnlyShllw   OnlyShllw
+490  OnlyS Bend  OnlyShllw > ModDelay2 > Hall
+491  Adrenaln    Adrenaln
+492  Adren Lead  Adrenaln > Delay
+493  WhitePny    WhitePny
+494  Whit Swell  WhitePny > ChromaDif
+495  DiamondEy   DiamondEy
+496  Diamo Chug  NoiseGate > DiamondEy
+497  Koi Ohms    Koi Ohms
+498  KoiO Space  Koi Ohms > ChromaDif > Plate
+499  Finck NIN   Finck NIN
+500  Fin Broken  Finck NIN > Delay
+501  Hey Man     Hey Man
+502  HeyM Short  Hey Man > SlapBack
+503  Cowboys     Cowboys
+504  Cowbo Lead  Cowboys > PitchSHFT > Delay
+505  FarBeyond   FarBeyond
+506  Far Squeal  FarBeyond
+
+== DIST PEDALS (28)
+507  Noir Sunn+  Noir Sunn > Colossus > Cab IR 23
+508  Sun Doom    Noir Sunn > Solid Sun > Cab IR 12 > Cathedral
+509  Bon-Fire    Bon-Fire > Solid Sun > Cab IR 12
+510  Bon Death   Bon-Fire > Rectify > Cab IR 7
+511  Bon Octave  Bon-Fire > Plexi 100 > Cab IR 15
+512  Bon Fuzz    Bon-Fire > TwinVerb > Cab IR 30
+513  Behead A    Beheader > Plexi 100 > Cab IR 14
+514  Behead N    Beheader > Solo 100 > Cab IR 5
+515  Behead T    Beheader > Tweed Dlx > Cab IR 27
+516  Behead P    Beheader > Euro Lead > Cab IR 6
+517  Hyper Fuzz  HyperFuzz > TwinVerb > Cab IR 30 > Spring
+518  Synth Fuzz  HyperFuzz > Ladder 24 > TwinClean > Cab IR 29
+519  Pixel Drv   PixelDrv > TwinClean > Cab IR 28
+520  8-Bit Lead  PixelDrv > Delay
+521  Scream OD   Shriek 4 > Plexi 100 > Cab IR 15
+522  Scream Dst  Shriek 4 > Brit 800 > Cab IR 1
+523  Scream Fz   Shriek 4 > Tweed Dlx > Cab IR 27
+524  Scream Tub  Shriek 4 > TwinVerb > Cab IR 30
+525  Scream Tap  Shriek 4 > Plate
+526  Feedback    Shriek 4 > Solo 100 > Cab IR 4
+527  Ring Scrm   Shriek 4 > Delay
+528  Warp Scrm   Shriek 4 > Room
+529  Digi Scrm   Shriek 4
+530  Scream Bod  Shriek 4 > Brit 900 > Cab IR 1
+531  Chroma OD   ChromaChr > TwinVerb > Cab IR 30
+532  Chroma Fz   ChromaChr > Tweed Dlx > Cab IR 27
+533  ChromaHowl  ChromaChr > TapeEcho
+534  ChromaSwel  ChromaChr > ChromaDif
+
+== STUDIO GTR (16)
+535  DI Re-Amp   Pre 1272 > Solo 100 > Cab IR 5 > Desk 73 > Glue 4K
+536  Rhythm L    NoiseGate > T Scream > Rectify > Cab IR 5 > Console E > Opto 2A
+537  Clean Desk  Opto 2A > TwinClean > Cab IR 30 > Desk 84 > Plate
+538  Lead Desk   RangeBst > Plexi 100 > Cab IR 15 > Punch 550 > AnalogDly > IR Verb
+539  Tape Track  Brit 800 > Cab IR 1 > Reel 15 > Glue 4K
+540  Fat 610     Tube 610 > Tweed Dlx > Cab IR 27
+541  V76 Grit    V76 Pre > Cab IR 14 > Density
+542  Air Lift    Chime 30 > Cab IR 31 > Air Band > Prog EQ1A
+543  Bass Desk   Opto 2A > D.I Plus > Desk 73 > Bus 609
+544  Bass Glue   FET 76 > SVT > Prog EQ1A > Glue 4K
+545  Snap 312    Pre 312 > FET 76 > Punch 550
+546  Dense Wall  NoiseGate > Solo 100 > Cab IR 5 > Density > M/S Width
+547  Excite Cln  TwinClean > Cab IR 28 > Aural Ex > Room
+548  Max Clean   TwinClean > Cab IR 29 > Sonic Max
+549  Trans Pick  Trans Shp > Tweed Dlx > Cab IR 28
+550  Vari Bus    Plexi 100 > Cab IR 15 > Vari-Mu
+
+== TAPE+LOFI (16)
+551  Porta Demo  Brit 800 > Cab IR 1 > Porta 4
+552  VHS Chord   TwinClean > Cab IR 30 > VHS HiFi > Plate
+553  Dusty Clns  Tweed Dlx > Cab IR 29 > DustyReel
+554  456 Crunch  Plexi 100 > Cab IR 15 > Tape 456
+555  Reel 30 Ln  RangeBst > Euro Lead > Cab IR 6 > Reel 30
+556  SP Guitar   TwinClean > Cab IR 29 > SP Twelve > Desk 73
+557  MPC Flip    Chime 30 > Cab IR 32 > Sixty MPC > Glue 4K
+558  S9 Dust     Tweed Dlx > Cab IR 29 > S9 Smplr
+559  Mirage Gtr  TwinClean > Cab IR 30 > Mirage 8 > Room
+560  Radio Lead  T Scream > RetroMatc
+561  Phone Gtr   RetroMatc > SlapBack
+562  Vinyl Loop  TwinClean > Cab IR 28 > RetroMatc > ChromaMov
+563  Ghost Gtr   TwinClean > Cab IR 30 > RetroMatc > HD Hall
+564  78 rpm      Tweed Dlx > Cab IR 29 > Gramo
+565  Wax Horn    Gramo > TapeEcho
+566  Under Gtr   RetroMatc > ModDelay2
+
+== FILTERS (13)
+567  Env Funk    Env Q > TwinClean > Cab IR 30
+568  Env Down    Env Q > TwinClean > Cab IR 29
+569  Ladder Swp  Ladder 24 > TwinClean > Cab IR 30
+570  Acid Gtr    Diode 303 > RangeBst > Delay
+571  SEM Notch   SEM State > Chime 30 > Cab IR 31
+572  MS Scream   Korg 35 > Brit 800 > Cab IR 1
+573  Talk Filt   Formant > T Scream > Plexi 100 > Cab IR 15
+574  Comb Robot  CombZone > Delay
+575  Flange Cmb  CombZone > Plate
+576  Step Gate   Step Filt > TwinClean > Cab IR 30
+577  Bass Env    Env Q > SVT
+578  Bass Acid   Diode 303 > Bass BB
+579  Bass Lddr   Ladder 24 > D.I Plus
+
+== TEXTURES (22)
+580  Chroma Wsh  ChromaCon > TwinClean > Cab IR 30
+581  ChromaFuzz  ChromaCon
+582  Chroma Rev  ChromaCon
+583  Cosmos      MicroCosm > IR Verb
+584  Mosaic B    MicroCosm > ShimmerRv
+585  Haze A      TwinClean > Cab IR 30 > MicroCosm
+586  Tunnel C    MicroCosm > Reel 15
+587  Strum D     MicroCosm > Plate
+588  Arp Glow    MicroCosm > IR Verb
+589  Glide Sky   MicroCosm > ChromaDif
+590  Blocks      MicroCosm > Delay
+591  Cathedrl8   Opto 2A > TwinClean > Cab IR 30 > ChromaMov > BloomDly > MicroCosm > IR Verb > Air Band
+592  Tape Drift  TwinClean > Cab IR 28 > VHS HiFi > DriftDly > IR Verb
+593  Infinite8   Noir Sunn > ChromaMov > ModDelay2 > ReverseDL > IR Verb > M/S Width
+594  Spring Sur  TwinVerb > Cab IR 30 > IR Verb
+595  Stairwell   Tweed Dlx > Cab IR 28 > IR Verb
+596  Canyon      IR Verb > Delay
+597  Glacier8    Opto 2A > Chime 30 > Cab IR 31 > ChromaDif > MicroCosm > IR Verb > Air Band > M/S Width
+598  RV-7K Hall  TwinClean > Cab IR 30 > RV-7K
+599  RV-7K Plt   Chime 30 > Cab IR 32 > RV-7K
+600  RV-7K Rev   RV-7K > Delay
+601  RV-7K Spr   TwinVerb > Cab IR 30 > RV-7K

@@ -1,0 +1,51 @@
+# NN Name|source capture (prefix, pelennor2170/NAM_models, GPL v3)|captured by
+01 JCM900 ChA G6|Tim R JCM90050WDualVerbCHAG6|Tim R
+02 JCM900 ChA G10|Tim R JCM90050WDualVerbchAG10|Tim R
+03 JCM900 ChB G8|Tim R JCM90050WDualVerbChBG8|Tim R
+04 JCM900 ChB G12|Tim R JCM90050WDualVerbChBG12|Tim R
+05 JCM900 ChB G20|Tim R JCM90050WDualVerbChBG20|Tim R
+06 JCM2000 Clean|Tim R JCM2000 Clean|Tim R
+07 JCM2000 Crunch|Tim R JCM2000 Crunch.nam|Tim R
+08 JCM2000 Crunch Boost|Tim R JCM2000 Crunch 805'd|Tim R
+09 JCM2000 Lead Boost|Tim R JCM2000 L2 G8 805'd|Tim R
+10 JVM Crunch Orange|Phillipe P JVM-CR-OR-NoDrive|Phillipe P
+11 JVM OD1 Green|Phillipe P JVM-OD1-GR-NoDrive|Phillipe P
+12 JVM OD2 Red|Phillipe P JVM-OD2-RD-NoDrive-ESR|Phillipe P
+13 Twin Reverb Normal|Tim R Fender TwinVerb Norm Bright|Tim R
+14 Twin Reverb Vibrato|Tim R Fender TwinVerb Vibrato Bright|Tim R
+15 AC15 Top Boost|Phillipe P VOXAC15-TopBoost|Phillipe P
+16 AC15 Normal|Phillipe P VOXAC15-JonAr1|Phillipe P
+17 Mark IV Lead|Roman A LT_MESA_MARKIV_1|Roman A
+18 Mark 2x12 Combo|Tudor N [Mesa 2x12]|Tudor N
+19 5150 Block Letter|Helga B 5150 BlockLetter - NoBoost|Helga B
+20 5150 BL Boosted|Helga B 5150 BlockLetter - Boosted|Helga B
+21 6505+ Red|Helga B 6505+ Red ch - NoBoost.nam|Helga B
+22 6505+ Green|Helga B 6505+ Green ch - NoBoost|Helga B
+23 5150 III Crunch|Tim R 5152 Crunch No Boost|Tim R
+24 5150 III Lead|Tim R 5152 Lead No Boost|Tim R
+25 JSX Ultra|Helga B JSX Ultra - No Boost|Helga B
+26 JSX Crunch|Helga B JSX-Crunch-NoBoost|Helga B
+27 XXX KT77|Helga B XXX-KT77-NoBoost|Helga B
+28 XXX 6L6 Boost|Helga B XXX-6L6-M77|Helga B
+29 Savage 120|Tom C Axe FX 2 Engl Savage|Tom C
+30 E530 + DS-1|Tom C Engl e530 preamp|Tom C
+31 Rockerverb|Tom C Axe FX 2 Orange Rockerverb|Tom C
+32 JC Lead G4|Tim R Jet City G4|Tim R
+33 JC Lead G6|Tim R Jet City G6|Tim R
+34 JC Lead G9 Boost|Tim R Jet City G9 Boosted|Tim R
+35 Pro Mod Gear 1|Tim R Splawn Pro Mod 1st Gear - G12|Tim R
+36 Pro Mod Gear 2|Tim R Splawn Pro Mod 2nd Gear - G12|Tim R
+37 Pro Mod Gear 3|Tim R Splawn Pro Mod 3rd Gear - G12|Tim R
+38 Shirley Clean|Sascha S DirtyShirleyMini_Clean|Sascha S
+39 Shirley Crunch 6|Sascha S DirtyShirleyMini_crunch_G6.nam|Sascha S
+40 Shirley Crunch 8|Sascha S DirtyShirleyMini_crunch_G8|Sascha S
+41 GH100S Crunch|Phillipe P LaneyGH100S-Lo-CrunchGain|Phillipe P
+42 333 Crunch|Phillipe P Bug333-Crunch-NoDrive-ESR|Phillipe P
+43 6262 Lead|Phillipe P Bugera6262-Lead-NoDrive-ESR|Phillipe P
+44 Super 59 Clean|Tim R Magnatone Super 59 Mkii Ch1 Norm|Tim R
+45 Super 59 Pushed|Tim R Magnatone Super 59 Mkii Pushed.nam|Tim R
+46 King Kong 60s|George B Ceriatone King Kong Channel 1 60s mode|George B
+47 King Kong 80s|George B Ceriatone King Kong Channel 2 80s mode|George B
+48 MIG50|Mikhail K Sovtek MIG50.nam|Mikhail K
+49 Meshuggah Sig|Roman A YERASOV_MESHUGGAH.nam|Roman A
+50 Molecular 50|Tudor N Ceriatone Molecular 50|Tudor N
