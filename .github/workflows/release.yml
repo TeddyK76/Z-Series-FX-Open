@@ -1,0 +1,24 @@
+# On a push to this branch: every folder named <product>-v<version> that has no release yet becomes one, tagged on main's
+# newest commit, with the folder's zips attached (TITLE and NOTES.md give its title and text). The Open MPC Catalog reads them.
+name: release
+on:
+  push:
+    branches: [release-assets]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish new releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          MAIN=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          for d in *-v*/; do
+            tag=${d%/}
+            if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then echo "$tag: already released"; continue; fi
+            gh release create "$tag" "$tag"/*.zip --repo "$GITHUB_REPOSITORY" --target "$MAIN" --title "$(cat "$tag/TITLE")" --notes-file "$tag/NOTES.md"
+            echo "$tag: released"
+          done
